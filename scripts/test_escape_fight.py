@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "releases" / "SkateGuard_v3_3_0"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "escape_fight"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "shoot_through"))
+sys.path.insert(0, str(ROOT / "releases" / "candidates" / "fight2"))
+sys.path.insert(0, str(ROOT / "releases" / "candidates" / "counter"))
 
 import v33_core as base_core  # noqa: E402
 import v33_core.picture  # noqa: E402,F401
@@ -28,9 +30,18 @@ import escape_fight_core.settings  # noqa: E402,F401
 import shoot_through_core as shoot_core  # noqa: E402
 import shoot_through_core.picture  # noqa: E402,F401
 import shoot_through_core.settings  # noqa: E402,F401
+import fight2_core  # noqa: E402,F401
+import fight2_core.picture  # noqa: E402,F401
+import fight2_core.settings  # noqa: E402,F401
+import counter_core  # noqa: E402,F401
+import counter_core.picture  # noqa: E402,F401
+import counter_core.settings  # noqa: E402,F401
 
 BASE_PKG = base_core
+# 战斗再投入修复(OUT 超时 -> 战斗再投入); 再投入期内的 inside 中止仍保留
 FIX_PKGS = (fix_core, shoot_core)
+# fight2/counter: 在 FIX_PKGS 基础上, 再投入期内的 inside 中止只对无弹飞机生效
+FIGHT2_PKGS = (fight2_core, counter_core)
 
 CHECKS = []
 
@@ -109,7 +120,7 @@ def test_normal_recommit_unchanged():
 
 
 def test_inside_abort_preserved():
-    """再投入是正常进入(威胁曾 >= MRR)时, 敌机压入 DOR 内仍中止 -> 双方一致。"""
+    """正常再投入(威胁曾 >= MRR)且敌机在转身期压入 DOR: escape_fight 系仍中止; fight2 有弹则交战。"""
     for fix_pkg in FIX_PKGS:
         results = {}
         for name, pkg in (("base", BASE_PKG), ("fix", fix_pkg)):
@@ -117,6 +128,34 @@ def test_inside_abort_preserved():
             place_track(f, 55.0)
             f._advance_phase()               # RECOMMIT(正常)
             place_track(f, 40.0)             # 敌机在再投入期间压到 40 km(inside)
+            f.time += 12.0
+            f._advance_phase()
+            results[name] = f.phase.value
+        assert results["base"] == "out" and results["fix"] == "out", results
+    for fight2_pkg in FIGHT2_PKGS:
+        results = {}
+        for name, pkg in (("base", BASE_PKG), ("fix", fight2_pkg)):
+            f = build_flight(pkg)
+            place_track(f, 55.0)
+            f._advance_phase()               # RECOMMIT(正常)
+            place_track(f, 40.0)             # 敌机压到 40 km(inside), 我方有弹
+            f.time += 12.0
+            f._advance_phase()
+            results[name] = f.phase.value
+        assert results["base"] == "out", results
+        assert results["fix"] == "commit", f"{fight2_pkg.__name__} 有弹应转身交战, got {results['fix']}"
+
+
+def test_winchester_recommit_aborts():
+    """无弹飞机在再投入期被压入 DOR 时所有版本都中止(维持脱离)。"""
+    for fix_pkg in FIX_PKGS + FIGHT2_PKGS:
+        results = {}
+        for name, pkg in (("base", BASE_PKG), ("fix", fix_pkg)):
+            f = build_flight(pkg)
+            place_track(f, 55.0)
+            f._advance_phase()               # RECOMMIT(正常)
+            f.jets["red_1"].missiles_left = 0
+            place_track(f, 40.0)
             f.time += 12.0
             f._advance_phase()
             results[name] = f.phase.value
@@ -171,7 +210,8 @@ def test_winchester_stays_out():
 
 check("2133 stall: base aborts, fix fights", test_stall_repro)
 check("normal recommit unchanged", test_normal_recommit_unchanged)
-check("inside abort preserved for normal recommit", test_inside_abort_preserved)
+check("inside abort preserved for normal recommit / fight2 armed fights", test_inside_abort_preserved)
+check("winchester recommit aborts in all versions", test_winchester_recommit_aborts)
 check("boxed-in recommit fights", test_boxed_in_fights)
 check("fight flag cleared on new OUT/COMMIT", test_flag_cleared_on_new_out)
 check("winchester stays OUT", test_winchester_stays_out)
