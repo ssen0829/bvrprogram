@@ -1,0 +1,1 @@
+SETTINGS = {'agent': {'defense': True, 'defense_hold_s': 8, 'dynamic_launch': False, 'threat_range_m': 45000, 'threat_ttc_s': 45, 'urgent_range_m': 32000}, 'wall': {'dor_m': 45000, 'mrr_m': 50000, 'out_min_s': 20, 'out_max_s': 55, 'out_policy': 'skate', 'skate_shot_range_m': 70000, 'same_target_interval_s': 45, 'max_in_air_per_target': 2}}

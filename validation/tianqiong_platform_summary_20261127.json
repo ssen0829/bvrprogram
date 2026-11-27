@@ -1,0 +1,146 @@
+{
+  "player": "天穹战机1.0",
+  "source": "platform read-only download (race.we-taos.com)",
+  "note": "Counts reflect downloaded matches; the platform keeps generating new matches. Version mapping to SkateGuard_v3_3_0 is inferred from upload timing and first-shot behavior, not a platform-side fingerprint.",
+  "matches_downloaded": 46,
+  "external_matches": 46,
+  "results": {
+    "loss": 5,
+    "win": 32,
+    "draw": 9
+  },
+  "by_side": {
+    "red": {
+      "loss": 2,
+      "win": 16,
+      "draw": 4
+    },
+    "blue": {
+      "win": 16,
+      "draw": 5,
+      "loss": 3
+    }
+  },
+  "by_outcome": {
+    "win": {
+      "matches": 32,
+      "our_first_shot_s_mean": 255.2,
+      "enemy_first_shot_s_mean": 154.9,
+      "our_shots_per_match": 3.78,
+      "our_hits_per_match": 1.12,
+      "enemy_shots_per_match": 5.66,
+      "enemy_hits_per_match": 0.47,
+      "our_mean_launch_range_km": 42.7,
+      "enemy_mean_launch_range_km": 59.4
+    },
+    "draw": {
+      "matches": 9,
+      "our_first_shot_s_mean": 250.4,
+      "enemy_first_shot_s_mean": 173.1,
+      "our_shots_per_match": 3.44,
+      "our_hits_per_match": 0.78,
+      "enemy_shots_per_match": 6.89,
+      "enemy_hits_per_match": 0.78,
+      "our_mean_launch_range_km": 44.7,
+      "enemy_mean_launch_range_km": 47.3
+    },
+    "loss": {
+      "matches": 5,
+      "our_first_shot_s_mean": 247.0,
+      "enemy_first_shot_s_mean": 164.8,
+      "our_shots_per_match": 4.2,
+      "our_hits_per_match": 0.4,
+      "enemy_shots_per_match": 7.8,
+      "enemy_hits_per_match": 1.0,
+      "our_mean_launch_range_km": 45.7,
+      "enemy_mean_launch_range_km": 44.9
+    }
+  },
+  "losses": [
+    {
+      "match": 2161,
+      "side": "red",
+      "opponent": "第三次提交V3",
+      "opponent_team": "第五组",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "duration": 462.0,
+      "our_first": 284.0,
+      "enemy_first": 152.0,
+      "our_shots": 1,
+      "our_hits": 0,
+      "enemy_shots": 8,
+      "enemy_hits": 1
+    },
+    {
+      "match": 2194,
+      "side": "blue",
+      "opponent": "第一组-第二版-2",
+      "opponent_team": "第一组",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "duration": 622.0,
+      "our_first": 235.0,
+      "enemy_first": 162.0,
+      "our_shots": 5,
+      "our_hits": 1,
+      "enemy_shots": 8,
+      "enemy_hits": 1
+    },
+    {
+      "match": 2210,
+      "side": "red",
+      "opponent": "第一组-第二版-2",
+      "opponent_team": "第一组",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "duration": 622.0,
+      "our_first": 236.0,
+      "enemy_first": 162.0,
+      "our_shots": 5,
+      "our_hits": 1,
+      "enemy_shots": 8,
+      "enemy_hits": 1
+    },
+    {
+      "match": 2219,
+      "side": "blue",
+      "opponent": "第一组-ver3.1",
+      "opponent_team": "第一组",
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "duration": 721.0,
+      "our_first": 240.0,
+      "enemy_first": 174.0,
+      "our_shots": 5,
+      "our_hits": 0,
+      "enemy_shots": 8,
+      "enemy_hits": 1
+    },
+    {
+      "match": 2223,
+      "side": "blue",
+      "opponent": "第一组-ver4.2",
+      "opponent_team": "第一组",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "duration": 628.0,
+      "our_first": 240.0,
+      "enemy_first": 174.0,
+      "our_shots": 5,
+      "our_hits": 0,
+      "enemy_shots": 7,
+      "enemy_hits": 1
+    }
+  ]
+}

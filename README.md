@@ -1,7 +1,8 @@
 # BVR 2v2 策略开发
 
-最新试投候选为 `releases/SkateGuard_v3_1_0/player.py`，详见 [RELEASE_v3_1.md](RELEASE_v3_1.md)。
-另有依据平台蒸馏报告开发的 3.2 试验候选，详见 [RELEASE_v3_2.md](RELEASE_v3_2.md)；尚未验证线上提升，保留 3.1 为比较基线。
+最新平台提交为 `releases/SkateGuard_v3_3_0/`（平台名「天穹战机1.0」，外战 32 胜 9 平 5 负；版本对应按上传时间与首射行为推断），详见 [RELEASE_v3_4.md](RELEASE_v3_4.md) 的对照与限制。
+下一提交候选为 `releases/SkateGuard_v3_4_0/`（「天穹战机1.1」，首发 62 km + 后续 50/46/32 km，本地 10 局 7 胜 3 平 0 负），详见同一发布说明；尚未经平台验证。
+3.2 试验候选与 3.1 基线分别见 [RELEASE_v3_2.md](RELEASE_v3_2.md)、[RELEASE_v3_1.md](RELEASE_v3_1.md)；平台回放发现见 [PLATFORM_FINDINGS_20261127.md](PLATFORM_FINDINGS_20261127.md)。
 新机器先读 [TEAM_SETUP.md](TEAM_SETUP.md)。`my_agent` 是早期开发版本，不能代表最新候选。
 
 当前项目已在 Windows Docker Desktop（Linux/WSL2）和 Python 3.12 上跑通。

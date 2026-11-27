@@ -2,6 +2,7 @@
 **/__pycache__/
 *.pyc
 experiments/
+releases/candidates/
 dist/
 **/replays/
 **/.tmp/

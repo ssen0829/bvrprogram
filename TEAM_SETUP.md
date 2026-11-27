@@ -15,8 +15,9 @@ docker pull registry.baiyangtimes.com/cloud/afsim_mission:v1.1.12
 官方场景已包含在 `bvr-mission-20261126/scenarios/air_to_air`。镜像归原提供方所有，仓库不包含镜像或 Tacview 安装包。
 评测结果、原始帧和 ACMI 生成到 `experiments/`，不纳入 Git。
 
-当前提交候选为 `releases/SkateGuard_v3_1_0/`，不是旧开发目录 `my_agent/`。
-蒸馏试验候选另存于 `releases/SkateGuard_v3_2_0/`，结果及复现方法见 `RELEASE_v3_2.md`；需要与线上 3.1 比较验证。
+当前平台提交为 `releases/SkateGuard_v3_3_0/`（平台名「天穹战机1.0」，外战 32 胜 9 平 5 负，版本对应为行为推断）。
+下一提交候选为 `releases/SkateGuard_v3_4_0/`（「天穹战机1.1」），本地对照与限制见 `RELEASE_v3_4.md`；尚未上传平台。
+3.2 试验候选保留在 `releases/SkateGuard_v3_2_0/`，3.1 线上基线在 `releases/SkateGuard_v3_1_0/`；历史参数与限制见各自 RELEASE 文档。
 候选参数、结果和限制见 `RELEASE_v3_1.md`，平台回放发现见 `PLATFORM_FINDINGS_20261127.md`。
 本地对战不需要 GPU。不要更改官方物理参数来提高成绩。
 
