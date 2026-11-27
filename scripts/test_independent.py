@@ -14,9 +14,10 @@ from test_agent import fixture, Contracts, module
 class Independent(unittest.TestCase):
     def setup_player(self):
         raw,obs=fixture()
-        # Test weapon scheduling outside the optional 45 km abort line.
+        # Test weapon scheduling outside the optional 45 km abort line, but inside
+        # the effective launch range of current candidates (3.3 uses 50 km head-on).
         for jet in raw['red'].values():
-            for target in jet['targets'].values():target['target_longitude']=2.70
+            for target in jet['targets'].values():target['target_longitude']=2.66
         p=module.Player();p.reset(side='red',platforms=list(obs));p.step(obs)
         f=p.flight
         f.last_shot.clear();f.cycle_shots.clear()

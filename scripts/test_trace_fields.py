@@ -8,12 +8,13 @@
 """
 import copy
 import importlib.util
+import os
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = ROOT / "releases/SkateGuard_v3_2_0/player.py"
-CANDIDATE = ROOT / "releases/SkateGuard_v3_2_0_trace/player.py"
+CANDIDATE = Path(os.environ.get("BVR_TRACE_AGENT", str(ROOT / "releases/SkateGuard_v3_2_0_trace/player.py"))).resolve()
 
 
 def load(path: Path, name: str):
