@@ -94,7 +94,7 @@ $python = '.\bvr-mission-20261126\.venv\Scripts\python.exe'
 
 输出 `<实验目录>/postmatch/findings.json` 与 `report.md`。每条发现包含分类（已确认问题 / 待验证假设 / 缺失证据）、严重度、对局、阵营、飞机、帧（缺失时明确写缺失）、仿真时间、证据文件行号、阶段/机动/最终动作、检查命令与结果。
 
-`releases/SkateGuard_v3_2_0_trace/` 是仅增加 `frame`/`jets` 日志字段的诊断候选，战术与 3.2 基线逐帧一致；详细说明见其 `CANDIDATE.md` 与 `reports/postmatch_review_20261127.md`。
+`releases/SkateGuard_v3_2_0_trace/` 是仅增加 `frame`/`jets` 日志字段的诊断候选，战术与 3.2 基线逐帧一致；详细说明见其 `CANDIDATE.md`。本轮基线与候选的逐局/行号证据、发现清单和对照见 `reports/postmatch_review_20261127.md` 与 `reports/postmatch_compare_20261127.md`。
 
 用 Tacview 打开 ACMI。未实际打开 Tacview 检查的回放，仅保证文件已生成。
 不要仅以 `active_track_count` 判断命中；TTC 是径向估计，也不保证拦截时间。
