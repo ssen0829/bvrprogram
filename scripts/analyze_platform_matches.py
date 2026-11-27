@@ -1,9 +1,14 @@
 """Join downloaded public match metadata to observed ACMI tracks."""
 import json
+import argparse
 from pathlib import Path
 from analyze_acmi import analyze
 
 ROOT = Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser()
+parser.add_argument('--player',default='CR7.2')
+parser.add_argument('--outcomes',nargs='+',default=['draw','loss'])
+args=parser.parse_args()
 folder = ROOT/'platform_replays'
 records = []
 for meta in sorted(folder.glob('match_*/metadata.json')):
@@ -22,7 +27,7 @@ for r in records:
         continue
     player = r['players'][side]['name']
     enemy = r['players']['blue' if side == 'red' else 'red']['name']
-    if player != 'CR7.2' or r['our_result'] != 'draw':
+    if player != args.player or r['our_result'] not in args.outcomes:
         continue
     print('MATCH',r['match_id'],side,enemy)
     for n,a in r['aircraft'].items():

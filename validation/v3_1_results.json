@@ -1,0 +1,1367 @@
+{
+  "note": "Fixed scenario. Equal-Elo deltas are comparison values, not predictions of live rating.",
+  "experiments": [
+    {
+      "experiment": "20261127_170407_v3_release_check",
+      "source_fingerprint": "97c17af9e1fab5ced517be127e57d94d0228ca0f2174ee4257a8b1e666cc2b10",
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v2_0_0/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v2_0_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 269.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 269.0,
+          "equal_elo_delta": 16.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_170140_independent_random",
+      "source_fingerprint": "97c17af9e1fab5ced517be127e57d94d0228ca0f2174ee4257a8b1e666cc2b10",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 489.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 484.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 430.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 664.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 455.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 482.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 517.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 411.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 399.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 482.0,
+          "equal_elo_delta": 24.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_171431_anchor",
+      "source_fingerprint": "61d9ba6e2ee0757db59a1fdb6d07f24d3334003cb4b66e6f3f67262bf7b05f0b",
+      "matches": [
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 270.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 269.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 283.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 283.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 1,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "own_remaining": 1,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/precision58/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 654.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/candidates/precision58/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 653.0,
+          "equal_elo_delta": 24.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_171441_anchor_random",
+      "source_fingerprint": "61d9ba6e2ee0757db59a1fdb6d07f24d3334003cb4b66e6f3f67262bf7b05f0b",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 465.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 492.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 538.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 536.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 455.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 475.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 517.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 409.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 399.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 412.0,
+          "equal_elo_delta": 24.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_171523_reserve",
+      "source_fingerprint": "3031fb8766d58ba1806550d324d4ec8acd1ead952acbb46c54927589fccda6c4",
+      "matches": [
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 270.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 269.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 283.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 283.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 1,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "own_remaining": 1,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/anchor/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 1,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/anchor/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "own_remaining": 1,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_171607_shield",
+      "source_fingerprint": "26ac421c976ced1be8daeb51b4524918c3dbbea51a66d7e53cc8bf0247aea73f",
+      "matches": [
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 270.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 269.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 283.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 283.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/anchor/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 650.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/candidates/anchor/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_171617_shield_random",
+      "source_fingerprint": "26ac421c976ced1be8daeb51b4524918c3dbbea51a66d7e53cc8bf0247aea73f",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 459.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 640.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 479.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 518.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 399.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 554.0,
+          "equal_elo_delta": 24.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_172046_shield_extra",
+      "source_fingerprint": "26ac421c976ced1be8daeb51b4524918c3dbbea51a66d7e53cc8bf0247aea73f",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 415.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 458.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 395.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 640.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v2_2_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v2_2_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_171809_standoff",
+      "source_fingerprint": "7b1da1b0d28cc3b3ed12eb4a387fd07dd0efdc168f5a5556995629c115ca827a",
+      "matches": [
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 431.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 430.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 406.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 412.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 1,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "own_remaining": 1,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_171819_standoff_random",
+      "source_fingerprint": "7b1da1b0d28cc3b3ed12eb4a387fd07dd0efdc168f5a5556995629c115ca827a",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 464.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 492.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 536.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 482.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 577.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 575.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 595.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 480.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 565.0,
+          "equal_elo_delta": 24.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_171938_sentinel",
+      "source_fingerprint": "2034b9b4de4ef2aa2b765a8e5784772bf0a49eb83234b23296655285284f8068",
+      "matches": [
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 431.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 430.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 407.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 407.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "loss",
+          "own_remaining": 1,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": -16.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "loss",
+          "own_remaining": 1,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": -16.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "blue",
+          "outcome": "loss",
+          "own_remaining": 1,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": -16.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_171949_sentinel68",
+      "source_fingerprint": "dc1fa6e1c810697ac3df6020c29beef814f02f2328c8d9ccc2670311a821648b",
+      "matches": [
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 232.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 231.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 285.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 285.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "loss",
+          "own_remaining": 1,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": -16.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_172036_sentinel68_random",
+      "source_fingerprint": "dc1fa6e1c810697ac3df6020c29beef814f02f2328c8d9ccc2670311a821648b",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 406.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 616.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 536.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 701.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 508.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 485.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 575.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 621.0,
+          "equal_elo_delta": 24.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_172231_guardian",
+      "source_fingerprint": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97",
+      "matches": [
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 232.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 231.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 285.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 285.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "loss",
+          "own_remaining": 1,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": -16.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_172240_guardian_random",
+      "source_fingerprint": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 406.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 616.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 536.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 701.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 602.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 485.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 572.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 621.0,
+          "equal_elo_delta": 24.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_172357_balanced62",
+      "source_fingerprint": "37a9e53c97ea6fe7743295e8f62d90c75c192f58afb535168fe0b3d8b1e69e59",
+      "matches": [
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 246.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 245.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 284.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 284.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "own_remaining": 2,
+          "enemy_remaining": 2,
+          "sim_time": 721.0,
+          "equal_elo_delta": 0.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "experiments/candidates/shield/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 1,
+          "sim_time": 721.0,
+          "equal_elo_delta": 16.0
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_172407_balanced62_random",
+      "source_fingerprint": "37a9e53c97ea6fe7743295e8f62d90c75c192f58afb535168fe0b3d8b1e69e59",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 413.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 443.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 450.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 641.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 427.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 636.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 481.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 657.0,
+          "equal_elo_delta": 24.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "red",
+          "outcome": "win",
+          "own_remaining": 1,
+          "enemy_remaining": 0,
+          "sim_time": 400.0,
+          "equal_elo_delta": 16.0
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "own_remaining": 2,
+          "enemy_remaining": 0,
+          "sim_time": 552.0,
+          "equal_elo_delta": 24.0
+        }
+      ]
+    }
+  ]
+}

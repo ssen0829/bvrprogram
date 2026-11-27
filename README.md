@@ -1,6 +1,6 @@
 # BVR 2v2 策略开发
 
-最新试投候选为 `releases/SkateGuard_v3_0_0/player.py`，详见 [RELEASE_v3_0.md](RELEASE_v3_0.md)。
+最新试投候选为 `releases/SkateGuard_v3_1_0/player.py`，详见 [RELEASE_v3_1.md](RELEASE_v3_1.md)。
 新机器先读 [TEAM_SETUP.md](TEAM_SETUP.md)。`my_agent` 是早期开发版本，不能代表最新候选。
 
 当前项目已在 Windows Docker Desktop（Linux/WSL2）和 Python 3.12 上跑通。
@@ -59,7 +59,7 @@ $python = '.\bvr-mission-20261126\.venv\Scripts\python.exe'
 当前优化版设置 `out_policy: "skate"`，数量占优后也不自动切换到 Banzai，避免收近发射和脱离距离。
 上一版源码保存在 `experiments/candidates/v1_frozen/`，本轮分析见 `OPTIMIZATION.md`。
 扩展从 raw 读取敌方在飞导弹，按目标身份、三维距离、相对速度和径向 TTC 判断威胁。
-当前配置偏向尽早背离。雷达可见时以发射飞机为机动参考；雷达丢失后使用不依赖目标的转向及下降加速机动。
+最新 3.1 候选提前规避来袭导弹，雷达丢失后利用官方防御机动保留的历史目标继续 EXTEND；无弹后优先撤离。具体有效参数及结果见最新发布说明。
 raw 导弹不是可直接填入 `target_select` 的目标。
 
 每步把目标名称映射到本机当帧的排序列表。发射请求经过等待窗口后确认，未确认则退避后允许重试。

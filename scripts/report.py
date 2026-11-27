@@ -3,6 +3,7 @@ import argparse
 from collections import Counter
 import json
 from pathlib import Path
+from elo_score import elo_delta
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -13,11 +14,17 @@ def main():
     rows=json.loads((folder/'matches.json').read_text(encoding='utf-8'))
     manifest=json.loads((folder/'manifest.json').read_text(encoding='utf-8'))
     lines=['# Local evaluation report','',f"Code SHA256: `{manifest['sha256']}`",'',
-           '| Opponent | Side | Result | Remaining (agent/opponent) | Sim seconds |',
-           '|---|---|---|---|---|']
+           '| Opponent | Side | Result | Remaining (agent/opponent) | Sim seconds | Equal-Elo delta |',
+           '|---|---|---|---|---|---|']
+    scores=[]
     for row in rows:
         side=row['side'];other='blue' if side=='red' else 'red'
-        lines.append(f"| {row['opponent']} | {side} | {row['outcome']} | {row.get(side+'_remaining','?')}/{row.get(other+'_remaining','?')} | {row.get('sim_time','?')} |")
+        mine,theirs=row.get(side+'_remaining'),row.get(other+'_remaining')
+        delta=elo_delta(mine,theirs) if isinstance(mine,int) and isinstance(theirs,int) and row['outcome']!='error' else None
+        if delta is not None:scores.append(delta)
+        lines.append(f"| {row['opponent']} | {side} | {row['outcome']} | {mine}/{theirs} | {row.get('sim_time','?')} | {delta if delta is not None else 'error'} |")
+    if scores:
+        lines+=['',f'Equal-Elo mean delta: {sum(scores)/len(scores):.2f} across {len(scores)} valid games. This is a fixed-rating comparison, not a predicted live Elo change.']
     lines+=['','## Decision evidence','']
     for match in sorted(folder.glob('[0-9]*')):
         index=int(match.name.split('_')[0]);row=rows[index]

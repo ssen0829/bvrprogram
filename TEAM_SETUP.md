@@ -7,16 +7,16 @@
 py -3.12 -m venv bvr-mission-20261126/.venv
 & ./bvr-mission-20261126/.venv/Scripts/python.exe -m pip install ./bvr_env-2.0.0-py3-none-any.whl
 docker pull registry.baiyangtimes.com/cloud/afsim_mission:v1.1.12
-& ./bvr-mission-20261126/.venv/Scripts/python.exe scripts/package.py --agent releases/SkateGuard_v3_0_0 --validate-only
-& ./bvr-mission-20261126/.venv/Scripts/python.exe scripts/evaluate.py --agent releases/SkateGuard_v3_0_0/player.py --opponents grind wall --repeats 1 --port 19925 --label teammate_baseline
+& ./bvr-mission-20261126/.venv/Scripts/python.exe scripts/package.py --agent releases/SkateGuard_v3_1_0 --validate-only
+& ./bvr-mission-20261126/.venv/Scripts/python.exe scripts/evaluate.py --agent releases/SkateGuard_v3_1_0/player.py --opponents grind wall --repeats 1 --port 19925 --label teammate_baseline
 ```
 
 若镜像仓库不可访问，请向队友索取官方 `afsim_mission_v1.1.12_amd64.tar.gz`，然后 `docker load -i <文件路径>`。
 官方场景已包含在 `bvr-mission-20261126/scenarios/air_to_air`。镜像归原提供方所有，仓库不包含镜像或 Tacview 安装包。
 评测结果、原始帧和 ACMI 生成到 `experiments/`，不纳入 Git。
 
-当前提交候选为 `releases/SkateGuard_v3_0_0/`，不是旧开发目录 `my_agent/`。
-候选参数、结果和限制见 `RELEASE_v3_0.md`，平台回放发现见 `PLATFORM_FINDINGS_20261127.md`。
+当前提交候选为 `releases/SkateGuard_v3_1_0/`，不是旧开发目录 `my_agent/`。
+候选参数、结果和限制见 `RELEASE_v3_1.md`，平台回放发现见 `PLATFORM_FINDINGS_20261127.md`。
 本地对战不需要 GPU。不要更改官方物理参数来提高成绩。
 
 ## 同步平台回放（可选）
