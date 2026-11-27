@@ -16,6 +16,7 @@ docker pull registry.baiyangtimes.com/cloud/afsim_mission:v1.1.12
 评测结果、原始帧和 ACMI 生成到 `experiments/`，不纳入 Git。
 
 当前提交候选为 `releases/SkateGuard_v3_1_0/`，不是旧开发目录 `my_agent/`。
+蒸馏试验候选另存于 `releases/SkateGuard_v3_2_0/`，结果及复现方法见 `RELEASE_v3_2.md`；需要与线上 3.1 比较验证。
 候选参数、结果和限制见 `RELEASE_v3_1.md`，平台回放发现见 `PLATFORM_FINDINGS_20261127.md`。
 本地对战不需要 GPU。不要更改官方物理参数来提高成绩。
 

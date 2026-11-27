@@ -1,6 +1,7 @@
 # BVR 2v2 策略开发
 
 最新试投候选为 `releases/SkateGuard_v3_1_0/player.py`，详见 [RELEASE_v3_1.md](RELEASE_v3_1.md)。
+另有依据平台蒸馏报告开发的 3.2 试验候选，详见 [RELEASE_v3_2.md](RELEASE_v3_2.md)；尚未验证线上提升，保留 3.1 为比较基线。
 新机器先读 [TEAM_SETUP.md](TEAM_SETUP.md)。`my_agent` 是早期开发版本，不能代表最新候选。
 
 当前项目已在 Windows Docker Desktop（Linux/WSL2）和 Python 3.12 上跑通。

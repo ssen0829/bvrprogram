@@ -1,0 +1,1178 @@
+{
+  "note": "Four visible CR7.5 draws, downloaded read-only. Hit labels are heuristic ACMI attributions, not authoritative events. Match 893/894 are duplicate trajectories if fingerprints match.",
+  "matches": [
+    {
+      "match": 894,
+      "our_player": "CR7.5",
+      "confirmed_zip": "SkateGuard_v3_1_0.zip",
+      "opponent": "第一组-第二版-2",
+      "our_side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "replay_sha256": "b682e145f367da24819477b05b48683755ffc0524080743b296839e1296ec933",
+      "trajectory_fingerprint": "bfe08fd05ca3668e569c66cd8a4b544d6cd7e02449f83b553cb7e09f8b1251c6",
+      "summary": {
+        "red": {
+          "aircraft": [
+            "red_1",
+            "red_2"
+          ],
+          "alive_at_end": [
+            "red_2"
+          ],
+          "lost": [
+            "red_1"
+          ],
+          "shots": 7,
+          "shots_by_aircraft": {
+            "red_1": 3,
+            "red_2": 4
+          },
+          "first_shot_s": 162.0,
+          "mean_launch_range_km": 47.5,
+          "launch_ranges_km": [
+            56.8,
+            57.8,
+            48.5,
+            47.4,
+            47.6,
+            42.3,
+            32.4
+          ],
+          "mean_miss_dist_m": 12123,
+          "min_miss_dist_m": 341,
+          "hits": 1,
+          "maneuver_pct": {
+            "FAST_APPROACH": 54.7,
+            "EXTEND": 35.3,
+            "ZONE_RESET": 9.4,
+            "DIRECT_APPROACH": 0.5,
+            "NONE": 0.2
+          }
+        },
+        "blue": {
+          "aircraft": [
+            "blue_1",
+            "blue_2"
+          ],
+          "alive_at_end": [
+            "blue_1"
+          ],
+          "lost": [
+            "blue_2"
+          ],
+          "shots": 8,
+          "shots_by_aircraft": {
+            "blue_1": 4,
+            "blue_2": 4
+          },
+          "first_shot_s": 217.0,
+          "mean_launch_range_km": 50.3,
+          "launch_ranges_km": [
+            59.5,
+            60.9,
+            59.7,
+            45.6,
+            58.8,
+            33.9,
+            53.9,
+            29.8
+          ],
+          "mean_miss_dist_m": 3149,
+          "min_miss_dist_m": 91,
+          "hits": 1,
+          "maneuver_pct": {
+            "EXTEND": 44.5,
+            "FAST_APPROACH": 36.4,
+            "CRANK_SUPPORT": 13.0,
+            "ZONE_RESET": 4.9,
+            "DIRECT_APPROACH": 0.6,
+            "CLIMB_POSITION": 0.4,
+            "NONE": 0.1
+          }
+        }
+      },
+      "shots": [
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 162.0,
+          "flight_s": 62.0,
+          "launch_range_km": 56.8,
+          "launch_alt_m": 8948.0,
+          "launch_speed_mps": 330.8,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 9000.0,
+          "target_speed_mps": 339.2,
+          "min_dist_m": 16935
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 217.0,
+          "flight_s": 54.0,
+          "launch_range_km": 59.5,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 4931.0,
+          "target_speed_mps": 347.3,
+          "min_dist_m": 2162
+        },
+        {
+          "launcher": "red_1",
+          "side": "red",
+          "target": "blue_1",
+          "launch_s": 222.0,
+          "flight_s": 61.0,
+          "launch_range_km": 57.8,
+          "launch_alt_m": 8940.0,
+          "launch_speed_mps": 330.8,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 8996.0,
+          "target_speed_mps": 315.5,
+          "min_dist_m": 28069
+        },
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_1",
+          "launch_s": 238.0,
+          "flight_s": 69.0,
+          "launch_range_km": 48.5,
+          "launch_alt_m": 5603.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 8326.0,
+          "target_speed_mps": 322.7,
+          "min_dist_m": 12898
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 271.0,
+          "flight_s": 57.0,
+          "launch_range_km": 60.9,
+          "launch_alt_m": 4045.0,
+          "launch_speed_mps": 341.0,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "ZONE_RESET",
+          "target_alt_m": 5520.0,
+          "target_speed_mps": 282.1,
+          "min_dist_m": 3772
+        },
+        {
+          "launcher": "red_1",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 298.0,
+          "flight_s": 52.0,
+          "launch_range_km": 47.4,
+          "launch_alt_m": 5532.0,
+          "launch_speed_mps": 339.5,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 6080.0,
+          "target_speed_mps": 288.3,
+          "min_dist_m": 9454
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 342.0,
+          "flight_s": 71.0,
+          "launch_range_km": 59.7,
+          "launch_alt_m": 4545.0,
+          "launch_speed_mps": 323.3,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 7913.0,
+          "target_speed_mps": 340.5,
+          "min_dist_m": 7308
+        },
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_1",
+          "launch_s": 364.0,
+          "flight_s": 60.0,
+          "launch_range_km": 47.6,
+          "launch_alt_m": 8913.0,
+          "launch_speed_mps": 329.1,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 6125.0,
+          "target_speed_mps": 288.4,
+          "min_dist_m": 8762
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 389.0,
+          "flight_s": 66.0,
+          "launch_range_km": 45.6,
+          "launch_alt_m": 6455.0,
+          "launch_speed_mps": 348.3,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 7446.0,
+          "target_speed_mps": 343.1,
+          "min_dist_m": 3715
+        },
+        {
+          "launcher": "red_1",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 396.0,
+          "flight_s": 61.0,
+          "launch_range_km": 42.3,
+          "launch_alt_m": 7932.0,
+          "launch_speed_mps": 328.8,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 6959.0,
+          "target_speed_mps": 288.1,
+          "min_dist_m": 8399
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 443.0,
+          "flight_s": 54.0,
+          "launch_range_km": 58.8,
+          "launch_alt_m": 4832.0,
+          "launch_speed_mps": 336.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 3986.0,
+          "target_speed_mps": 311.2,
+          "min_dist_m": 3383
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 491.0,
+          "flight_s": 51.0,
+          "launch_range_km": 33.9,
+          "launch_alt_m": 8411.0,
+          "launch_speed_mps": 318.9,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 3719.0,
+          "target_speed_mps": 340.9,
+          "min_dist_m": 894
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 501.0,
+          "flight_s": 54.0,
+          "launch_range_km": 53.9,
+          "launch_alt_m": 4811.0,
+          "launch_speed_mps": 353.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 5121.0,
+          "target_speed_mps": 353.8,
+          "min_dist_m": 3864
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 549.0,
+          "flight_s": 51.0,
+          "launch_range_km": 29.8,
+          "launch_alt_m": 8104.0,
+          "launch_speed_mps": 334.1,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 5460.0,
+          "target_speed_mps": 339.3,
+          "min_dist_m": 91,
+          "hit": true
+        },
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 656.0,
+          "flight_s": 34.0,
+          "launch_range_km": 32.4,
+          "launch_alt_m": 8950.0,
+          "launch_speed_mps": 329.5,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 3858.0,
+          "target_speed_mps": 346.4,
+          "min_dist_m": 341,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "match": 893,
+      "our_player": "CR7.5",
+      "confirmed_zip": "SkateGuard_v3_1_0.zip",
+      "opponent": "第一组-第二版-2",
+      "our_side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "replay_sha256": "98583e38374f7bb3caf347b88ce4e1a111e1bfd11887711b86324c09a6de0e18",
+      "trajectory_fingerprint": "bfe08fd05ca3668e569c66cd8a4b544d6cd7e02449f83b553cb7e09f8b1251c6",
+      "summary": {
+        "red": {
+          "aircraft": [
+            "red_1",
+            "red_2"
+          ],
+          "alive_at_end": [
+            "red_2"
+          ],
+          "lost": [
+            "red_1"
+          ],
+          "shots": 7,
+          "shots_by_aircraft": {
+            "red_1": 3,
+            "red_2": 4
+          },
+          "first_shot_s": 162.0,
+          "mean_launch_range_km": 47.5,
+          "launch_ranges_km": [
+            56.8,
+            57.8,
+            48.5,
+            47.4,
+            47.6,
+            42.3,
+            32.4
+          ],
+          "mean_miss_dist_m": 12123,
+          "min_miss_dist_m": 341,
+          "hits": 1,
+          "maneuver_pct": {
+            "FAST_APPROACH": 54.7,
+            "EXTEND": 35.3,
+            "ZONE_RESET": 9.4,
+            "DIRECT_APPROACH": 0.5,
+            "NONE": 0.2
+          }
+        },
+        "blue": {
+          "aircraft": [
+            "blue_1",
+            "blue_2"
+          ],
+          "alive_at_end": [
+            "blue_1"
+          ],
+          "lost": [
+            "blue_2"
+          ],
+          "shots": 8,
+          "shots_by_aircraft": {
+            "blue_1": 4,
+            "blue_2": 4
+          },
+          "first_shot_s": 217.0,
+          "mean_launch_range_km": 50.3,
+          "launch_ranges_km": [
+            59.5,
+            60.9,
+            59.7,
+            45.6,
+            58.8,
+            33.9,
+            53.9,
+            29.8
+          ],
+          "mean_miss_dist_m": 3149,
+          "min_miss_dist_m": 91,
+          "hits": 1,
+          "maneuver_pct": {
+            "EXTEND": 44.5,
+            "FAST_APPROACH": 36.4,
+            "CRANK_SUPPORT": 13.0,
+            "ZONE_RESET": 4.9,
+            "DIRECT_APPROACH": 0.6,
+            "CLIMB_POSITION": 0.4,
+            "NONE": 0.1
+          }
+        }
+      },
+      "shots": [
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 162.0,
+          "flight_s": 62.0,
+          "launch_range_km": 56.8,
+          "launch_alt_m": 8948.0,
+          "launch_speed_mps": 330.8,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 9000.0,
+          "target_speed_mps": 339.2,
+          "min_dist_m": 16935
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 217.0,
+          "flight_s": 54.0,
+          "launch_range_km": 59.5,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 4931.0,
+          "target_speed_mps": 347.3,
+          "min_dist_m": 2162
+        },
+        {
+          "launcher": "red_1",
+          "side": "red",
+          "target": "blue_1",
+          "launch_s": 222.0,
+          "flight_s": 61.0,
+          "launch_range_km": 57.8,
+          "launch_alt_m": 8940.0,
+          "launch_speed_mps": 330.8,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 8996.0,
+          "target_speed_mps": 315.5,
+          "min_dist_m": 28069
+        },
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_1",
+          "launch_s": 238.0,
+          "flight_s": 69.0,
+          "launch_range_km": 48.5,
+          "launch_alt_m": 5603.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 8326.0,
+          "target_speed_mps": 322.7,
+          "min_dist_m": 12898
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 271.0,
+          "flight_s": 57.0,
+          "launch_range_km": 60.9,
+          "launch_alt_m": 4045.0,
+          "launch_speed_mps": 341.0,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "ZONE_RESET",
+          "target_alt_m": 5520.0,
+          "target_speed_mps": 282.1,
+          "min_dist_m": 3772
+        },
+        {
+          "launcher": "red_1",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 298.0,
+          "flight_s": 52.0,
+          "launch_range_km": 47.4,
+          "launch_alt_m": 5532.0,
+          "launch_speed_mps": 339.5,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 6080.0,
+          "target_speed_mps": 288.3,
+          "min_dist_m": 9454
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 342.0,
+          "flight_s": 71.0,
+          "launch_range_km": 59.7,
+          "launch_alt_m": 4545.0,
+          "launch_speed_mps": 323.3,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 7913.0,
+          "target_speed_mps": 340.5,
+          "min_dist_m": 7308
+        },
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_1",
+          "launch_s": 364.0,
+          "flight_s": 60.0,
+          "launch_range_km": 47.6,
+          "launch_alt_m": 8913.0,
+          "launch_speed_mps": 329.1,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 6125.0,
+          "target_speed_mps": 288.4,
+          "min_dist_m": 8762
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 389.0,
+          "flight_s": 66.0,
+          "launch_range_km": 45.6,
+          "launch_alt_m": 6455.0,
+          "launch_speed_mps": 348.3,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 7446.0,
+          "target_speed_mps": 343.1,
+          "min_dist_m": 3715
+        },
+        {
+          "launcher": "red_1",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 396.0,
+          "flight_s": 61.0,
+          "launch_range_km": 42.3,
+          "launch_alt_m": 7932.0,
+          "launch_speed_mps": 328.8,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 6959.0,
+          "target_speed_mps": 288.1,
+          "min_dist_m": 8399
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 443.0,
+          "flight_s": 54.0,
+          "launch_range_km": 58.8,
+          "launch_alt_m": 4832.0,
+          "launch_speed_mps": 336.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 3986.0,
+          "target_speed_mps": 311.2,
+          "min_dist_m": 3383
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 491.0,
+          "flight_s": 51.0,
+          "launch_range_km": 33.9,
+          "launch_alt_m": 8411.0,
+          "launch_speed_mps": 318.9,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 3719.0,
+          "target_speed_mps": 340.9,
+          "min_dist_m": 894
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 501.0,
+          "flight_s": 54.0,
+          "launch_range_km": 53.9,
+          "launch_alt_m": 4811.0,
+          "launch_speed_mps": 353.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 5121.0,
+          "target_speed_mps": 353.8,
+          "min_dist_m": 3864
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 549.0,
+          "flight_s": 51.0,
+          "launch_range_km": 29.8,
+          "launch_alt_m": 8104.0,
+          "launch_speed_mps": 334.1,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 5460.0,
+          "target_speed_mps": 339.3,
+          "min_dist_m": 91,
+          "hit": true
+        },
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 656.0,
+          "flight_s": 34.0,
+          "launch_range_km": 32.4,
+          "launch_alt_m": 8950.0,
+          "launch_speed_mps": 329.5,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 3858.0,
+          "target_speed_mps": 346.4,
+          "min_dist_m": 341,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "match": 884,
+      "our_player": "CR7.5",
+      "confirmed_zip": "SkateGuard_v3_1_0.zip",
+      "opponent": "airprofly-v3.2",
+      "our_side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "replay_sha256": "7b62fa21562eeee3381c785a4e64f405928f8ffa3782fb3ac16e682dd64e0dc1",
+      "trajectory_fingerprint": "f6b98e2a454c082de63f073cf8291a40f36dddcbfeb0634316e449d1d724cddb",
+      "summary": {
+        "red": {
+          "aircraft": [
+            "red_1",
+            "red_2"
+          ],
+          "alive_at_end": [
+            "red_1",
+            "red_2"
+          ],
+          "lost": [],
+          "shots": 6,
+          "shots_by_aircraft": {
+            "red_1": 2,
+            "red_2": 4
+          },
+          "first_shot_s": 177.0,
+          "mean_launch_range_km": 46.0,
+          "launch_ranges_km": [
+            46.9,
+            43.8,
+            48.9,
+            45.3,
+            48.3,
+            42.8
+          ],
+          "mean_miss_dist_m": 25528,
+          "min_miss_dist_m": 5045,
+          "hits": 0,
+          "maneuver_pct": {
+            "FAST_APPROACH": 43.6,
+            "EXTEND": 27.0,
+            "DIRECT_APPROACH": 18.4,
+            "ZONE_RESET": 10.7,
+            "NONE": 0.1
+          }
+        },
+        "blue": {
+          "aircraft": [
+            "blue_1",
+            "blue_2"
+          ],
+          "alive_at_end": [
+            "blue_1",
+            "blue_2"
+          ],
+          "lost": [],
+          "shots": 8,
+          "shots_by_aircraft": {
+            "blue_1": 4,
+            "blue_2": 4
+          },
+          "first_shot_s": 179.0,
+          "mean_launch_range_km": 56.7,
+          "launch_ranges_km": [
+            59.3,
+            60.5,
+            57.0,
+            49.3,
+            59.9,
+            56.9,
+            51.1,
+            59.6
+          ],
+          "mean_miss_dist_m": 8451,
+          "min_miss_dist_m": 1538,
+          "hits": 0,
+          "maneuver_pct": {
+            "EXTEND": 45.8,
+            "FAST_APPROACH": 36.3,
+            "CRANK_SUPPORT": 14.3,
+            "ZONE_RESET": 3.0,
+            "CLIMB_POSITION": 0.4,
+            "NONE": 0.1
+          }
+        }
+      },
+      "shots": [
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 177.0,
+          "flight_s": 67.0,
+          "launch_range_km": 46.9,
+          "launch_alt_m": 8948.0,
+          "launch_speed_mps": 330.7,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 9000.0,
+          "target_speed_mps": 339.2,
+          "min_dist_m": 5045
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 179.0,
+          "flight_s": 77.0,
+          "launch_range_km": 59.3,
+          "launch_alt_m": 8980.0,
+          "launch_speed_mps": 334.7,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 9000.0,
+          "target_speed_mps": 339.2,
+          "min_dist_m": 1538
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 187.0,
+          "flight_s": 69.0,
+          "launch_range_km": 60.5,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.1,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 8378.0,
+          "target_speed_mps": 305.0,
+          "min_dist_m": 12033
+        },
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 197.0,
+          "flight_s": 19.0,
+          "launch_range_km": 43.8,
+          "launch_alt_m": 7618.0,
+          "launch_speed_mps": 307.6,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 7822.0,
+          "target_speed_mps": 301.4,
+          "min_dist_m": 43657
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 235.0,
+          "flight_s": 66.0,
+          "launch_range_km": 57.0,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 331.6,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 5276.0,
+          "target_speed_mps": 312.6,
+          "min_dist_m": 13426
+        },
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_1",
+          "launch_s": 261.0,
+          "flight_s": 44.0,
+          "launch_range_km": 48.9,
+          "launch_alt_m": 3681.0,
+          "launch_speed_mps": 339.1,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 9003.0,
+          "target_speed_mps": 278.9,
+          "min_dist_m": 48705
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 318.0,
+          "flight_s": 52.0,
+          "launch_range_km": 49.3,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.1,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "ZONE_RESET",
+          "target_alt_m": 4305.0,
+          "target_speed_mps": 279.9,
+          "min_dist_m": 11874
+        },
+        {
+          "launcher": "red_2",
+          "side": "red",
+          "target": "blue_1",
+          "launch_s": 329.0,
+          "flight_s": 59.0,
+          "launch_range_km": 45.3,
+          "launch_alt_m": 4563.0,
+          "launch_speed_mps": 310.5,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 8996.0,
+          "target_speed_mps": 297.0,
+          "min_dist_m": 18066
+        },
+        {
+          "launcher": "red_1",
+          "side": "red",
+          "target": "blue_1",
+          "launch_s": 330.0,
+          "flight_s": 63.0,
+          "launch_range_km": 48.3,
+          "launch_alt_m": 4012.0,
+          "launch_speed_mps": 340.3,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 8996.0,
+          "target_speed_mps": 297.1,
+          "min_dist_m": 22210
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 330.0,
+          "flight_s": 82.0,
+          "launch_range_km": 59.9,
+          "launch_alt_m": 7577.0,
+          "launch_speed_mps": 342.4,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 4012.0,
+          "target_speed_mps": 340.3,
+          "min_dist_m": 12475
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 378.0,
+          "flight_s": 68.0,
+          "launch_range_km": 56.9,
+          "launch_alt_m": 8994.0,
+          "launch_speed_mps": 333.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "ZONE_RESET",
+          "target_alt_m": 4122.0,
+          "target_speed_mps": 291.6,
+          "min_dist_m": 4987
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 426.0,
+          "flight_s": 57.0,
+          "launch_range_km": 51.1,
+          "launch_alt_m": 9001.0,
+          "launch_speed_mps": 333.4,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "EXTEND",
+          "target_alt_m": 4096.0,
+          "target_speed_mps": 337.1,
+          "min_dist_m": 9405
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 441.0,
+          "flight_s": 71.0,
+          "launch_range_km": 59.6,
+          "launch_alt_m": 3956.0,
+          "launch_speed_mps": 352.8,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "DIRECT_APPROACH",
+          "target_alt_m": 7708.0,
+          "target_speed_mps": 280.9,
+          "min_dist_m": 1873
+        },
+        {
+          "launcher": "red_1",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 451.0,
+          "flight_s": 51.0,
+          "launch_range_km": 42.8,
+          "launch_alt_m": 3967.0,
+          "launch_speed_mps": 339.0,
+          "launch_maneuver": "EXTEND",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 8992.0,
+          "target_speed_mps": 275.2,
+          "min_dist_m": 15487
+        }
+      ]
+    },
+    {
+      "match": 878,
+      "our_player": "CR7.5",
+      "confirmed_zip": "SkateGuard_v3_1_0.zip",
+      "opponent": "wall_bt_p12",
+      "our_side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "replay_sha256": "410871a243f11b2b2a7872ba659a438ed4c02c13f328d353b6e2513841dd3fa5",
+      "trajectory_fingerprint": "9584dec274dec79aa0324a7641f475bb0458ea05c3ca16c0b1bd0ae761143fee",
+      "summary": {
+        "red": {
+          "aircraft": [
+            "red_1",
+            "red_2"
+          ],
+          "alive_at_end": [
+            "red_1",
+            "red_2"
+          ],
+          "lost": [],
+          "shots": 1,
+          "shots_by_aircraft": {
+            "red_1": 1,
+            "red_2": 0
+          },
+          "first_shot_s": 193.0,
+          "mean_launch_range_km": 56.4,
+          "launch_ranges_km": [
+            56.4
+          ],
+          "mean_miss_dist_m": 18110,
+          "min_miss_dist_m": 18110,
+          "hits": 0,
+          "maneuver_pct": {
+            "DESCEND_ACCELERATE": 28.8,
+            "CLIMB_POSITION": 19.0,
+            "FAST_APPROACH": 17.2,
+            "CRANK_SUPPORT": 15.1,
+            "OFFSET_APPROACH": 12.2,
+            "EXTEND": 6.7,
+            "BEAM_DEFEND": 0.8,
+            "NONE": 0.1
+          }
+        },
+        "blue": {
+          "aircraft": [
+            "blue_1",
+            "blue_2"
+          ],
+          "alive_at_end": [
+            "blue_1",
+            "blue_2"
+          ],
+          "lost": [],
+          "shots": 8,
+          "shots_by_aircraft": {
+            "blue_1": 4,
+            "blue_2": 4
+          },
+          "first_shot_s": 189.0,
+          "mean_launch_range_km": 48.4,
+          "launch_ranges_km": [
+            59.0,
+            59.3,
+            41.8,
+            59.8,
+            41.8,
+            42.0,
+            41.8,
+            41.6
+          ],
+          "mean_miss_dist_m": 5555,
+          "min_miss_dist_m": 2669,
+          "hits": 0,
+          "maneuver_pct": {
+            "FAST_APPROACH": 50.4,
+            "EXTEND": 30.8,
+            "CRANK_SUPPORT": 16.8,
+            "ZONE_RESET": 1.5,
+            "CLIMB_POSITION": 0.4,
+            "NONE": 0.1
+          }
+        }
+      },
+      "shots": [
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 189.0,
+          "flight_s": 61.0,
+          "launch_range_km": 59.0,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "FAST_APPROACH",
+          "target_alt_m": 9000.0,
+          "target_speed_mps": 339.2,
+          "min_dist_m": 11784
+        },
+        {
+          "launcher": "red_1",
+          "side": "red",
+          "target": "blue_2",
+          "launch_s": 193.0,
+          "flight_s": 65.0,
+          "launch_range_km": 56.4,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "CRANK_SUPPORT",
+          "target_alt_m": 8997.0,
+          "target_speed_mps": 318.8,
+          "min_dist_m": 18110
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 212.0,
+          "flight_s": 69.0,
+          "launch_range_km": 59.3,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "OFFSET_APPROACH",
+          "target_alt_m": 9010.0,
+          "target_speed_mps": 278.0,
+          "min_dist_m": 4666
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 285.0,
+          "flight_s": 66.0,
+          "launch_range_km": 41.8,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "CLIMB_POSITION",
+          "target_alt_m": 4373.0,
+          "target_speed_mps": 289.9,
+          "min_dist_m": 3953
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 324.0,
+          "flight_s": 64.0,
+          "launch_range_km": 59.8,
+          "launch_alt_m": 4954.0,
+          "launch_speed_mps": 353.9,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "CLIMB_POSITION",
+          "target_alt_m": 7368.0,
+          "target_speed_mps": 266.3,
+          "min_dist_m": 5864
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 392.0,
+          "flight_s": 65.0,
+          "launch_range_km": 41.8,
+          "launch_alt_m": 9014.0,
+          "launch_speed_mps": 339.3,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "CLIMB_POSITION",
+          "target_alt_m": 4220.0,
+          "target_speed_mps": 299.8,
+          "min_dist_m": 4093
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 401.0,
+          "flight_s": 65.0,
+          "launch_range_km": 42.0,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "CLIMB_POSITION",
+          "target_alt_m": 4887.0,
+          "target_speed_mps": 276.4,
+          "min_dist_m": 6378
+        },
+        {
+          "launcher": "blue_2",
+          "side": "blue",
+          "target": "red_1",
+          "launch_s": 479.0,
+          "flight_s": 69.0,
+          "launch_range_km": 41.8,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.3,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "CLIMB_POSITION",
+          "target_alt_m": 5806.0,
+          "target_speed_mps": 273.7,
+          "min_dist_m": 5032
+        },
+        {
+          "launcher": "blue_1",
+          "side": "blue",
+          "target": "red_2",
+          "launch_s": 509.0,
+          "flight_s": 45.0,
+          "launch_range_km": 41.6,
+          "launch_alt_m": 9000.0,
+          "launch_speed_mps": 339.2,
+          "launch_maneuver": "FAST_APPROACH",
+          "target_maneuver": "CLIMB_POSITION",
+          "target_alt_m": 8100.0,
+          "target_speed_mps": 263.1,
+          "min_dist_m": 2669
+        }
+      ]
+    }
+  ]
+}
