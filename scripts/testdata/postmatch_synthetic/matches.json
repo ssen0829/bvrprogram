@@ -1,0 +1,22 @@
+[
+  {
+    "opponent": "syn",
+    "side": "red",
+    "repeat": 0,
+    "outcome": "win",
+    "result": "red_win"
+  },
+  {
+    "opponent": "syn",
+    "side": "red",
+    "repeat": 1,
+    "outcome": "error"
+  },
+  {
+    "opponent": "syn",
+    "side": "red",
+    "repeat": 2,
+    "outcome": "win",
+    "result": "red_win"
+  }
+]

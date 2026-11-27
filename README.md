@@ -77,9 +77,24 @@ raw 导弹不是可直接填入 `target_select` 的目标。
 - `manifest.json`：源码 SHA256、对手及运行参数。
 - `agent_source/`：冻结的策略源码，后续修改不会改变新工具启动的实验。
 - `matches.json` / `matches.csv`、`summary.json`、`REPORT.md`：逐局结果与汇总。
-- 每局 `red.jsonl`、`blue.jsonl`：动作、阶段、事件、来弹和己方导弹。
+- 每局 `red.jsonl`、`blue.jsonl`：动作、阶段、事件、来弹和己方导弹（新实验另含 `frame` 与各机 `targets`）。
 - 每局 `console.log`、`mission.log` 与 `replays/*.acmi`。
 - 新评估另存 `frames.jsonl`（含最后一步）、`missile_outcomes.json`，及带真实命中/近失事件文字的 `_diagnostic.acmi`。诊断回放保留原始采样轨迹，不代表提高了采样频率。
+
+## 逐局复盘（postmatch）
+
+只读复盘工具：读取实验目录的逐帧日志，按「证据 → 检查 → 记录」输出结构化发现。
+
+```powershell
+$python = '.\bvr-mission-20261126\.venv\Scripts\python.exe'
+& $python scripts/postmatch_review.py --experiment experiments/<实验目录> --self-check --agent releases/SkateGuard_v3_2_0/player.py
+& $python scripts/test_postmatch_review.py
+& $python scripts/test_trace_fields.py
+```
+
+输出 `<实验目录>/postmatch/findings.json` 与 `report.md`。每条发现包含分类（已确认问题 / 待验证假设 / 缺失证据）、严重度、对局、阵营、飞机、帧（缺失时明确写缺失）、仿真时间、证据文件行号、阶段/机动/最终动作、检查命令与结果。
+
+`releases/SkateGuard_v3_2_0_trace/` 是仅增加 `frame`/`jets` 日志字段的诊断候选，战术与 3.2 基线逐帧一致；详细说明见其 `CANDIDATE.md` 与 `reports/postmatch_review_20261127.md`。
 
 用 Tacview 打开 ACMI。未实际打开 Tacview 检查的回放，仅保证文件已生成。
 不要仅以 `active_track_count` 判断命中；TTC 是径向估计，也不保证拦截时间。
