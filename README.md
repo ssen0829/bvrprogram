@@ -1,5 +1,8 @@
 # BVR 2v2 策略开发
 
+最新试投候选为 `releases/SkateGuard_v3_0_0/player.py`，详见 [RELEASE_v3_0.md](RELEASE_v3_0.md)。
+新机器先读 [TEAM_SETUP.md](TEAM_SETUP.md)。`my_agent` 是早期开发版本，不能代表最新候选。
+
 当前项目已在 Windows Docker Desktop（Linux/WSL2）和 Python 3.12 上跑通。
 Docker 数据目录为 D 盘；策略、虚拟环境、实验和回放也放在本项目内。
 
