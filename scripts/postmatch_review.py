@@ -369,14 +369,24 @@ def check_match(m: Match, f: Findings, exp_root: Path, default_check: str) -> No
 
         # Defense state changes happen inside flight.update before this frame's
         # decisions/actions. Apply them first so a same-frame defense_exit is not
-        # mistaken for "launching while defending".
+        # mistaken for "launching while defending". The recorded entry also keeps
+        # the inbound threat's range, so launches during the early (non-urgent)
+        # defense window can be told apart from launches while fleeing.
         for ev in events:
             if not isinstance(ev, dict):
                 continue
             kind = ev.get("event")
             jet = ev.get("jet")
             if kind == "defense_enter" and jet:
-                defending[jet] = (float(ev["t"]) if isinstance(ev.get("t"), (int, float)) else t, lineno)
+                threat = ev.get("threat")
+                thr_range = None
+                if isinstance(threat, dict):
+                    try:
+                        thr_range = float(threat.get("range_m"))
+                    except (TypeError, ValueError):
+                        thr_range = None
+                defending[jet] = (float(ev["t"]) if isinstance(ev.get("t"), (int, float)) else t,
+                                  lineno, thr_range)
             elif kind == "defense_exit" and jet:
                 defending.pop(jet, None)
 
@@ -407,13 +417,27 @@ def check_match(m: Match, f: Findings, exp_root: Path, default_check: str) -> No
                           check=default_check, result="非法组合",
                           conclusion="发射必须绑定当帧有效目标索引；该帧可能被平台拒绝。")
                 if pid in defending:
-                    f.add(code="PM-DEF-001", category=CAT_CONFIRMED, severity="high",
-                          title="防御状态下仍申请发射", match=m.name, side=side, aircraft=pid,
-                          frame=frame_s, sim_time=t, evidence=[f"{log_rel}:{lineno}"],
-                          action=json.dumps(action, ensure_ascii=False),
-                          fact="该机仍在 defense 保持窗口内却给出 launch_select=1。",
-                          check=default_check, result="与 shot_window 规则冲突",
-                          conclusion="检查防御门控是否被绕过或日志顺序错误。")
+                    entry = defending[pid]
+                    thr_range = entry[2] if len(entry) > 2 else None
+                    urgent = thr_range is not None and thr_range <= 32000.0
+                    if urgent:
+                        f.add(code="PM-DEF-001", category=CAT_CONFIRMED, severity="high",
+                              title="防御状态下仍申请发射", match=m.name, side=side, aircraft=pid,
+                              frame=frame_s, sim_time=t, evidence=[f"{log_rel}:{lineno}"],
+                              action=json.dumps(action, ensure_ascii=False),
+                              fact=f"该机仍在 defense 保持窗口内(威胁 {thr_range:.0f} m, 已到 urgent 段)却给出 launch_select=1。",
+                              check=default_check, result="逃跑段发射, 与防御语义冲突",
+                              conclusion="检查防御门控是否被绕过或日志顺序错误。")
+                    else:
+                        f.add(code="PM-DEF-001", category=CAT_HYPOTHESIS, severity="low",
+                              title="防御窗口早期申请发射", match=m.name, side=side, aircraft=pid,
+                              frame=frame_s, sim_time=t, evidence=[f"{log_rel}:{lineno}"],
+                              action=json.dumps(action, ensure_ascii=False),
+                              fact=(f"defense 窗口内 launch_select=1；威胁距离 "
+                                    f"{thr_range:.0f} m" if thr_range is not None
+                                    else "defense 窗口内 launch_select=1；威胁距离未知"),
+                              check=default_check, result="shoot-through 设计允许防御早期完成齐射",
+                              conclusion="若该版本有意移除防御发射门控(shoot_through 系)则为预期行为；否则为门控绕过。")
 
         # 事件：阶段链与防御
         for ev in events:
@@ -546,13 +570,27 @@ def check_match(m: Match, f: Findings, exp_root: Path, default_check: str) -> No
                               fact="launch=True 但 target 为空", check=default_check,
                               result="目标缺失", conclusion="无法建立发射与目标的关联。")
                     if pid in defending:
-                        f.add(code="PM-DEF-001", category=CAT_CONFIRMED, severity="high",
-                              title="防御状态下仍记录发射", match=m.name, side=side,
-                              aircraft=pid, frame=frame_s, sim_time=t,
-                              evidence=[f"{log_rel}:{lineno}"],
-                              fact="决策 launch=True 时该机处于 defense 窗口。",
-                              check=default_check, result="与防御门控冲突",
-                              conclusion="需检查 commit/shot_window 的防御门控。")
+                        entry = defending[pid]
+                        thr_range = entry[2] if len(entry) > 2 else None
+                        urgent = thr_range is not None and thr_range <= 32000.0
+                        if urgent:
+                            f.add(code="PM-DEF-001", category=CAT_CONFIRMED, severity="high",
+                                  title="防御状态下仍记录发射", match=m.name, side=side,
+                                  aircraft=pid, frame=frame_s, sim_time=t,
+                                  evidence=[f"{log_rel}:{lineno}"],
+                                  fact=f"决策 launch=True 时该机处于 defense 窗口(威胁 {thr_range:.0f} m, urgent 段)。",
+                                  check=default_check, result="逃跑段发射, 与防御语义冲突",
+                                  conclusion="需检查 commit/shot_window 的防御门控。")
+                        else:
+                            f.add(code="PM-DEF-001", category=CAT_HYPOTHESIS, severity="low",
+                                  title="防御窗口早期记录发射", match=m.name, side=side,
+                                  aircraft=pid, frame=frame_s, sim_time=t,
+                                  evidence=[f"{log_rel}:{lineno}"],
+                                  fact=(f"决策 launch=True 时该机处于 defense 窗口；威胁距离 "
+                                        f"{thr_range:.0f} m" if thr_range is not None
+                                        else "决策 launch=True 时该机处于 defense 窗口；威胁距离未知"),
+                                  check=default_check, result="shoot-through 设计允许防御早期完成齐射",
+                                  conclusion="shoot_through 系版本为预期行为；否则需检查防御门控。")
                     # 目标索引 → 名称映射（仅在日志提供 targets 时）
                     if isinstance(action, dict) and isinstance(targets, dict) and pid in targets:
                         names = targets.get(pid)
