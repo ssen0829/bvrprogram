@@ -1,0 +1,16 @@
+{
+  "agent": {
+    "defense": true,
+    "dynamic_launch": false,
+    "threat_range_m": 45000,
+    "urgent_range_m": 45000,
+    "threat_ttc_s": 45,
+    "defense_hold_s": 20
+  },
+  "wall": {
+    "skate_shot_range_m": 60000,
+    "dor_m": 45000,
+    "mrr_m": 60000,
+    "out_policy": "skate"
+  }
+}
