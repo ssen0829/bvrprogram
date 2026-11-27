@@ -79,7 +79,7 @@ def worker(args):
         handles.append(f)
         def wrapped(obs):
             actions = step(obs)
-            if any((Path(path).parent/sub/'adaptive.py').exists() for sub in ('core','skateguard_core')):
+            if any(sub.is_dir() and (sub/'adaptive.py').exists() for sub in Path(path).parent.iterdir()):
                 from package import validate_action
                 for pid, action in actions.items():
                     validate_action(action)
@@ -92,6 +92,11 @@ def worker(args):
             enemies = raw.get('blue' if side == 'red' else 'red') or {}
             missiles = {n: p for n,p in enemies.items() if isinstance(p,dict) and p.get('entity_type') == 'missile'}
             record = dict(time=raw.get('time'), actions=actions, events=getattr(player,'last_events',[]),
+                          step_index=getattr(player,'step_index',None),
+                          radar_targets={pid:[t.get('name') for t in ((snap.get('obs') or {}).get('targets') or []) if isinstance(t,dict)] for pid,snap in obs.items()},
+                          sorted_targets=getattr(flight,'sort',{}),
+                          defense_reference=getattr(flight,'defense_reference',{}),
+                          weapon_gates=getattr(flight,'weapon_gates',{}),
                           decisions=getattr(player,'last_decisions',[]), incoming=missiles,
                           phase=getattr(getattr(flight,'phase',None),'value',None),
                           own_missiles={n:p for n,p in (raw.get(side) or {}).items() if isinstance(p,dict) and p.get('entity_type')=='missile'},

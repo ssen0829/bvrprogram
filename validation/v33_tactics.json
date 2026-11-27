@@ -1,0 +1,1897 @@
+{
+  "note": "Command ranges precede delayed launches. Hits/misses use official simulator events, not ACMI proximity attribution.",
+  "experiments": [
+    {
+      "experiment": "20261127_234033_recover33",
+      "source_fingerprint": "d9a65d7ddb124c809433b68a8fe321c7f378cf80c58ec58209516dee31229d74",
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            55.28,
+            53.97,
+            50.73,
+            50.44,
+            50.17
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 6,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            54.73,
+            53.84,
+            61.47,
+            52.54,
+            61.93
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            55.28,
+            53.97,
+            50.73,
+            50.44,
+            50.17
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 6,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            54.73,
+            53.84,
+            61.47,
+            52.54,
+            61.93
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.68,
+            61.62,
+            51.96,
+            61.81
+          ],
+          "first_request_s": 155.0,
+          "first_defense_s": 229.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 159.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.93,
+            61.63,
+            52.65,
+            61.59
+          ],
+          "first_request_s": 154.0,
+          "first_defense_s": 229.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 158.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.5,
+            61.9,
+            53.96,
+            41.63
+          ],
+          "first_request_s": 176.0,
+          "first_defense_s": 213.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 180.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.5,
+            61.62,
+            53.67,
+            41.04
+          ],
+          "first_request_s": 176.0,
+          "first_defense_s": 213.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 180.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234033_quality33",
+      "source_fingerprint": "c20d1503445a23027a61a510eb2620cbb180d71dcb830adea74678de85f67878",
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            53.75,
+            53.99,
+            47.85,
+            43.31,
+            44.49
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 8,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            53.72,
+            52.82,
+            53.51,
+            53.73,
+            23.33,
+            53.54
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 8,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 6,
+            "hits": 1,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            53.75,
+            53.99,
+            47.85,
+            43.31,
+            44.49
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 8,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            53.72,
+            52.82,
+            53.51,
+            53.73,
+            23.33,
+            53.54
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 8,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 6,
+            "hits": 1,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.68,
+            61.62,
+            51.96,
+            53.82
+          ],
+          "first_request_s": 155.0,
+          "first_defense_s": 229.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 159.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.93,
+            61.63,
+            52.65,
+            53.58
+          ],
+          "first_request_s": 154.0,
+          "first_defense_s": 229.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 158.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.5,
+            61.9,
+            47.88,
+            40.88
+          ],
+          "first_request_s": 176.0,
+          "first_defense_s": 213.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 180.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.5,
+            61.62,
+            47.96,
+            40.33
+          ],
+          "first_request_s": 176.0,
+          "first_defense_s": 213.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 180.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234033_tempo33",
+      "source_fingerprint": "a96f1ef060bd9fdbc5f3def2c81208443715534cef9157218602bfb9ea0af87e",
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            51.34,
+            45.75,
+            43.11
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 184.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "blue",
+          "outcome": "loss",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            53.34,
+            47.7,
+            44.64
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 184.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            51.34,
+            45.75,
+            43.11
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 184.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "blue",
+          "outcome": "loss",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            53.34,
+            47.7,
+            44.64
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 184.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.68,
+            61.61,
+            53.86
+          ],
+          "first_request_s": 155.0,
+          "first_defense_s": 199.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 159.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.93,
+            61.62,
+            53.89
+          ],
+          "first_request_s": 154.0,
+          "first_defense_s": 199.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 158.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.5,
+            53.32,
+            61.9
+          ],
+          "first_request_s": 176.0,
+          "first_defense_s": 212.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 180.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.5,
+            53.26,
+            61.62
+          ],
+          "first_request_s": 176.0,
+          "first_defense_s": 212.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 180.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234225_quality33_random",
+      "source_fingerprint": "c20d1503445a23027a61a510eb2620cbb180d71dcb830adea74678de85f67878",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.81,
+            61.38,
+            53.5
+          ],
+          "first_request_s": 323.0,
+          "first_defense_s": 104.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 327.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.71,
+            61.46,
+            53.48
+          ],
+          "first_request_s": 310.0,
+          "first_defense_s": 104.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 314.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.93,
+            43.25,
+            61.92,
+            42.05
+          ],
+          "first_request_s": 339.0,
+          "first_defense_s": 109.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 343.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.86,
+            39.4,
+            53.37
+          ],
+          "first_request_s": 399.0,
+          "first_defense_s": 107.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 403.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.64,
+            53.07,
+            53.25
+          ],
+          "first_request_s": 253.0,
+          "first_defense_s": 166.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 257.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.81,
+            41.88,
+            53.69,
+            62.0
+          ],
+          "first_request_s": 307.0,
+          "first_defense_s": 121.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 311.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.49,
+            35.67,
+            53.43,
+            61.37
+          ],
+          "first_request_s": 328.0,
+          "first_defense_s": 147.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 332.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.85,
+            61.47,
+            47.73,
+            38.28,
+            48.0
+          ],
+          "first_request_s": 360.0,
+          "first_defense_s": 194.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 364.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2,
+            "missed": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.85,
+            61.92,
+            53.42
+          ],
+          "first_request_s": 246.0,
+          "first_defense_s": 319.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 250.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 5,
+          "request_ranges_km": [
+            57.81,
+            55.26,
+            43.11,
+            53.92,
+            53.93
+          ],
+          "first_request_s": 338.0,
+          "first_defense_s": 204.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 342.0,
+          "terminal_outcomes": {
+            "missed": 1,
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234344_quality33_pressure",
+      "source_fingerprint": "c20d1503445a23027a61a510eb2620cbb180d71dcb830adea74678de85f67878",
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.85,
+            47.97,
+            38.01,
+            36.76
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 186.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 4,
+            "hits": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "loss",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.85,
+            47.82,
+            37.92,
+            53.71
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 186.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5
+          }
+        },
+        {
+          "opponent": "experiments/candidates/guardian/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            53.66,
+            53.83,
+            47.84,
+            43.15,
+            39.33
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 172.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        },
+        {
+          "opponent": "experiments/candidates/guardian/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            53.79,
+            52.59,
+            53.91
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 172.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5
+          }
+        },
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "red",
+          "outcome": "loss",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.59,
+            61.82,
+            48.85,
+            47.68
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 192.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 4
+          }
+        },
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.59,
+            61.82,
+            49.13,
+            43.84
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 192.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 3,
+            "hits": 1
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234344_v32_pressure_control",
+      "source_fingerprint": "b6cb43e21ed3a46a31609b2ae7838c39112a923766497636edb1471bf50161e2",
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 8,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            61.77,
+            61.39,
+            46.59,
+            61.88,
+            40.23,
+            56.81
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 185.0,
+          "observed_missiles": 8,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 8
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 8,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            61.67,
+            61.71,
+            61.49,
+            61.99,
+            61.59,
+            61.48
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 185.0,
+          "observed_missiles": 8,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 8
+          }
+        },
+        {
+          "opponent": "experiments/candidates/guardian/player.py",
+          "side": "red",
+          "outcome": "loss",
+          "request_count": 0,
+          "request_ranges_km": [],
+          "first_request_s": null,
+          "first_defense_s": 172.0,
+          "observed_missiles": 0,
+          "first_observed_missile_s": null,
+          "terminal_outcomes": {}
+        },
+        {
+          "opponent": "experiments/candidates/guardian/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 1,
+          "request_ranges_km": [
+            53.16
+          ],
+          "first_request_s": 708.0,
+          "first_defense_s": 172.0,
+          "observed_missiles": 1,
+          "first_observed_missile_s": 712.0,
+          "terminal_outcomes": {
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 8,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            47.81,
+            47.86,
+            40.49,
+            34.52,
+            55.34,
+            42.6
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 289.0,
+          "observed_missiles": 8,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 5,
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 8,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            47.88,
+            47.79,
+            40.52,
+            34.44,
+            53.82,
+            50.11
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 290.0,
+          "observed_missiles": 8,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 5,
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234523_balanced33",
+      "source_fingerprint": "a6b52893ea9faa727869c072a577a5e6a80a684a0164e2f5a4d3bfb0441ebb9e",
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.85,
+            51.87,
+            47.8,
+            43.97,
+            37.58,
+            24.43
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 186.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5,
+            "hits": 2
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.85,
+            51.93,
+            47.6,
+            43.46,
+            38.05,
+            26.14
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 186.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5,
+            "hits": 2
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            55.28,
+            52.52,
+            50.63,
+            47.05,
+            45.83
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            54.73,
+            51.58,
+            51.02,
+            51.77,
+            57.79
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "red",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            55.28,
+            52.52,
+            50.63,
+            47.05,
+            45.83
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            54.73,
+            51.58,
+            51.02,
+            51.77,
+            57.92
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.68,
+            61.62,
+            51.96,
+            57.8
+          ],
+          "first_request_s": 155.0,
+          "first_defense_s": 229.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 159.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.93,
+            61.63,
+            52.65,
+            57.57
+          ],
+          "first_request_s": 154.0,
+          "first_defense_s": 229.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 158.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.5,
+            61.9,
+            51.67,
+            41.38
+          ],
+          "first_request_s": 176.0,
+          "first_defense_s": 213.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 180.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.5,
+            61.62,
+            51.76,
+            40.82
+          ],
+          "first_request_s": 176.0,
+          "first_defense_s": 213.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 180.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234616_cooperate33",
+      "source_fingerprint": "88488841da0461e8e5464ef9d4846799707d66f52fb7c24fbb711e3f67a7fad4",
+      "matches": [
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            47.81,
+            47.86,
+            40.45,
+            34.35,
+            53.82
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 289.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 4,
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            47.88,
+            47.79,
+            40.49,
+            34.34,
+            47.72
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 290.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 4,
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            53.51,
+            53.76,
+            45.69,
+            44.28,
+            35.87
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 185.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 6,
+            "hits": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            53.91,
+            53.82,
+            42.52,
+            29.05,
+            30.98
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 185.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 4,
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            53.97,
+            53.77,
+            37.32,
+            48.76,
+            41.13
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 6,
+            "hits": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            53.97,
+            53.66,
+            37.1,
+            50.1,
+            42.55
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 6,
+            "hits": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            53.97,
+            53.77,
+            37.32,
+            48.76,
+            41.13
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 6,
+            "hits": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_1_0/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.82,
+            61.82,
+            53.97,
+            53.66,
+            37.1,
+            50.1,
+            42.55
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 179.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "missed": 6,
+            "hits": 1
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.83,
+            61.89,
+            40.76
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 199.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.84,
+            61.89,
+            40.73
+          ],
+          "first_request_s": 175.0,
+          "first_defense_s": 199.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 179.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.59,
+            61.81,
+            36.79
+          ],
+          "first_request_s": 185.0,
+          "first_defense_s": 212.0,
+          "observed_missiles": 2,
+          "first_observed_missile_s": 189.0,
+          "terminal_outcomes": {
+            "hits": 2
+          }
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.55,
+            61.6,
+            36.6
+          ],
+          "first_request_s": 185.0,
+          "first_defense_s": 212.0,
+          "observed_missiles": 2,
+          "first_observed_missile_s": 189.0,
+          "terminal_outcomes": {
+            "hits": 2
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234626_recover33_pressure",
+      "source_fingerprint": "d9a65d7ddb124c809433b68a8fe321c7f378cf80c58ec58209516dee31229d74",
+      "matches": [
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "red",
+          "outcome": "loss",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.59,
+            61.82,
+            50.69,
+            53.81
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 192.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 4
+          }
+        },
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.82,
+            51.02,
+            31.87,
+            31.97
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 192.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 3,
+            "hits": 1,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.85,
+            51.87,
+            47.8,
+            43.97,
+            37.58,
+            24.43
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 186.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5,
+            "hits": 2
+          }
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_0_0/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.85,
+            52.11,
+            47.7,
+            43.49,
+            38.05,
+            26.14
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 186.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 5,
+            "hits": 2
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234714_balanced33_pressure",
+      "source_fingerprint": "a6b52893ea9faa727869c072a577a5e6a80a684a0164e2f5a4d3bfb0441ebb9e",
+      "matches": [
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "red",
+          "outcome": "loss",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.59,
+            61.82,
+            50.69,
+            51.82
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 192.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 4
+          }
+        },
+        {
+          "opponent": "experiments/candidates/entry54/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.82,
+            51.02,
+            31.87,
+            52.92
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 192.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 3,
+            "hits": 2
+          }
+        },
+        {
+          "opponent": "experiments/candidates/guardian/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.59,
+            61.44,
+            55.2,
+            34.92,
+            33.71
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 172.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 4,
+            "hits": 1
+          }
+        },
+        {
+          "opponent": "experiments/candidates/guardian/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 7,
+          "request_ranges_km": [
+            61.59,
+            61.45,
+            54.28,
+            51.86,
+            51.83,
+            48.43,
+            46.56
+          ],
+          "first_request_s": 162.0,
+          "first_defense_s": 172.0,
+          "observed_missiles": 7,
+          "first_observed_missile_s": 166.0,
+          "terminal_outcomes": {
+            "missed": 7
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234828_cooperate33_random",
+      "source_fingerprint": "88488841da0461e8e5464ef9d4846799707d66f52fb7c24fbb711e3f67a7fad4",
+      "matches": [
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.81,
+            61.21,
+            38.98,
+            38.63
+          ],
+          "first_request_s": 323.0,
+          "first_defense_s": 104.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 327.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_11/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.71,
+            61.46,
+            53.48
+          ],
+          "first_request_s": 310.0,
+          "first_defense_s": 104.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 314.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.93,
+            43.25,
+            61.92,
+            42.05
+          ],
+          "first_request_s": 339.0,
+          "first_defense_s": 109.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 343.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_23/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            59.83,
+            36.77,
+            46.72
+          ],
+          "first_request_s": 403.0,
+          "first_defense_s": 107.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 407.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            53.06,
+            30.48,
+            53.97
+          ],
+          "first_request_s": 269.0,
+          "first_defense_s": 166.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 273.0,
+          "terminal_outcomes": {
+            "missed": 1,
+            "hits": 2
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_47/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.81,
+            41.88,
+            53.69,
+            62.0
+          ],
+          "first_request_s": 307.0,
+          "first_defense_s": 121.0,
+          "observed_missiles": 4,
+          "first_observed_missile_s": 311.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 4,
+          "request_ranges_km": [
+            61.49,
+            35.67,
+            53.43,
+            61.37
+          ],
+          "first_request_s": 328.0,
+          "first_defense_s": 147.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 332.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_89/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 5,
+          "request_ranges_km": [
+            61.85,
+            38.53,
+            47.77,
+            52.24,
+            40.18
+          ],
+          "first_request_s": 360.0,
+          "first_defense_s": 194.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 364.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2,
+            "missed": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "red",
+          "outcome": "win",
+          "request_count": 3,
+          "request_ranges_km": [
+            61.85,
+            53.42,
+            61.51
+          ],
+          "first_request_s": 246.0,
+          "first_defense_s": 319.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 250.0,
+          "terminal_outcomes": {
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 1
+          }
+        },
+        {
+          "opponent": "experiments/random_seeds/seed_131/player.py",
+          "side": "blue",
+          "outcome": "win",
+          "request_count": 5,
+          "request_ranges_km": [
+            57.81,
+            55.26,
+            43.11,
+            53.92,
+            53.93
+          ],
+          "first_request_s": 338.0,
+          "first_defense_s": 204.0,
+          "observed_missiles": 5,
+          "first_observed_missile_s": 342.0,
+          "terminal_outcomes": {
+            "missed": 1,
+            "hits": 2,
+            "unknown: no authoritative terminal event recorded": 2
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "20261127_234839_cooperate33_guardian",
+      "source_fingerprint": "88488841da0461e8e5464ef9d4846799707d66f52fb7c24fbb711e3f67a7fad4",
+      "matches": [
+        {
+          "opponent": "experiments/candidates/guardian/player.py",
+          "side": "red",
+          "outcome": "loss",
+          "request_count": 0,
+          "request_ranges_km": [],
+          "first_request_s": null,
+          "first_defense_s": 172.0,
+          "observed_missiles": 0,
+          "first_observed_missile_s": null,
+          "terminal_outcomes": {}
+        },
+        {
+          "opponent": "experiments/candidates/guardian/player.py",
+          "side": "blue",
+          "outcome": "draw",
+          "request_count": 3,
+          "request_ranges_km": [
+            59.74,
+            50.47,
+            47.65
+          ],
+          "first_request_s": 378.0,
+          "first_defense_s": 172.0,
+          "observed_missiles": 3,
+          "first_observed_missile_s": 382.0,
+          "terminal_outcomes": {
+            "missed": 3
+          }
+        }
+      ]
+    }
+  ]
+}

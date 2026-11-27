@@ -6,7 +6,7 @@ import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-os.environ['BVR_TEST_AGENT'] = os.environ.get('BVR_INDEPENDENT_AGENT','releases/SkateGuard_v3_1_0/player.py')
+os.environ['BVR_TEST_AGENT'] = os.environ.get('BVR_INDEPENDENT_AGENT','releases/SkateGuard_v3_3_0/player.py')
 sys.path.insert(0,str(ROOT/'scripts'))
 from test_agent import fixture, Contracts, module
 

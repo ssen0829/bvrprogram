@@ -1,0 +1,12 @@
+{
+  "total_trial_games": 88,
+  "total_errors": 0,
+  "release_games": 24,
+  "wins": 22,
+  "draws": 1,
+  "losses": 1,
+  "source_fingerprint": "88488841da0461e8e5464ef9d4846799707d66f52fb7c24fbb711e3f67a7fad4",
+  "opponent_sources_unchanged": true,
+  "max_observed_in_air_per_target": 2,
+  "min_same_shooter_target_request_interval_s": 48.0
+}
