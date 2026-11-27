@@ -56,7 +56,7 @@ class SyntheticFixture(unittest.TestCase):
     def test_clean_matches_have_no_action_or_time_defects(self):
         clean = {"000_syn_red", "002_syn_red"}
         bad = [x for x in self.f.items
-               if x.code in {"PM-ACT-001", "PM-ACT-002", "PM-TIME-001", "PM-ERR-001"}
+               if x.code in {"PM-ACT-001", "PM-ACT-002", "PM-TIME-001", "PM-ERR-001", "PM-DEF-001"}
                and x.match in clean]
         self.assertEqual(bad, [], f"正常样例误报：{[b.to_dict() for b in bad]}")
 

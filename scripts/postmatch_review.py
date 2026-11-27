@@ -367,6 +367,19 @@ def check_match(m: Match, f: Findings, exp_root: Path, default_check: str) -> No
         events = rec.get("events") or []
         targets = rec.get("targets") or {}
 
+        # Defense state changes happen inside flight.update before this frame's
+        # decisions/actions. Apply them first so a same-frame defense_exit is not
+        # mistaken for "launching while defending".
+        for ev in events:
+            if not isinstance(ev, dict):
+                continue
+            kind = ev.get("event")
+            jet = ev.get("jet")
+            if kind == "defense_enter" and jet:
+                defending[jet] = (float(ev["t"]) if isinstance(ev.get("t"), (int, float)) else t, lineno)
+            elif kind == "defense_exit" and jet:
+                defending.pop(jet, None)
+
         if not isinstance(actions, dict):
             f.add(code="PM-ACT-003", category=CAT_CONFIRMED, severity="medium",
                   title="actions 字段类型错误", match=m.name, side=side, sim_time=t,
@@ -466,13 +479,6 @@ def check_match(m: Match, f: Findings, exp_root: Path, default_check: str) -> No
                           frame=frame_s, sim_time=t, evidence=[f"{log_rel}:{lineno}"],
                           fact=f"event.frame={ev.get('frame')}，record.frame={int(raw_frame)}",
                           check=default_check, result="帧号错位", conclusion="事件与记录无法按帧对齐。")
-            elif kind == "defense_enter":
-                if ev.get("jet"):
-                    defending[ev["jet"]] = (float(ev["t"]) if isinstance(ev.get("t"), (int, float)) else t,
-                                            lineno)
-            elif kind == "defense_exit":
-                if ev.get("jet"):
-                    defending.pop(ev["jet"], None)
 
         rec_phase = rec.get("phase")
         if isinstance(rec_phase, str):
