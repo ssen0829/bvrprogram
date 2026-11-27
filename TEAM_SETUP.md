@@ -16,7 +16,8 @@ docker pull registry.baiyangtimes.com/cloud/afsim_mission:v1.1.12
 评测结果、原始帧和 ACMI 生成到 `experiments/`，不纳入 Git。
 
 当前平台提交为 `releases/SkateGuard_v3_3_0/`（平台名「天穹战机1.0」，外战 32 胜 9 平 5 负，版本对应为行为推断）。
-下一提交候选为 `releases/SkateGuard_v3_4_0/`（「天穹战机1.1」），本地对照与限制见 `RELEASE_v3_4.md`；尚未上传平台。
+下一提交候选为 `releases/SkateGuard_v3_5_0/`（「天穹战机1.1（稳版）」），本地对照与限制见 `RELEASE_v3_5.md`；尚未上传平台。
+`releases/SkateGuard_v3_4_0/` 是激进早手实验版，不建议上传；`releases/SkateGuard_v3_3_0/` 是平台 1.0 的源码。
 3.2 试验候选保留在 `releases/SkateGuard_v3_2_0/`，3.1 线上基线在 `releases/SkateGuard_v3_1_0/`；历史参数与限制见各自 RELEASE 文档。
 候选参数、结果和限制见 `RELEASE_v3_1.md`，平台回放发现见 `PLATFORM_FINDINGS_20261127.md`。
 本地对战不需要 GPU。不要更改官方物理参数来提高成绩。

@@ -1,7 +1,8 @@
 # BVR 2v2 策略开发
 
 最新平台提交为 `releases/SkateGuard_v3_3_0/`（平台名「天穹战机1.0」，外战 32 胜 9 平 5 负；版本对应按上传时间与首射行为推断），详见 [RELEASE_v3_4.md](RELEASE_v3_4.md) 的对照与限制。
-下一提交候选为 `releases/SkateGuard_v3_4_0/`（「天穹战机1.1」，首发 62 km + 后续 50/46/32 km，本地 10 局 7 胜 3 平 0 负），详见同一发布说明；尚未经平台验证。
+下一提交候选为 `releases/SkateGuard_v3_5_0/`（「天穹战机1.1（稳版）」：首发 62 km 仅限 ≤45°，后续 50/46/32 km；12 局本地 7 胜 5 平 0 负），详见 [RELEASE_v3_5.md](RELEASE_v3_5.md)；尚未经平台验证。
+`releases/SkateGuard_v3_4_0/` 是更激进的早手实验版（首发 62/≤60°），不建议上传，仅保留对照。
 3.2 试验候选与 3.1 基线分别见 [RELEASE_v3_2.md](RELEASE_v3_2.md)、[RELEASE_v3_1.md](RELEASE_v3_1.md)；平台回放发现见 [PLATFORM_FINDINGS_20261127.md](PLATFORM_FINDINGS_20261127.md)。
 新机器先读 [TEAM_SETUP.md](TEAM_SETUP.md)。`my_agent` 是早期开发版本，不能代表最新候选。
 

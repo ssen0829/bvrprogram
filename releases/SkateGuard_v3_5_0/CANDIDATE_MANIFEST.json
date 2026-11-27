@@ -1,0 +1,28 @@
+{
+  "candidate": "SkateGuard_v3_5_0",
+  "base": "releases/SkateGuard_v3_2_0_trace",
+  "base_source_fingerprint": "0ba391d5597b7ef63731567904d129085c3ca3478784ccbf5a89048ca0173e76",
+  "candidate_source_fingerprint": "bbad35855336dcae21314c167dfa2fa0f94805c22139e007458b1b28e17f74ad",
+  "parameters": {
+    "dir_name": null,
+    "base_package": "selective62trace_core",
+    "shot_head": 50000,
+    "shot_cross": 46000,
+    "shot_cold": 32000,
+    "defense_range": 55000,
+    "defense_ttc": 55.0,
+    "urgent_range": 40000,
+    "hold": 8.0,
+    "support_s": 35.0,
+    "interval": 45.0,
+    "max_air": 2,
+    "dor": 45000,
+    "mrr": 50000,
+    "out_min": 20.0,
+    "out_max": 55.0,
+    "early_first_shot_km": 62000,
+    "early_first_shot_aspect_deg": 45,
+    "note": "First shot per (aircraft,target) may use 62 km only when aspect <=45 deg; later shots use 50/46/32 km. Defense 55 km."
+  },
+  "note": "Tactical ablation built from 3.2 selective62; evaluate red/blue against fixed opponents."
+}
