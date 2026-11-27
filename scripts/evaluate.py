@@ -77,8 +77,11 @@ def worker(args):
         step = player.step
         f = open(Path(args.output)/f'{side}.jsonl', 'w', encoding='utf-8')
         handles.append(f)
+        step_counter = {'n': 0}
         def wrapped(obs):
+            frame_index = step_counter['n']
             actions = step(obs)
+            step_counter['n'] += 1
             if any((Path(path).parent/sub/'adaptive.py').exists() for sub in ('core','skateguard_core')):
                 from package import validate_action
                 for pid, action in actions.items():
@@ -91,12 +94,19 @@ def worker(args):
             flight = getattr(player, 'flight', None)
             enemies = raw.get('blue' if side == 'red' else 'red') or {}
             missiles = {n: p for n,p in enemies.items() if isinstance(p,dict) and p.get('entity_type') == 'missile'}
-            record = dict(time=raw.get('time'), actions=actions, events=getattr(player,'last_events',[]),
+            target_names = {}
+            for pid in obs:
+                ts = ((obs.get(pid) or {}).get('obs') or {}).get('targets') or []
+                target_names[pid] = [t.get('name') for t in ts if isinstance(t, dict)]
+            record = dict(time=raw.get('time'), frame=frame_index, actions=actions,
+                          targets=target_names,
+                          events=getattr(player,'last_events',[]),
                           decisions=getattr(player,'last_decisions',[]), incoming=missiles,
                           phase=getattr(getattr(flight,'phase',None),'value',None),
                           own_missiles={n:p for n,p in (raw.get(side) or {}).items() if isinstance(p,dict) and p.get('entity_type')=='missile'},
                           fires=raw.get('fires'), hits=raw.get('hits'), missed=raw.get('missed'))
             f.write(json.dumps(record, ensure_ascii=True, default=str)+'\n')
+            f.flush()
             return actions
         player.step = wrapped
         return player
