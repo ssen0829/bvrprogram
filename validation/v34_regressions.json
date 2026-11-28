@@ -1,0 +1,68 @@
+[
+  {
+    "name": "opening",
+    "entry": "releases/SkateGuard_v3_4_0/player.py",
+    "command": [
+      "D:\\bvrprogram\\bvr-mission-20261126\\.venv\\Scripts\\python.exe",
+      "scripts/test_cr78.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.007s\n\nOK\n"
+  },
+  {
+    "name": "split_coverage",
+    "entry": "releases/SkateGuard_v3_4_0/player.py",
+    "command": [
+      "D:\\bvrprogram\\bvr-mission-20261126\\.venv\\Scripts\\python.exe",
+      "scripts/test_cr78_coverage.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nOK\n"
+  },
+  {
+    "name": "recovery",
+    "entry": "releases/SkateGuard_v3_4_0/player.py",
+    "command": [
+      "D:\\bvrprogram\\bvr-mission-20261126\\.venv\\Scripts\\python.exe",
+      "scripts/test_recovery.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.009s\n\nOK\n"
+  },
+  {
+    "name": "contracts",
+    "entry": "releases/SkateGuard_v3_4_0/player.py",
+    "command": [
+      "D:\\bvrprogram\\bvr-mission-20261126\\.venv\\Scripts\\python.exe",
+      "scripts/test_independent.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "........s....\n----------------------------------------------------------------------\nRan 13 tests in 0.010s\n\nOK (skipped=1)\n"
+  },
+  {
+    "name": "aspect",
+    "entry": "releases/SkateGuard_v3_4_0/player.py",
+    "command": [
+      "D:\\bvrprogram\\bvr-mission-20261126\\.venv\\Scripts\\python.exe",
+      "scripts/test_selective.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.003s\n\nOK\n"
+  },
+  {
+    "name": "official",
+    "entry": "releases/SkateGuard_v3_4_0/player.py",
+    "command": [
+      "D:\\bvrprogram\\bvr-mission-20261126\\.venv\\Scripts\\python.exe",
+      "scripts/test_maneuver_contract.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  }
+]

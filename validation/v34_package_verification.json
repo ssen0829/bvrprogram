@@ -1,0 +1,43 @@
+{
+  "source_fingerprint": "3567108a1ebeccba1cb389990237d9d225df7b5573ee81afd1ec5fafa5aadd2b",
+  "zip_sha256": "b393ebe5de4960ff518b35506800608fcd030d17d8cded530bcafc394e66d1c0",
+  "zip_bytes": 37778,
+  "zip_members": [
+    "SkateGuard_v3_4_0/player.py",
+    "SkateGuard_v3_4_0/PROVENANCE.md",
+    "SkateGuard_v3_4_0/README.md",
+    "SkateGuard_v3_4_0/split66_core/__init__.py",
+    "SkateGuard_v3_4_0/split66_core/adaptive.py",
+    "SkateGuard_v3_4_0/split66_core/config.py",
+    "SkateGuard_v3_4_0/split66_core/enhanced.py",
+    "SkateGuard_v3_4_0/split66_core/flight.py",
+    "SkateGuard_v3_4_0/split66_core/geo.py",
+    "SkateGuard_v3_4_0/split66_core/picture.py",
+    "SkateGuard_v3_4_0/split66_core/settings.py",
+    "SkateGuard_v3_4_0/split66_core/tree.py"
+  ],
+  "candidate_rebuilds": [
+    {
+      "candidate": "pressure66",
+      "tested_fingerprint": "71be1afd61cc39cfaedd0e256c63671ada6866dc70dc72ccd0a1061add71b1e1",
+      "rebuilt_fingerprint": "71be1afd61cc39cfaedd0e256c63671ada6866dc70dc72ccd0a1061add71b1e1"
+    },
+    {
+      "candidate": "split66",
+      "tested_fingerprint": "3567108a1ebeccba1cb389990237d9d225df7b5573ee81afd1ec5fafa5aadd2b",
+      "rebuilt_fingerprint": "3567108a1ebeccba1cb389990237d9d225df7b5573ee81afd1ec5fafa5aadd2b"
+    },
+    {
+      "candidate": "staged66",
+      "tested_fingerprint": "e99ba7436f66128756cb3b65c26c58f8abc2c1654f541d8e52bc55220b465c0f",
+      "rebuilt_fingerprint": "e99ba7436f66128756cb3b65c26c58f8abc2c1654f541d8e52bc55220b465c0f"
+    },
+    {
+      "candidate": "staged68",
+      "tested_fingerprint": "135efa78e980b0ca2b51d402374b612083f710a12ce7492ec873d42f6734d277",
+      "rebuilt_fingerprint": "135efa78e980b0ca2b51d402374b612083f710a12ce7492ec873d42f6734d277"
+    }
+  ],
+  "release_equals_tested_candidate": true,
+  "zip_code_equals_release": true
+}

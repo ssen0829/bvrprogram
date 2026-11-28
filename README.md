@@ -1,8 +1,8 @@
 # BVR 2v2 策略开发
 
-CR7.7 新八局已完成校验和复盘，见 [平台证据](reports/CR77_HANDOFF_REVIEW.md) 与 [本轮候选对照](reports/CR77_EXPERIMENT_RESULTS.md)。本轮候选存在退步，未发布 3.4；7.7 源码保持原样。可重跑的本地对手快照位于 `benchmarks/`。
+最新提交包为 **CR7.8 / `dist/SkateGuard_v3_4_0.zip`**，源码在 `releases/SkateGuard_v3_4_0/`，详见 [RELEASE_v3_4.md](RELEASE_v3_4.md)。最终版本本地 16 场 14 胜 2 平，对 7.7 红蓝均 2:1；平台表现尚待验证。
 
-最新试投候选为 `releases/SkateGuard_v3_3_0/player.py`，详见 [RELEASE_v3_3.md](RELEASE_v3_3.md)。
+CR7.7 基线为 `releases/SkateGuard_v3_3_0/player.py`，详见 [RELEASE_v3_3.md](RELEASE_v3_3.md)。上一轮未采用实验见 [复盘](reports/CR77_HANDOFF_REVIEW.md) 与 [对照](reports/CR77_EXPERIMENT_RESULTS.md)。本地对手快照位于 `benchmarks/`。
 线上 CR7.6 基线为 `releases/SkateGuard_v3_2_0/`，3.1、3.2 均保留用于对照；3.3 的平台排名提升尚待验证。
 新机器先读 [TEAM_SETUP.md](TEAM_SETUP.md)。`my_agent` 是早期开发版本，不能代表最新候选。
 
