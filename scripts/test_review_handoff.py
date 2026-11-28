@@ -58,6 +58,20 @@ class HandoffChecks(unittest.TestCase):
         self.assertEqual(result['record_count'], 2)
         self.assertEqual(result['unique_trajectories'], 1)
 
+    def test_new_player_schema_is_supported(self):
+        p = self.root / 'match_1/metadata_evidence.json'
+        data = json.loads(p.read_text())
+        data['cr77_side'] = data.pop('cr76_side')
+        data['result']['cr77'] = data['result'].pop('cr76')
+        p.write_text(json.dumps(data), encoding='utf-8')
+        manifest = self.root / 'manifest.json'
+        info = json.loads(manifest.read_text())
+        info['matches'][0]['files'][p.name]['sha256'] = hashlib.sha256(p.read_bytes()).hexdigest()
+        manifest.write_text(json.dumps(info), encoding='utf-8')
+        result = review(self.root, 'CR7.7')
+        self.assertEqual(result['player'], 'CR7.7')
+        self.assertEqual(result['selected_results'], {'loss': 1})
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -27,7 +27,8 @@ def references(path):
     return lookup
 
 
-def review(root):
+def review(root, player='CR7.6'):
+    player_key = player.lower().replace('.', '')
     manifest = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))
     checked = 0
     records = []
@@ -77,9 +78,11 @@ def review(root):
                 for time, xyz, fields in samples:
                     target_sample = sample_at(target['samples'], time, 0)
                     if target_sample is not None:
-                        separation = dist(xyz, target_sample[1])
+                        recorded = fields.get('MissileToTargetDistance')
+                        separation = float(recorded) if recorded is not None else dist(xyz, target_sample[1])
                         if nearest is None or separation < nearest['distance_m']:
-                            nearest = dict(distance_m=separation, evidence=ref(oid, time))
+                            nearest = dict(distance_m=separation, evidence=ref(oid, time),
+                                source='MissileToTargetDistance' if recorded is not None else 'sampled_positions')
             distance = samples[0][2].get('MissileToTargetDistance')
             shots.append(dict(launcher=missile['launcher'], target=missile['target'],
                 launch=ref(oid, samples[0][0]), last=ref(oid, samples[-1][0]),
@@ -87,13 +90,13 @@ def review(root):
                 nearest_same_time_sample=nearest))
         # Stable trajectory identity excludes global header timestamps.
         trajectory = hashlib.sha256(json.dumps([aircraft, missiles, end], sort_keys=True).encode()).hexdigest()
-        side = meta['cr76_side']
+        side = meta[player_key + '_side']
         enemy = 'blue' if side == 'red' else 'red'
         ownshots = [s for s in shots if (s['launcher'] or '').startswith(side + '_')]
         records.append(dict(match_id=item['match_id'], side=side, opponent=meta['players'][enemy],
             result=meta['result'], score=meta['score'], elo=meta['elo'],
             platform_elo_delta=meta['elo'].get(side + '_delta'),
-            self_play=meta['players'][enemy]['name'] == 'CR7.6',
+            self_play=meta['players'][enemy]['name'] == player,
             metadata_evidence=f'{folder.name}/metadata_evidence.json',
             runtime_logs=meta['runtime_logs'], trajectory_fingerprint=trajectory,
             sim_end_s=end, own_shot_count=len(ownshots),
@@ -105,7 +108,8 @@ def review(root):
     return dict(note='Selected conditional sample, not overall win rate. No kills inferred from ACMI. Frames are ordinal # records; times are simulation seconds.',
         files_verified=checked, record_count=len(records), unique_trajectories=len(groups),
         duplicate_groups=list(groups.values()),
-        selected_results=dict(Counter(r['result']['cr76'] for r in records)),
+        player=player,
+        selected_results=dict(Counter(r['result'][player_key] for r in records)),
         selected_platform_elo_delta_sum=round(sum(r['platform_elo_delta'] for r in records), 2),
         matches=records)
 
@@ -113,9 +117,10 @@ def review(root):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--input', default='incoming/cr76_review')
+    parser.add_argument('--player', default='CR7.6')
     parser.add_argument('--output', default='validation/cr76_handoff_review.json')
     args = parser.parse_args()
-    result = review(Path(args.input))
+    result = review(Path(args.input), args.player)
     out = Path(args.output)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')

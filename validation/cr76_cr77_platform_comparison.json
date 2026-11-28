@@ -1,0 +1,679 @@
+{
+  "note": "Selected records, not full platform win rates or causal proof. Repeats preserved. Matched groups use exact opponent ID/name and side; scenario/seed equivalence is not established. Selected Elo sums are not a contiguous rating change.",
+  "versions": {
+    "CR7.6": {
+      "records": 12,
+      "valid_external": 12,
+      "self_play": 0,
+      "errors": 0,
+      "results": {
+        "draw": 4,
+        "win": 6,
+        "loss": 2
+      },
+      "observed_unique_trajectories": 6,
+      "missing_replays": 0,
+      "elo_record_count": 12,
+      "selected_elo_delta_sum": 0.55
+    },
+    "CR7.7": {
+      "records": 8,
+      "valid_external": 8,
+      "self_play": 0,
+      "errors": 0,
+      "results": {
+        "loss": 2,
+        "draw": 4,
+        "win": 2
+      },
+      "observed_unique_trajectories": 8,
+      "missing_replays": 0,
+      "elo_record_count": 8,
+      "selected_elo_delta_sum": -13.65
+    }
+  },
+  "errors": [],
+  "matched_groups": [],
+  "matches": [
+    {
+      "status": "ok",
+      "match_id": 2071,
+      "player": "CR7.6",
+      "side": "red",
+      "opponent": {
+        "id": 67,
+        "name": "第一组-ver3.1",
+        "team": "第一组"
+      },
+      "self_play": false,
+      "score": [
+        2,
+        2
+      ],
+      "result": "draw",
+      "elo_delta": -2.05,
+      "trajectory_sha256": "b6e6688f36a0396232a3c4bc5e63f966fce0589b6989b58ce48e882678f505f1",
+      "observed_shots": 8,
+      "first_observed_shot_s": 225.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2071/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2092,
+      "player": "CR7.6",
+      "side": "blue",
+      "opponent": {
+        "id": 67,
+        "name": "第一组-ver3.1",
+        "team": "第一组"
+      },
+      "self_play": false,
+      "score": [
+        2,
+        1
+      ],
+      "result": "win",
+      "elo_delta": 11.12,
+      "trajectory_sha256": "23d2dc74532a2d751b51dc943f54b7334eda84d9caafd8c118f966c98ba829dc",
+      "observed_shots": 8,
+      "first_observed_shot_s": 228.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2092/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2116,
+      "player": "CR7.6",
+      "side": "red",
+      "opponent": {
+        "id": 67,
+        "name": "第一组-ver3.1",
+        "team": "第一组"
+      },
+      "self_play": false,
+      "score": [
+        2,
+        2
+      ],
+      "result": "draw",
+      "elo_delta": -2.18,
+      "trajectory_sha256": "b6e6688f36a0396232a3c4bc5e63f966fce0589b6989b58ce48e882678f505f1",
+      "observed_shots": 8,
+      "first_observed_shot_s": 225.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2116/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2120,
+      "player": "CR7.6",
+      "side": "red",
+      "opponent": {
+        "id": 68,
+        "name": "v",
+        "team": "第六组"
+      },
+      "self_play": false,
+      "score": [
+        1,
+        0
+      ],
+      "result": "win",
+      "elo_delta": 13.91,
+      "trajectory_sha256": "b0f1ba51497162356863fdd85137bdaa92c1d703e8cca5d675210ec5b4c9bc4b",
+      "observed_shots": 6,
+      "first_observed_shot_s": 205.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 305.0,
+          "final_ammo": "2.0"
+        },
+        "red_2": {
+          "last_seen_s": 409.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2120/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2128,
+      "player": "CR7.6",
+      "side": "blue",
+      "opponent": {
+        "id": 67,
+        "name": "第一组-ver3.1",
+        "team": "第一组"
+      },
+      "self_play": false,
+      "score": [
+        2,
+        1
+      ],
+      "result": "win",
+      "elo_delta": 10.82,
+      "trajectory_sha256": "23d2dc74532a2d751b51dc943f54b7334eda84d9caafd8c118f966c98ba829dc",
+      "observed_shots": 8,
+      "first_observed_shot_s": 228.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2128/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2129,
+      "player": "CR7.6",
+      "side": "blue",
+      "opponent": {
+        "id": 68,
+        "name": "v",
+        "team": "第六组"
+      },
+      "self_play": false,
+      "score": [
+        0,
+        2
+      ],
+      "result": "loss",
+      "elo_delta": -30.35,
+      "trajectory_sha256": "b01ba3b7513903b4bb1fc67fb3770eca688030f83c7f49a850d0e0ee762dcb3d",
+      "observed_shots": 2,
+      "first_observed_shot_s": 185.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 305.0,
+          "final_ammo": "3.0"
+        },
+        "blue_2": {
+          "last_seen_s": 514.0,
+          "final_ammo": "3.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2129/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2131,
+      "player": "CR7.6",
+      "side": "red",
+      "opponent": {
+        "id": 68,
+        "name": "v",
+        "team": "第六组"
+      },
+      "self_play": false,
+      "score": [
+        1,
+        0
+      ],
+      "result": "win",
+      "elo_delta": 14.6,
+      "trajectory_sha256": "b0f1ba51497162356863fdd85137bdaa92c1d703e8cca5d675210ec5b4c9bc4b",
+      "observed_shots": 6,
+      "first_observed_shot_s": 205.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 305.0,
+          "final_ammo": "2.0"
+        },
+        "red_2": {
+          "last_seen_s": 409.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2131/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2133,
+      "player": "CR7.6",
+      "side": "blue",
+      "opponent": {
+        "id": 68,
+        "name": "v",
+        "team": "第六组"
+      },
+      "self_play": false,
+      "score": [
+        0,
+        2
+      ],
+      "result": "loss",
+      "elo_delta": -28.71,
+      "trajectory_sha256": "b01ba3b7513903b4bb1fc67fb3770eca688030f83c7f49a850d0e0ee762dcb3d",
+      "observed_shots": 2,
+      "first_observed_shot_s": 185.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 305.0,
+          "final_ammo": "3.0"
+        },
+        "blue_2": {
+          "last_seen_s": 514.0,
+          "final_ammo": "3.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2133/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2134,
+      "player": "CR7.6",
+      "side": "red",
+      "opponent": {
+        "id": 69,
+        "name": "airprofly-v3.8",
+        "team": "第三组"
+      },
+      "self_play": false,
+      "score": [
+        1,
+        1
+      ],
+      "result": "draw",
+      "elo_delta": -3.05,
+      "trajectory_sha256": "bac85bb545a68f96edcb59ae22d623a0911bbfcf4d154e954813bcd1cac8d831",
+      "observed_shots": 7,
+      "first_observed_shot_s": 179.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "red_2": {
+          "last_seen_s": 511.0,
+          "final_ammo": "1.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2134/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2135,
+      "player": "CR7.6",
+      "side": "blue",
+      "opponent": {
+        "id": 69,
+        "name": "airprofly-v3.8",
+        "team": "第三组"
+      },
+      "self_play": false,
+      "score": [
+        2,
+        1
+      ],
+      "result": "win",
+      "elo_delta": 10.15,
+      "trajectory_sha256": "0cd2bb6a39833e2d74ad32b22d4fedb8bc0c8cc03d2f16d073ce968ae0f30679",
+      "observed_shots": 8,
+      "first_observed_shot_s": 179.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2135/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2136,
+      "player": "CR7.6",
+      "side": "red",
+      "opponent": {
+        "id": 69,
+        "name": "airprofly-v3.8",
+        "team": "第三组"
+      },
+      "self_play": false,
+      "score": [
+        1,
+        1
+      ],
+      "result": "draw",
+      "elo_delta": -3.32,
+      "trajectory_sha256": "bac85bb545a68f96edcb59ae22d623a0911bbfcf4d154e954813bcd1cac8d831",
+      "observed_shots": 7,
+      "first_observed_shot_s": 179.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "red_2": {
+          "last_seen_s": 511.0,
+          "final_ammo": "1.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2136/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 2137,
+      "player": "CR7.6",
+      "side": "blue",
+      "opponent": {
+        "id": 69,
+        "name": "airprofly-v3.8",
+        "team": "第三组"
+      },
+      "self_play": false,
+      "score": [
+        2,
+        1
+      ],
+      "result": "win",
+      "elo_delta": 9.61,
+      "trajectory_sha256": "0cd2bb6a39833e2d74ad32b22d4fedb8bc0c8cc03d2f16d073ce968ae0f30679",
+      "observed_shots": 8,
+      "first_observed_shot_s": 179.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr76_review/match_2137/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 3990,
+      "player": "CR7.7",
+      "side": "blue",
+      "opponent": {
+        "id": 93,
+        "name": "第四次提交",
+        "team": "第五组"
+      },
+      "self_play": false,
+      "score": [
+        0,
+        1
+      ],
+      "result": "loss",
+      "elo_delta": -16.89,
+      "trajectory_sha256": "01ea03ec24c358db0bf4722eae2bc23233aaeaaa9539570099a09b8dba8cebf0",
+      "observed_shots": 6,
+      "first_observed_shot_s": 184.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 532.0,
+          "final_ammo": "0.0"
+        },
+        "blue_2": {
+          "last_seen_s": 468.0,
+          "final_ammo": "2.0"
+        }
+      },
+      "source": "incoming/cr77_review/match_3990/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 4022,
+      "player": "CR7.7",
+      "side": "red",
+      "opponent": {
+        "id": 93,
+        "name": "第四次提交",
+        "team": "第五组"
+      },
+      "self_play": false,
+      "score": [
+        1,
+        1
+      ],
+      "result": "draw",
+      "elo_delta": 0.91,
+      "trajectory_sha256": "9ac5ee73d76ebf7eb21c9ba3090f540199d10b28551e47c49fd003b983021e63",
+      "observed_shots": 4,
+      "first_observed_shot_s": 184.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "red_2": {
+          "last_seen_s": 453.0,
+          "final_ammo": "4.0"
+        }
+      },
+      "source": "incoming/cr77_review/match_4022/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 4245,
+      "player": "CR7.7",
+      "side": "blue",
+      "opponent": {
+        "id": 94,
+        "name": "第四次提交v2",
+        "team": "第五组"
+      },
+      "self_play": false,
+      "score": [
+        2,
+        0
+      ],
+      "result": "win",
+      "elo_delta": 20.9,
+      "trajectory_sha256": "8be31912b399bfed8758c94e835fe09ff99bff409aef6ce2ef2fb1f6718ad475",
+      "observed_shots": 8,
+      "first_observed_shot_s": 184.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 612.0,
+          "final_ammo": "0.0"
+        },
+        "blue_2": {
+          "last_seen_s": 612.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr77_review/match_4245/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 4272,
+      "player": "CR7.7",
+      "side": "red",
+      "opponent": {
+        "id": 94,
+        "name": "第四次提交v2",
+        "team": "第五组"
+      },
+      "self_play": false,
+      "score": [
+        1,
+        1
+      ],
+      "result": "draw",
+      "elo_delta": -0.03,
+      "trajectory_sha256": "6908e7bd8d2ba3c39206e12b2469abfcd6fa43a489b8678fdfa52a5fd438a5a1",
+      "observed_shots": 4,
+      "first_observed_shot_s": 184.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "red_2": {
+          "last_seen_s": 489.0,
+          "final_ammo": "4.0"
+        }
+      },
+      "source": "incoming/cr77_review/match_4272/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 5119,
+      "player": "CR7.7",
+      "side": "red",
+      "opponent": {
+        "id": 99,
+        "name": "v7.1-Player",
+        "team": "第六组"
+      },
+      "self_play": false,
+      "score": [
+        2,
+        0
+      ],
+      "result": "win",
+      "elo_delta": 12.63,
+      "trajectory_sha256": "2f91e8d19a6464d01af7f54c89c810334f7e234060849da9131d5fa09b846fb7",
+      "observed_shots": 7,
+      "first_observed_shot_s": 205.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 697.0,
+          "final_ammo": "0.0"
+        },
+        "red_2": {
+          "last_seen_s": 697.0,
+          "final_ammo": "1.0"
+        }
+      },
+      "source": "incoming/cr77_review/match_5119/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 5142,
+      "player": "CR7.7",
+      "side": "blue",
+      "opponent": {
+        "id": 99,
+        "name": "v7.1-Player",
+        "team": "第六组"
+      },
+      "self_play": false,
+      "score": [
+        1,
+        2
+      ],
+      "result": "loss",
+      "elo_delta": -23.88,
+      "trajectory_sha256": "98a1bd4cc491c53d40cce41e83ec9aeafbf8e903f75c338166599387bf138430",
+      "observed_shots": 6,
+      "first_observed_shot_s": 185.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "blue_2": {
+          "last_seen_s": 648.0,
+          "final_ammo": "2.0"
+        }
+      },
+      "source": "incoming/cr77_review/match_5142/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 5196,
+      "player": "CR7.7",
+      "side": "red",
+      "opponent": {
+        "id": 101,
+        "name": "v7-Player",
+        "team": "第四组"
+      },
+      "self_play": false,
+      "score": [
+        2,
+        2
+      ],
+      "result": "draw",
+      "elo_delta": -3.66,
+      "trajectory_sha256": "5d0645d6cd162ccd8e475ed9f9358c3fe27add5580bbe2d4339120470df204ca",
+      "observed_shots": 8,
+      "first_observed_shot_s": 179.0,
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr77_review/match_5196/metadata.json"
+    },
+    {
+      "status": "ok",
+      "match_id": 5211,
+      "player": "CR7.7",
+      "side": "blue",
+      "opponent": {
+        "id": 101,
+        "name": "v7-Player",
+        "team": "第四组"
+      },
+      "self_play": false,
+      "score": [
+        1,
+        1
+      ],
+      "result": "draw",
+      "elo_delta": -3.63,
+      "trajectory_sha256": "4ddd0b0bdee8e323e5e19f4df4df013e619fc5cc559abfa8774dd692d58feab7",
+      "observed_shots": 8,
+      "first_observed_shot_s": 179.0,
+      "aircraft": {
+        "blue_1": {
+          "last_seen_s": 691.0,
+          "final_ammo": "0.0"
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "final_ammo": "0.0"
+        }
+      },
+      "source": "incoming/cr77_review/match_5211/metadata.json"
+    }
+  ]
+}
