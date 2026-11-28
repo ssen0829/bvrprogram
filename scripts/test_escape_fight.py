@@ -20,6 +20,8 @@ sys.path.insert(0, str(ROOT / "releases" / "candidates" / "escape_fight"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "shoot_through"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "fight2"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "counter"))
+sys.path.insert(0, str(ROOT / "releases" / "candidates" / "endgame"))
+sys.path.insert(0, str(ROOT / "releases" / "candidates" / "endgame_v2"))
 
 import v33_core as base_core  # noqa: E402
 import v33_core.picture  # noqa: E402,F401
@@ -36,12 +38,18 @@ import fight2_core.settings  # noqa: E402,F401
 import counter_core  # noqa: E402,F401
 import counter_core.picture  # noqa: E402,F401
 import counter_core.settings  # noqa: E402,F401
+import endgame_core  # noqa: E402,F401
+import endgame_core.picture  # noqa: E402,F401
+import endgame_core.settings  # noqa: E402,F401
+import endgame_v2_core  # noqa: E402,F401
+import endgame_v2_core.picture  # noqa: E402,F401
+import endgame_v2_core.settings  # noqa: E402,F401
 
 BASE_PKG = base_core
 # 战斗再投入修复(OUT 超时 -> 战斗再投入); 再投入期内的 inside 中止仍保留
 FIX_PKGS = (fix_core, shoot_core)
-# fight2/counter: 在 FIX_PKGS 基础上, 再投入期内的 inside 中止只对无弹飞机生效
-FIGHT2_PKGS = (fight2_core, counter_core)
+# fight2/counter/endgame: 在 FIX_PKGS 基础上, 再投入期内的 inside 中止只对无弹飞机生效
+FIGHT2_PKGS = (fight2_core, counter_core, endgame_core, endgame_v2_core)
 
 CHECKS = []
 
@@ -208,6 +216,66 @@ def test_winchester_stays_out():
         assert f.phase.value == "out", (name, f.phase.value)
 
 
+def test_endgame_press_flag():
+    """终局窗口内、机数落后、有弹 -> 压迫; 其他组合为 False。"""
+    f = build_flight(endgame_core)
+    f.time = 700.0                            # 剩余 20 s < endgame_window 180 s
+    assert f.presumed_enemies() == 2          # 单机对推定 2 架: 落后
+    assert f.endgame_press() is True
+    f.time = 500.0                            # 窗口未到
+    assert f.endgame_press() is False
+    f.time = 700.0
+    f.jets["red_1"].missiles_left = 0         # winchester 不压迫
+    assert f.endgame_press() is False
+    f.jets["red_1"].missiles_left = 6
+    f.kills = {"blue_1"}                      # 确认击杀一架后 1v1: 不落后
+    assert f.presumed_enemies() == 1
+    assert f.endgame_press() is False
+
+
+def test_endgame_press_gates_out():
+    """终局落后时 COMMIT 内的 inside-DOR 中止被跳过: 持续压迫; 窗口外行为不变。"""
+    results = {}
+    for name, pkg, t_now in (("base-window", endgame_core, 500.0), ("endgame", endgame_core, 700.0)):
+        f = build_flight(pkg)
+        f.time = t_now
+        f.phase = pkg.FlightPhase.COMMIT
+        f.phase_since = t_now - 15.0          # age 15 > abort_cooldown 10
+        place_track(f, 40.0)                  # inside DOR(45 km)
+        f._advance_phase()
+        results[name] = f.phase.value
+    assert results["base-window"] == "out", results
+    assert results["endgame"] == "commit", results
+
+
+def test_endgame_cold_limit():
+    """终局压迫时对逃跑(冷态)目标放宽到 46 km; 非压迫保持 32 km。"""
+    def cold_flight(pkg, t_now):
+        f = build_flight(pkg)
+        f.time = t_now
+        f.phase = pkg.FlightPhase.COMMIT
+        f.volley_start = t_now - 5.0           # 齐射已开始
+        track = f.tracks["blue_1"]
+        f.tracks["blue_1"] = type(track)(
+            name="blue_1", lat=48.7, lon=2.5 + 40.0 / 73.3, alt=9000.0,
+            heading=90.0,                      # 背离本机: 冷态
+            speed=280.0, time=t_now, seen_by=("red_1",))
+        f._update_geometry()
+        return f
+    base = cold_flight(endgame_core, 500.0)     # 窗口外
+    ok, why = base.shot_window("red_1")
+    assert not ok and "closing" in why, (ok, why)
+    base.time = 700.0                          # 窗口内、落后、有弹 -> 压迫
+    ok, why = base.shot_window("red_1")
+    assert not ok and "closing" in why, (ok, why)   # 普通 endgame 不改发射限制
+    v2 = cold_flight(endgame_v2_core, 700.0)
+    ok, why = v2.shot_window("red_1")
+    assert ok, (ok, why)
+
+
+check("endgame cold limit", test_endgame_cold_limit)
+check("endgame press flag", test_endgame_press_flag)
+check("endgame press gates OUT", test_endgame_press_gates_out)
 check("2133 stall: base aborts, fix fights", test_stall_repro)
 check("normal recommit unchanged", test_normal_recommit_unchanged)
 check("inside abort preserved for normal recommit / fight2 armed fights", test_inside_abort_preserved)
