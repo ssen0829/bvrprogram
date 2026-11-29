@@ -1,0 +1,3 @@
+# Frozen release sources must retain archive bytes on every platform.
+releases/** -text
+handoff/presentation_materials/evidence/*.zip -text

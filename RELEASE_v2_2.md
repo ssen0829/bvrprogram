@@ -1,6 +1,6 @@
 # SkateGuard 2.2.0
 
-提交文件：`dist/SkateGuard_v2_2_0.zip`，33723 字节。
+提交文件：`dist/CR7.3_inferred.zip`，33723 字节。
 SHA256：`4809e9e6e452b47439ef9c09517cd878831425387443f420f5357d6b4d6d21fa`。
 源码：`releases/SkateGuard_v2_2_0/`，与冻结测试候选 recovery45 的源码指纹一致。
 

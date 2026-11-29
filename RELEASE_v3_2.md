@@ -1,6 +1,6 @@
 # SkateGuard 3.2：按目标朝向选择开火的试验候选
 
-本轮依据用户提供的 `reports/platform_analysis_20261127.md` 做了六种消融实验。选择的候选是 `selective62`，源码在 `releases/SkateGuard_v3_2_0/`，提交包在 `dist/SkateGuard_v3_2_0.zip`。它尚未通过新的平台对局验证，保留 3.1 作为线上比较基线。
+本轮依据用户提供的 `reports/platform_analysis_20261127.md` 做了六种消融实验。选择的候选是 `selective62`，源码在 `releases/SkateGuard_v3_2_0/`，提交包在 `dist/CR7.6.zip`。它尚未通过新的平台对局验证，保留 3.1 作为线上比较基线。
 
 ## 战术变化
 

@@ -1,0 +1,48 @@
+{
+  "tests": [
+    {
+      "command": "python scripts/test_observed_pressure.py",
+      "exit_code": 0,
+      "output": ".........................................................\n----------------------------------------------------------------------\nRan 57 tests in 0.044s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_agent.py",
+      "exit_code": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.004s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_maneuver_contract.py",
+      "exit_code": 0,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_terminal_rules.py",
+      "exit_code": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nOK\n"
+    }
+  ],
+  "executed_checks": 72,
+  "regression_old_candidate": {
+    "command": "python scripts/test_observed_pressure.py ObservedPressureChecks.test_late_retaliation_cannot_reclassify_opening",
+    "exit_code": 1,
+    "output": "F\n======================================================================\nFAIL: test_late_retaliation_cannot_reclassify_opening (__main__.ObservedPressureChecks.test_late_retaliation_cannot_reclassify_opening)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_observed_pressure.py\", line 65, in test_late_retaliation_cannot_reclassify_opening\n    self.assertEqual(f.launch_profiles,{})\nAssertionError: {'blue_1': {'time': 100.0, 'range_m': 5489[43 chars]1.0}} != {}\n+ {}\n- {'blue_1': {'age_s': 1.0,\n-             'missile': 'shot',\n-             'range_m': 54899.10996217808,\n-             'time': 100.0}}\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+  },
+  "verified_snapshots": [
+    "experiments\\20261129_173013_reply88_opening\\agent_source",
+    "experiments\\20261129_173023_reply88_opening_holdout\\agent_source"
+  ],
+  "baseline_namespace_copy_verified": true,
+  "package": {
+    "path": "dist\\CR8.6_candidate.zip",
+    "bytes": 43145,
+    "sha256": "ca1c36c15fe4dd143b7fb80c7881fc9432bdde76e9aef8129e8d1f8d8a6112d8",
+    "crc_ok": true,
+    "python_source_bytes_match": true
+  },
+  "profile": {
+    "steps": 1500,
+    "p99_ms": 0.43120002374053,
+    "max_ms": 0.7219999097287655,
+    "note": "Synthetic observations; not a platform runtime guarantee"
+  }
+}

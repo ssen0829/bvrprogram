@@ -8,6 +8,7 @@ import sys
 import subprocess
 import tempfile
 import zipfile
+from dist_artifacts import archive_path, record_rebuilt_archive
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -59,7 +60,7 @@ def main():
                 if root not in sys.stdlib_module_names and root != 'numpy' and not (folder/root/'__init__.py').is_file():
                     raise ValueError(f'unsupported external import {root} in {source}')
     validate(folder)
-    output = ROOT/'dist'/f'{folder.name}.zip'
+    output = archive_path(f'{folder.name}.zip')
     output.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(output,'w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(folder.rglob('*')):
@@ -71,6 +72,7 @@ def main():
         with zipfile.ZipFile(output) as z:
             z.extractall(tmp)
         subprocess.run([sys.executable,str(Path(__file__).resolve()),'--agent',str(Path(tmp)/folder.name),'--validate-only'],check=True)
+    record_rebuilt_archive(output)
     print(json.dumps(dict(path=str(output),bytes=output.stat().st_size,sha256=hashlib.sha256(output.read_bytes()).hexdigest()),indent=2))
 
 

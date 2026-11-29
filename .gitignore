@@ -24,3 +24,6 @@ desktop.ini
 Thumbs.db
 scripts/platform_sync/browser_profile/
 scripts/platform_sync/state/
+
+# Curated, credential-checked evidence shards for teammate presentation analysis.
+!handoff/presentation_materials/evidence/*.zip

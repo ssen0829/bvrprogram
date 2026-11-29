@@ -1,0 +1,1419 @@
+{
+  "counts": {
+    "self": 2,
+    "win": 19,
+    "draw": 6,
+    "loss": 4
+  },
+  "matches": [
+    {
+      "match_id": 7881,
+      "side": "both",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result": null,
+      "self_play": true,
+      "elo": {
+        "red_before": 1500.0,
+        "red_after": 1500.0,
+        "blue_before": 1500.0,
+        "blue_after": 1500.0,
+        "red_delta": 0.0,
+        "blue_delta": 0.0
+      },
+      "replay_sha256": "aea51913b178c8704b84989e6d5b2d883043556cd6132bc853ca28fccc752111",
+      "trajectory_sha256": "97cdee8e92f5a6b1d6c91fcc31fa69b93fd0767cd97addf81d0bcb7b6855310a",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7882,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 147,
+          "name": "v10-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1573.17,
+        "red_after": 1553.85,
+        "blue_before": 1500.0,
+        "blue_after": 1519.32,
+        "red_delta": -19.32,
+        "blue_delta": 19.32
+      },
+      "replay_sha256": "d0706674b8ed0a0e5a837cb22d0e23173708a6c2f5a38617f9ddb61a35e921c0",
+      "trajectory_sha256": "e97bdce979c7632eba778dd6b3a9019b638ae9fa6e41599dcccfc4e758de1d52",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7883,
+      "side": "both",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result": null,
+      "self_play": true,
+      "elo": {
+        "red_before": 1519.32,
+        "red_after": 1519.32,
+        "blue_before": 1519.32,
+        "blue_after": 1519.32,
+        "red_delta": 0.0,
+        "blue_delta": 0.0
+      },
+      "replay_sha256": "22022b0605ae7c7ea59790201ab3fef4e79f35be0157f6f7922f66e2cdd6d787",
+      "trajectory_sha256": "97cdee8e92f5a6b1d6c91fcc31fa69b93fd0767cd97addf81d0bcb7b6855310a",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7887,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 151,
+          "name": "airprofly-v3.26",
+          "team": "第三组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1519.32,
+        "red_after": 1551.27,
+        "blue_before": 1638.91,
+        "blue_after": 1606.96,
+        "red_delta": 31.95,
+        "blue_delta": -31.95
+      },
+      "replay_sha256": "50d77a353e887f5dbafd68a37b90a191a97b88ccb85b363e345a8216a8cccc14",
+      "trajectory_sha256": "a7db9d9fd2aa6ae41bdbe007dfbd01f60a7349256d2bda99d4af2606f45fe9f7",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7888,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 55,
+          "name": "airprofly-v3.5",
+          "team": "第三组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1551.27,
+        "red_after": 1566.1,
+        "blue_before": 1411.51,
+        "blue_after": 1396.68,
+        "red_delta": 14.83,
+        "blue_delta": -14.83
+      },
+      "replay_sha256": "50d49514e44d0e7019bb9c2bc5e17f6a8222e986401ff1f088f00e4a889da79f",
+      "trajectory_sha256": "ad9086d795632f4708403da18df4e0b5ad42c711a330e5caf4362baf497f58ad",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7889,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 151,
+          "name": "airprofly-v3.26",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1606.96,
+        "red_after": 1580.15,
+        "blue_before": 1566.1,
+        "blue_after": 1592.91,
+        "red_delta": -26.81,
+        "blue_delta": 26.81
+      },
+      "replay_sha256": "c4030ae4251bf6854122f8a79cfce9c5eaf064db72ac741d68ee8a1b26d3a098",
+      "trajectory_sha256": "3a51cb9e2d0f92eccab394fd5dfe7332d595dfd52c953782d2a742e31ef48f52",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7893,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 156,
+          "name": "v15-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result": "draw",
+      "self_play": false,
+      "elo": {
+        "red_before": 1622.58,
+        "red_after": 1621.9,
+        "blue_before": 1592.91,
+        "blue_after": 1593.59,
+        "red_delta": -0.68,
+        "blue_delta": 0.68
+      },
+      "replay_sha256": "3c45cb66bdfac190c45726a2ec4b5f4d1024d586d5d3594ea5b7632a129a8cbc",
+      "trajectory_sha256": "c50c3650f975b7bcfaf920e6a3aa1bccf46e3684ca4e63e259fc82d7ac2e4996",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7894,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 156,
+          "name": "v15-Player",
+          "team": "第四组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1593.59,
+        "red_after": 1619.54,
+        "blue_before": 1621.9,
+        "blue_after": 1595.95,
+        "red_delta": 25.95,
+        "blue_delta": -25.95
+      },
+      "replay_sha256": "8afa0e28eef650a4c93fc41bc83e39f504e795872ebe862312fa6feca5ad1862",
+      "trajectory_sha256": "b847b158cc5708bb5acecf6ebdbde15fc4773560d042f8b337a947fb4f1758a4",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7895,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 131,
+          "name": "v8.0-Player",
+          "team": "第六组"
+        }
+      },
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result": "loss",
+      "self_play": false,
+      "elo": {
+        "red_before": 1619.54,
+        "red_after": 1600.77,
+        "blue_before": 1558.71,
+        "blue_after": 1577.48,
+        "red_delta": -18.77,
+        "blue_delta": 18.77
+      },
+      "replay_sha256": "3edb9691071df7df81afb6b207daa96c29b646b4e2a5d4f8be3b316ed407f85a",
+      "trajectory_sha256": "772b5721b93436b684885bb0602874ac759b5ddb0048dab218d8268c712fa4e0",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7899,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 144,
+          "name": "airprofly-v3.25",
+          "team": "第三组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1600.77,
+        "red_after": 1626.17,
+        "blue_before": 1621.0,
+        "blue_after": 1595.6,
+        "red_delta": 25.4,
+        "blue_delta": -25.4
+      },
+      "replay_sha256": "670679765011f01dbc88d912ef26ea1c163a18b7851ac3cc6d4fa89aa03c3bb1",
+      "trajectory_sha256": "a7db9d9fd2aa6ae41bdbe007dfbd01f60a7349256d2bda99d4af2606f45fe9f7",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7900,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 157,
+          "name": "airprofly-v3.27",
+          "team": "第三组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1626.17,
+        "red_after": 1651.51,
+        "blue_before": 1645.62,
+        "blue_after": 1620.28,
+        "red_delta": 25.34,
+        "blue_delta": -25.34
+      },
+      "replay_sha256": "053b68765d626324858ed51318b134df12c686356830e2b44aaeb1cbc86ad22a",
+      "trajectory_sha256": "a7db9d9fd2aa6ae41bdbe007dfbd01f60a7349256d2bda99d4af2606f45fe9f7",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7901,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 150,
+          "name": "第一组-ver6.0.1",
+          "team": "第一组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result": "draw",
+      "self_play": false,
+      "elo": {
+        "red_before": 1651.51,
+        "red_after": 1649.57,
+        "blue_before": 1565.67,
+        "blue_after": 1567.61,
+        "red_delta": -1.94,
+        "blue_delta": 1.94
+      },
+      "replay_sha256": "101137edbd9ffe4a113a7360c2f9cf328c577f8f7a266601eed04509258e19b2",
+      "trajectory_sha256": "841d0bfa99ef370575cb16302f057960b03a89fd15dfb54e5286a76bbffbfe30",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7905,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 46,
+          "name": "player_submit",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result": "draw",
+      "self_play": false,
+      "elo": {
+        "red_before": 1428.29,
+        "red_after": 1432.79,
+        "blue_before": 1649.57,
+        "blue_after": 1645.07,
+        "red_delta": 4.5,
+        "blue_delta": -4.5
+      },
+      "replay_sha256": "62562bb863f0d58cf8dec80539ae5a8216f7652a399ac50619fa06012f234a90",
+      "trajectory_sha256": "c748851219a867137d2e1b9481100dc19e9d7df305e03208fdbc38ead414c98b",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7906,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 158,
+          "name": "v8.18",
+          "team": "第六组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1645.07,
+        "red_after": 1653.42,
+        "blue_before": 1374.46,
+        "blue_after": 1366.11,
+        "red_delta": 8.35,
+        "blue_delta": -8.35
+      },
+      "replay_sha256": "c7b4ff799386a5a8ca029b53ba4c4727cd499b67593a4ff0478936af8749a6aa",
+      "trajectory_sha256": "8a37f46b5c79901bf24e8b9e69140e96ae91b4e781d336e7b4d8cb9c756b01d3",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7907,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 149,
+          "name": "v12-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1425.22,
+        "red_after": 1418.44,
+        "blue_before": 1653.42,
+        "blue_after": 1660.2,
+        "red_delta": -6.78,
+        "blue_delta": 6.78
+      },
+      "replay_sha256": "78e3b5195168ac0da9b9c1fff1ffc09a443adfc04458dca0c61353954b7255a1",
+      "trajectory_sha256": "0a9f29437bb177751f819c06c8a3713826f1bbd38a83947b1f3c04518e817703",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7914,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 148,
+          "name": "v11-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1562.95,
+        "red_after": 1551.32,
+        "blue_before": 1660.2,
+        "blue_after": 1671.83,
+        "red_delta": -11.63,
+        "blue_delta": 11.63
+      },
+      "replay_sha256": "d3c05ea46280dac1cd63ee32b3798655bf461599496b6d7afa259f776d05e88a",
+      "trajectory_sha256": "c84bc63d01821bc73fe02ab94f26796593219f920d1a6382c156bac4910ef1b0",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7915,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 158,
+          "name": "v8.18",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1367.01,
+        "red_after": 1359.93,
+        "blue_before": 1671.83,
+        "blue_after": 1678.91,
+        "red_delta": -7.08,
+        "blue_delta": 7.08
+      },
+      "replay_sha256": "9515bd1c5df321772cc45004ea42458fc2db218e3077883f990011214cac2e1b",
+      "trajectory_sha256": "a6f37a45404fcdcd2baf577948066043e05f9695aad8099f53fa998681c12e02",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7916,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 161,
+          "name": "v8.18.2",
+          "team": "第六组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1678.91,
+        "red_after": 1682.31,
+        "blue_before": 1308.7,
+        "blue_after": 1305.3,
+        "red_delta": 3.4,
+        "blue_delta": -3.4
+      },
+      "replay_sha256": "8074e19dd25e36bf1ab83941e9897050adf017a247ab17b5dfb9b17ceb06d9d4",
+      "trajectory_sha256": "65710f5f0695ad5413fe17b77e24a0afa1227c6f4e473132c40d2aa99406be53",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7923,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 55,
+          "name": "airprofly-v3.5",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1396.68,
+        "red_after": 1388.91,
+        "blue_before": 1682.31,
+        "blue_after": 1690.08,
+        "red_delta": -7.77,
+        "blue_delta": 7.77
+      },
+      "replay_sha256": "bc82dcb7dc0ec065e1ead1d59afc9d480d9c5ddd5b71d3daf99e47e12cb84304",
+      "trajectory_sha256": "9003e0c78cb8f4c0bfff015498f5fad3a4236a21521b3c1910797ddc843bb6c4",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7924,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 43,
+          "name": "player",
+          "team": "第六组"
+        }
+      },
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result": "draw",
+      "self_play": false,
+      "elo": {
+        "red_before": 1690.08,
+        "red_after": 1685.74,
+        "blue_before": 1479.23,
+        "blue_after": 1483.57,
+        "red_delta": -4.34,
+        "blue_delta": 4.34
+      },
+      "replay_sha256": "e087154294e3b56d68b12a81a955247c34ecfe61dc04afc2b74934955ecb25ca",
+      "trajectory_sha256": "1574b3c318a736c4c962e67b3fb283404f87afd2b36bbc7e2a6139dbdbbc6892",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7925,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 153,
+          "name": "v8finetune",
+          "team": "第六组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1685.74,
+        "red_after": 1694.88,
+        "blue_before": 1526.45,
+        "blue_after": 1517.31,
+        "red_delta": 9.14,
+        "blue_delta": -9.14
+      },
+      "replay_sha256": "162f081ae3f4a23f65cd105f7a14bc5be2a51eafe6accbec33fbc8811fc0e1ff",
+      "trajectory_sha256": "7c8ecba024502d1a70327080937c9ee4feb1b10fb4981c1d718a36a809aaffe1",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7932,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 155,
+          "name": "v14-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result": "draw",
+      "self_play": false,
+      "elo": {
+        "red_before": 1350.43,
+        "red_after": 1356.49,
+        "blue_before": 1694.88,
+        "blue_after": 1688.82,
+        "red_delta": 6.06,
+        "blue_delta": -6.06
+      },
+      "replay_sha256": "724c2dbeb18ab044f5e7e9cc214a11d804473c577dc876418227cec1f12fc4dc",
+      "trajectory_sha256": "ce776467a79e073a402d8af87b67682305e037715435b95b3b48107459c4e053",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7933,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 145,
+          "name": "v9-Player",
+          "team": "第四组"
+        }
+      },
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result": "loss",
+      "self_play": false,
+      "elo": {
+        "red_before": 1688.82,
+        "red_after": 1644.16,
+        "blue_before": 1238.41,
+        "blue_after": 1283.07,
+        "red_delta": -44.66,
+        "blue_delta": 44.66
+      },
+      "replay_sha256": "140d544c8b2ad1eb45586b9bcc90d9d35e0b88095704ee6967996d7f89b1abb3",
+      "trajectory_sha256": "f6b36b958b963140f68e9473772528041a89ea1995124443cca362eb7e8c52b4",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7934,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 155,
+          "name": "v14-Player",
+          "team": "第四组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result": "draw",
+      "self_play": false,
+      "elo": {
+        "red_before": 1644.16,
+        "red_after": 1638.72,
+        "blue_before": 1356.49,
+        "blue_after": 1361.93,
+        "red_delta": -5.44,
+        "blue_delta": 5.44
+      },
+      "replay_sha256": "cca85715fdc06bd80efcd49d26d689b33992f8244d3a1ee23b588b8ddd55ce4e",
+      "trajectory_sha256": "fbd3a30323b00f6cd5b4557980d9662956b924aefb5f14008dc708eda3d42d76",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7941,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 148,
+          "name": "v11-Player",
+          "team": "第四组"
+        }
+      },
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result": "loss",
+      "self_play": false,
+      "elo": {
+        "red_before": 1638.72,
+        "red_after": 1618.78,
+        "blue_before": 1551.32,
+        "blue_after": 1571.26,
+        "red_delta": -19.94,
+        "blue_delta": 19.94
+      },
+      "replay_sha256": "8625adc13bb12c524d5851079585d21db86cf3286bd4144b8a5e3011a6efeb8e",
+      "trajectory_sha256": "1abec4c3a18934915a20b314b7aa75c1edefbfa4cd8511a55db17d5f4eb7c223",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7942,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 157,
+          "name": "airprofly-v3.27",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1620.28,
+        "red_after": 1596.18,
+        "blue_before": 1618.78,
+        "blue_after": 1642.88,
+        "red_delta": -24.1,
+        "blue_delta": 24.1
+      },
+      "replay_sha256": "77b3e2af44d879ae8f375d8283529b0660aea3b297be44e7334a7f7937defe91",
+      "trajectory_sha256": "3a51cb9e2d0f92eccab394fd5dfe7332d595dfd52c953782d2a742e31ef48f52",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7943,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 131,
+          "name": "v8.0-Player",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result": "loss",
+      "self_play": false,
+      "elo": {
+        "red_before": 1577.48,
+        "red_after": 1596.46,
+        "blue_before": 1642.88,
+        "blue_after": 1623.9,
+        "red_delta": 18.98,
+        "blue_delta": -18.98
+      },
+      "replay_sha256": "e30d6e70a44b7dd02db1c8425cc3dd87b029a2bb6fffc6ddffe8b989b4843690",
+      "trajectory_sha256": "6be38fe04b0cb79ff78d588457b9d355383f9d6588f3d56df46c15b9048eca9c",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7944,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 163,
+          "name": "v12-Player",
+          "team": "第七组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1332.31,
+        "red_after": 1324.76,
+        "blue_before": 1623.9,
+        "blue_after": 1631.45,
+        "red_delta": -7.55,
+        "blue_delta": 7.55
+      },
+      "replay_sha256": "9269c2249b6606c803f2a44967464fa18b3864853d8dd633ca5580bc376bef5b",
+      "trajectory_sha256": "c0434cf8c311410a4a1cb3ebed9014bd6ca4ef06b59d4eac170f126a6447c93b",
+      "logs": {
+        "evaluation_id": 2609,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      }
+    },
+    {
+      "match_id": 7949,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 98,
+          "name": "airprofly-v3.17",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1461.71,
+        "red_after": 1452.96,
+        "blue_before": 1631.45,
+        "blue_after": 1640.2,
+        "red_delta": -8.75,
+        "blue_delta": 8.75
+      },
+      "replay_sha256": "6bb284b47c8e243704b2c557d2d75db3d9711d3f59a9e056132aa934d6853194",
+      "trajectory_sha256": "412242f6688361d86d40cdc554753d72ae3254cf00f76c61c8477ac884bbc2c6",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7951,
+      "side": "blue",
+      "players": {
+        "red": {
+          "id": 43,
+          "name": "player",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        }
+      },
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1483.57,
+        "red_after": 1469.71,
+        "blue_before": 1640.2,
+        "blue_after": 1654.06,
+        "red_delta": -13.86,
+        "blue_delta": 13.86
+      },
+      "replay_sha256": "1bd9f793f53c3b40bf611a31ad8c5cf76ae68e3c8a092a85bc1b73bdef95dec6",
+      "trajectory_sha256": "31ea793f0b4bcb5350eaecf0b8dff50b9501fcd9e68db79a338cb5beebe1e58d",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    },
+    {
+      "match_id": 7953,
+      "side": "red",
+      "players": {
+        "red": {
+          "id": 162,
+          "name": "CR8.1",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 98,
+          "name": "airprofly-v3.17",
+          "team": "第三组"
+        }
+      },
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result": "win",
+      "self_play": false,
+      "elo": {
+        "red_before": 1654.06,
+        "red_after": 1661.71,
+        "blue_before": 1452.96,
+        "blue_after": 1445.31,
+        "red_delta": 7.65,
+        "blue_delta": -7.65
+      },
+      "replay_sha256": "f1003fd5399a90c63c3c5cce45041c4eaf64cc5b54de1cefa79581aeaf30fdb9",
+      "trajectory_sha256": "c4d1d1fa83321f2e2b237fc5d64cd65f3d3c54df2a29055c9a850e2e22d53f36",
+      "logs": {
+        "evaluation_id": 2608,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2608",
+        "files": {
+          "backend.log": {
+            "sha256": "ea181b4e6fdd01b4f88f3b25b96f4eb1b0f8d9e7f8ccd24a2df52798b51d0075",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      }
+    }
+  ],
+  "duplicate_groups": [
+    [
+      7881,
+      7883
+    ],
+    [
+      7887,
+      7899,
+      7900
+    ],
+    [
+      7889,
+      7942
+    ]
+  ],
+  "independent_trajectories": 27,
+  "limitations": [
+    "Snapshot only; platform evaluation may still be running.",
+    "164-byte backend startup logs do not contain Player decisions.",
+    "ACMI does not prove radar visibility or the reason a weapon gate blocked firing.",
+    "No missile hits inferred from geometric proximity."
+  ]
+}

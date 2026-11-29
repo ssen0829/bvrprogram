@@ -1,9 +1,19 @@
 # BVR 2v2 策略开发
 
-最新提交包为 **CR7.8 / `dist/SkateGuard_v3_4_0.zip`**，源码在 `releases/SkateGuard_v3_4_0/`，详见 [RELEASE_v3_4.md](RELEASE_v3_4.md)。最终版本本地 16 场 14 胜 2 平，对 7.7 红蓝均 2:1；平台表现尚待验证。
+队友制作结题汇报，请先读 **[汇报资料与三人分工入口](handoff/presentation_materials/README.md)**。仓库附原始对局与本地实验的压缩资料，按说明校验并解压，无需平台登录即可分析。
 
-CR7.7 基线为 `releases/SkateGuard_v3_3_0/player.py`，详见 [RELEASE_v3_3.md](RELEASE_v3_3.md)。上一轮未采用实验见 [复盘](reports/CR77_HANDOFF_REVIEW.md) 与 [对照](reports/CR77_EXPERIMENT_RESULTS.md)。本地对手快照位于 `benchmarks/`。
-线上 CR7.6 基线为 `releases/SkateGuard_v3_2_0/`，3.1、3.2 均保留用于对照；3.3 的平台排名提升尚待验证。
+另有直接基于榜首原版 8.1 的独立支线：[CR8.1_plus_candidate.zip](dist/CR8.1_plus_candidate.zip)，内部版本 3.14.0。保留 8.1 的 62/54 km 节奏与 35 秒支持，增加待确认覆盖计数和目标反应识别。未上传平台，结论与局限见 [8.1 支线复盘](reports/CR81_BRANCH_REVIEW.md)。
+
+最新待平台验证候选为 **[CR8.7_candidate.zip](dist/CR8.7_candidate.zip) / SkateGuard 3.15.0**，源码 `releases/SkateGuard_v3_15_0/`。直接合并实际 8.1 与 8.4；15 个已完成同组条件从原版 8.4 的 4 胜 9 平 2 负变为 6 胜 9 平 0 负，候选全部 24 局为 11 胜 13 平 0 负。原版另 9 次因 Docker 磁盘空间故障未完成，不能视为完整 24 局升级验证；84 项测试执行通过。详见 [合并候选复盘](reports/MERGE8184_RELEASE_REVIEW.md)。
+
+用户已确认线上 CR8.6 上传的是 **[CR8.6_candidate.zip](dist/CR8.6_candidate.zip) / 3.13.0**。其本地收益未转化为已验证的线上提升，线上问题见 [平台复盘](reports/MERGE8184_PLATFORM_REVIEW.md)。
+
+当前版本为 **CR8.5 / [dist/CR8.5.zip](dist/CR8.5.zip)**，源码在 `releases/SkateGuard_v3_11_0/`，详见 [当前评测报告](reports/CR86_RELEASE_REVIEW.md)。同组本地 22 场从未发布的 3.10.0 的 11 胜 10 平 1 负，变为 14 胜 8 平 0 负；新版平台表现仍待验证。
+
+提交包已按排行榜名称整理，见 [版本对应表](VERSION_MAP.md)。ZIP 字节与内部目录保持原样；源码目录沿用原名，打包和审计脚本通过 `release_versions.json` 查找当前包名。此前 3.10.0 未发布；`CR7.2_inferred.zip`、`CR7.3_inferred.zip` 为按时间推定，未确认版本带 `UNCONFIRMED` 标记。
+
+历史 CR7.7 基线为 `releases/SkateGuard_v3_3_0/player.py`，详见 [RELEASE_v3_3.md](RELEASE_v3_3.md)。早期实验见 [复盘](reports/CR77_HANDOFF_REVIEW.md) 与 [对照](reports/CR77_EXPERIMENT_RESULTS.md)。本地对手快照位于 `benchmarks/`。
+历史 CR7.6 基线为 `releases/SkateGuard_v3_2_0/`，各版本均保留用于对照。
 新机器先读 [TEAM_SETUP.md](TEAM_SETUP.md)。`my_agent` 是早期开发版本，不能代表最新候选。
 
 当前项目已在 Windows Docker Desktop（Linux/WSL2）和 Python 3.12 上跑通。
@@ -11,7 +21,8 @@ Docker 数据目录为 D 盘；策略、虚拟环境、实验和回放也放在�
 
 ## 文件
 
-- `my_agent/player.py`：提交入口，标准库实现，支持红蓝两侧。
+- `releases/SkateGuard_v3_11_0/player.py`：当前 CR8.5 提交入口，标准库实现，支持红蓝两侧。
+- `my_agent/player.py`：早期开发入口，保留用于历史对照。
 - `my_agent/settings.json`：战术配置，无需修改核心代码即可调参数。
 - `my_agent/skateguard_core/`：Wall 参考实现及扩展。来源见 `my_agent/PROVENANCE.md`。
 - `scripts/evaluate.py`：固定对手、红蓝轮换、独立容器评估。
@@ -108,7 +119,7 @@ Linux 上 Python 路径改为 `.venv/bin/python`，其余 Python 工具可直接
 
 ## 提交
 
-目前处于优化阶段，已有提交 ZIP 已清理，评估和参数扫描不会自动打包。
-确定提交版本后，再手动运行 `scripts/package.py` 生成 `dist/my_agent.zip`，入口为包内的 `my_agent/player.py`。
+评估和参数扫描不会自动打包。现有提交包名称见 [版本对应表](VERSION_MAP.md)。
+确定提交版本后，再手动运行 `scripts/package.py --agent releases/SkateGuard_v3_11_0` 生成 `dist/CR8.5.zip`，入口仍为包内的 `SkateGuard_v3_11_0/player.py`。文件名映射不改变内部入口。
 名称本队唯一，每次上传记录源码 SHA256 和对应实验目录。
 本地测试不替代平台校验；脚本不会自动上传、使用账号或消耗提交额度。

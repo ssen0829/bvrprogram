@@ -1,0 +1,1072 @@
+[
+  {
+    "version": "CR8.1",
+    "match_id": 8244,
+    "evaluation_id": 2616,
+    "side": "blue",
+    "opponent": "airprofly-v3.28",
+    "opponent_id": 170,
+    "own_id": 162,
+    "our_score": 2,
+    "opponent_score": 1,
+    "result": "win",
+    "created_at": "2026-11-28T16:22:06.952244",
+    "replay": "incoming\\cr81_review\\match_8244\\replay.acmi",
+    "trajectory_sha256": "f7da0e7aebbca05809b6dfb250c4c13d916c036d3d8c4bd4fca1090d2c77d2fa",
+    "replay_sha256": "7dc26e46536a5cba5304b62064ac75848b49d543e0e08492ef494a9b759930a6",
+    "duration_s": 721.0,
+    "shots": [
+      {
+        "line": 790,
+        "time": 156.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 59364.0
+      },
+      {
+        "line": 908,
+        "time": 176.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 47415.2
+      },
+      {
+        "line": 952,
+        "time": 182.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 59813.8
+      },
+      {
+        "line": 1357,
+        "time": 235.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 52830.9
+      },
+      {
+        "line": 1372,
+        "time": 237.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 51661.7
+      },
+      {
+        "line": 1881,
+        "time": 332.0,
+        "shooter": "blue_2",
+        "target": "red_1",
+        "range_m": 46135.2
+      },
+      {
+        "line": 1884,
+        "time": 333.0,
+        "shooter": "red_1",
+        "target": "blue_2",
+        "range_m": 45622.8
+      },
+      {
+        "line": 2455,
+        "time": 445.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 51197.9
+      },
+      {
+        "line": 2484,
+        "time": 451.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 47267.3
+      },
+      {
+        "line": 2500,
+        "time": 453.0,
+        "shooter": "blue_2",
+        "target": "red_1",
+        "range_m": 50877.7
+      },
+      {
+        "line": 3000,
+        "time": 533.0,
+        "shooter": "blue_2",
+        "target": "red_1",
+        "range_m": 44563.6
+      },
+      {
+        "line": 3058,
+        "time": 545.0,
+        "shooter": "red_1",
+        "target": "blue_2",
+        "range_m": 40357.7
+      },
+      {
+        "line": 3531,
+        "time": 636.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 51236.2
+      }
+    ],
+    "last_aircraft_samples": {
+      "blue_1": {
+        "line": 3940,
+        "time": 721.0,
+        "ammo": "0.0"
+      },
+      "blue_2": {
+        "line": 3941,
+        "time": 721.0,
+        "ammo": "0.0"
+      }
+    }
+  },
+  {
+    "version": "CR8.1",
+    "match_id": 8216,
+    "evaluation_id": 2616,
+    "side": "red",
+    "opponent": "airprofly-v3.28",
+    "opponent_id": 170,
+    "own_id": 162,
+    "our_score": 2,
+    "opponent_score": 0,
+    "result": "win",
+    "created_at": "2026-11-28T16:18:53.504339",
+    "replay": "incoming\\cr81_review\\match_8216\\replay.acmi",
+    "trajectory_sha256": "68963b5d9f4ea6661a74e6cd9ac3d2a550a65373be8dfa5256ade55757246751",
+    "replay_sha256": "2bbb2ffdfef052d80096260ac2f4b1ba8e7893a26c8e6f321c94bc0cdb532560",
+    "duration_s": 436.0,
+    "shots": [
+      {
+        "line": 788,
+        "time": 156.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 59360.8
+      },
+      {
+        "line": 911,
+        "time": 176.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 47423.7
+      },
+      {
+        "line": 956,
+        "time": 183.0,
+        "shooter": "red_1",
+        "target": "blue_2",
+        "range_m": 59614.0
+      },
+      {
+        "line": 992,
+        "time": 187.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 57975.4
+      },
+      {
+        "line": 1514,
+        "time": 256.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 51290.1
+      },
+      {
+        "line": 1558,
+        "time": 263.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 46882.4
+      },
+      {
+        "line": 2076,
+        "time": 361.0,
+        "shooter": "red_2",
+        "target": "blue_1",
+        "range_m": 51557.4
+      },
+      {
+        "line": 2148,
+        "time": 375.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 42816.2
+      },
+      {
+        "line": 2157,
+        "time": 377.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 52059.3
+      }
+    ],
+    "last_aircraft_samples": {
+      "red_1": {
+        "line": 2499,
+        "time": 436.0,
+        "ammo": "1.0"
+      },
+      "red_2": {
+        "line": 2500,
+        "time": 436.0,
+        "ammo": "2.0"
+      }
+    }
+  },
+  {
+    "version": "CR8.4",
+    "match_id": 8491,
+    "evaluation_id": 2778,
+    "side": "blue",
+    "opponent": "airprofly-v3.28",
+    "opponent_id": 170,
+    "own_id": 172,
+    "our_score": 2,
+    "opponent_score": 2,
+    "result": "draw",
+    "created_at": "2026-11-28T17:16:32.076630",
+    "replay": "incoming\\cr84_review\\match_8491\\replay.acmi",
+    "trajectory_sha256": "810a0d8da064675bf92fbedaf5e69962ab5b8c1a56d3854c0d301fdf590f17a7",
+    "replay_sha256": "00218d190376ba5953ef342b4a62bc4214c85f8c79c03591084b95262bd729ec",
+    "duration_s": 721.0,
+    "shots": [
+      {
+        "line": 828,
+        "time": 164.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 57062.8
+      },
+      {
+        "line": 849,
+        "time": 167.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 55147.5
+      },
+      {
+        "line": 1195,
+        "time": 217.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 56722.5
+      },
+      {
+        "line": 1215,
+        "time": 219.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 55431.7
+      },
+      {
+        "line": 1874,
+        "time": 321.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 46950.0
+      },
+      {
+        "line": 1895,
+        "time": 324.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 44978.3
+      },
+      {
+        "line": 2234,
+        "time": 373.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 46974.5
+      },
+      {
+        "line": 2262,
+        "time": 376.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 44984.6
+      },
+      {
+        "line": 2687,
+        "time": 436.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 46583.4
+      },
+      {
+        "line": 2702,
+        "time": 438.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 45254.5
+      },
+      {
+        "line": 3013,
+        "time": 483.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 47114.6
+      },
+      {
+        "line": 3041,
+        "time": 486.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 45090.5
+      },
+      {
+        "line": 3441,
+        "time": 544.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 46861.3
+      },
+      {
+        "line": 3462,
+        "time": 547.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 44876.4
+      },
+      {
+        "line": 3801,
+        "time": 596.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 46596.5
+      },
+      {
+        "line": 3819,
+        "time": 598.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 45270.5
+      }
+    ],
+    "last_aircraft_samples": {
+      "blue_1": {
+        "line": 4556,
+        "time": 721.0,
+        "ammo": "0.0"
+      },
+      "blue_2": {
+        "line": 4557,
+        "time": 721.0,
+        "ammo": "0.0"
+      }
+    }
+  },
+  {
+    "version": "CR8.4",
+    "match_id": 8473,
+    "evaluation_id": 2778,
+    "side": "red",
+    "opponent": "airprofly-v3.28",
+    "opponent_id": 170,
+    "own_id": 172,
+    "our_score": 1,
+    "opponent_score": 1,
+    "result": "draw",
+    "created_at": "2026-11-28T17:14:20.914437",
+    "replay": "incoming\\cr84_review\\match_8473\\replay.acmi",
+    "trajectory_sha256": "283bd9092cf16f75e744ec27afc670f59d1c738aa824b3c27cd4a6fb72805cc0",
+    "replay_sha256": "606578429def9cda61674012e91a08ba97609b9917153648d97f8c233213ef19",
+    "duration_s": 721.0,
+    "shots": [
+      {
+        "line": 830,
+        "time": 164.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 57087.2
+      },
+      {
+        "line": 846,
+        "time": 167.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 55174.0
+      },
+      {
+        "line": 1212,
+        "time": 219.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 56737.4
+      },
+      {
+        "line": 1225,
+        "time": 221.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 55479.5
+      },
+      {
+        "line": 1842,
+        "time": 314.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 47194.3
+      },
+      {
+        "line": 1858,
+        "time": 317.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 45189.5
+      },
+      {
+        "line": 2272,
+        "time": 377.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 45979.1
+      },
+      {
+        "line": 2276,
+        "time": 378.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 45330.1
+      },
+      {
+        "line": 2331,
+        "time": 385.0,
+        "shooter": "red_2",
+        "target": "blue_1",
+        "range_m": 43469.5
+      },
+      {
+        "line": 2817,
+        "time": 447.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 47308.3
+      },
+      {
+        "line": 2834,
+        "time": 450.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 45337.8
+      },
+      {
+        "line": 3312,
+        "time": 523.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 35540.4
+      },
+      {
+        "line": 3316,
+        "time": 524.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 45314.6
+      },
+      {
+        "line": 3443,
+        "time": 542.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 35084.0
+      },
+      {
+        "line": 3512,
+        "time": 550.0,
+        "shooter": "blue_2",
+        "target": "red_1",
+        "range_m": 47606.7
+      }
+    ],
+    "last_aircraft_samples": {
+      "red_1": {
+        "line": 4153,
+        "time": 721.0,
+        "ammo": "0.0"
+      },
+      "red_2": {
+        "line": 3628,
+        "time": 566.0,
+        "ammo": "0.0"
+      }
+    }
+  },
+  {
+    "version": "CR8.5",
+    "match_id": 9405,
+    "evaluation_id": 2956,
+    "side": "blue",
+    "opponent": "第一组-ver5.9",
+    "opponent_id": 177,
+    "own_id": 190,
+    "our_score": 0,
+    "opponent_score": 2,
+    "result": "loss",
+    "created_at": "2026-11-29T05:13:37.992816",
+    "replay": "incoming\\cr85_live_review\\match_9405\\replay.acmi",
+    "trajectory_sha256": "88bcba53750f4336a15b2c4807689224dc9731b1bdcbb36b143667abd69ab292",
+    "replay_sha256": "4bf7fe5bca57d927ace23affedfae69798bb5fb369aa936cea1738e450572143",
+    "duration_s": 462.0,
+    "shots": [
+      {
+        "line": 840,
+        "time": 166.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 55373.9
+      },
+      {
+        "line": 1087,
+        "time": 207.0,
+        "shooter": "blue_2",
+        "target": "red_1",
+        "range_m": 45166.0
+      },
+      {
+        "line": 1097,
+        "time": 209.0,
+        "shooter": "red_1",
+        "target": "blue_2",
+        "range_m": 43830.7
+      },
+      {
+        "line": 1597,
+        "time": 282.0,
+        "shooter": "red_2",
+        "target": "blue_1",
+        "range_m": 44748.4
+      },
+      {
+        "line": 1619,
+        "time": 286.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 42063.4
+      },
+      {
+        "line": 2064,
+        "time": 372.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 45780.1
+      },
+      {
+        "line": 2155,
+        "time": 390.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 36063.6
+      },
+      {
+        "line": 2219,
+        "time": 401.0,
+        "shooter": "red_2",
+        "target": "blue_1",
+        "range_m": 41043.3
+      },
+      {
+        "line": 2251,
+        "time": 405.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 38563.6
+      }
+    ],
+    "last_aircraft_samples": {
+      "blue_1": {
+        "line": 2558,
+        "time": 446.0,
+        "ammo": "0.0"
+      },
+      "blue_2": {
+        "line": 1535,
+        "time": 267.0,
+        "ammo": "2.0"
+      }
+    }
+  },
+  {
+    "version": "CR8.5",
+    "match_id": 9399,
+    "evaluation_id": 2956,
+    "side": "red",
+    "opponent": "airprofly-v3.28",
+    "opponent_id": 170,
+    "own_id": 190,
+    "our_score": 1,
+    "opponent_score": 2,
+    "result": "loss",
+    "created_at": "2026-11-29T05:13:00.075960",
+    "replay": "incoming\\cr85_live_review\\match_9399\\replay.acmi",
+    "trajectory_sha256": "6b91137a0dcfbda571bb4c51abc82df4130e750bab3ade222bfbf51a1c5f8cdd",
+    "replay_sha256": "7d878e877f56c3973874f458427727f762595d10f301c8772abc3e569ab37a25",
+    "duration_s": 721.0,
+    "shots": [
+      {
+        "line": 830,
+        "time": 164.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 56566.0
+      },
+      {
+        "line": 840,
+        "time": 166.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 55273.8
+      },
+      {
+        "line": 1206,
+        "time": 218.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 57262.8
+      },
+      {
+        "line": 1227,
+        "time": 221.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 55374.8
+      },
+      {
+        "line": 1860,
+        "time": 318.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 46757.1
+      },
+      {
+        "line": 1870,
+        "time": 320.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 45417.9
+      },
+      {
+        "line": 1949,
+        "time": 331.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 47352.6
+      },
+      {
+        "line": 2430,
+        "time": 395.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 46919.9
+      },
+      {
+        "line": 2441,
+        "time": 397.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 45627.0
+      },
+      {
+        "line": 2903,
+        "time": 463.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 47145.2
+      },
+      {
+        "line": 2921,
+        "time": 466.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 45187.3
+      },
+      {
+        "line": 3364,
+        "time": 533.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 46963.6
+      },
+      {
+        "line": 3378,
+        "time": 536.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 44964.5
+      },
+      {
+        "line": 3877,
+        "time": 632.0,
+        "shooter": "blue_2",
+        "target": "red_1",
+        "range_m": 46655.0
+      },
+      {
+        "line": 3885,
+        "time": 634.0,
+        "shooter": "red_1",
+        "target": "blue_2",
+        "range_m": 45321.7
+      }
+    ],
+    "last_aircraft_samples": {
+      "red_1": {
+        "line": 4343,
+        "time": 721.0,
+        "ammo": "0.0"
+      },
+      "red_2": {
+        "line": 3312,
+        "time": 522.0,
+        "ammo": "1.0"
+      }
+    }
+  },
+  {
+    "version": "CR8.5",
+    "match_id": 9396,
+    "evaluation_id": 2956,
+    "side": "blue",
+    "opponent": "第一组-ver5.9.1",
+    "opponent_id": 178,
+    "own_id": 190,
+    "our_score": 0,
+    "opponent_score": 2,
+    "result": "loss",
+    "created_at": "2026-11-29T05:12:36.899076",
+    "replay": "incoming\\cr85_live_review\\match_9396\\replay.acmi",
+    "trajectory_sha256": "88bcba53750f4336a15b2c4807689224dc9731b1bdcbb36b143667abd69ab292",
+    "replay_sha256": "24aafdf905a3f4dd24231647b01602dc269db8853fa36872a8c1deb61280a381",
+    "duration_s": 462.0,
+    "shots": [
+      {
+        "line": 840,
+        "time": 166.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 55373.9
+      },
+      {
+        "line": 1087,
+        "time": 207.0,
+        "shooter": "blue_2",
+        "target": "red_1",
+        "range_m": 45166.0
+      },
+      {
+        "line": 1097,
+        "time": 209.0,
+        "shooter": "red_1",
+        "target": "blue_2",
+        "range_m": 43830.7
+      },
+      {
+        "line": 1597,
+        "time": 282.0,
+        "shooter": "red_2",
+        "target": "blue_1",
+        "range_m": 44748.4
+      },
+      {
+        "line": 1619,
+        "time": 286.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 42063.4
+      },
+      {
+        "line": 2064,
+        "time": 372.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 45780.1
+      },
+      {
+        "line": 2155,
+        "time": 390.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 36063.6
+      },
+      {
+        "line": 2219,
+        "time": 401.0,
+        "shooter": "red_2",
+        "target": "blue_1",
+        "range_m": 41043.3
+      },
+      {
+        "line": 2251,
+        "time": 405.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 38563.6
+      }
+    ],
+    "last_aircraft_samples": {
+      "blue_1": {
+        "line": 2558,
+        "time": 446.0,
+        "ammo": "0.0"
+      },
+      "blue_2": {
+        "line": 1535,
+        "time": 267.0,
+        "ammo": "2.0"
+      }
+    }
+  },
+  {
+    "version": "CR8.5",
+    "match_id": 9375,
+    "evaluation_id": 2956,
+    "side": "blue",
+    "opponent": "第一组-ver6.1.5",
+    "opponent_id": 187,
+    "own_id": 190,
+    "our_score": 1,
+    "opponent_score": 2,
+    "result": "loss",
+    "created_at": "2026-11-29T05:10:12.639069",
+    "replay": "incoming\\cr85_live_review\\match_9375\\replay.acmi",
+    "trajectory_sha256": "7dbd0390c1688269694a69edbcb200ddf668ced5a1b7540a8d560a60c8d8fc01",
+    "replay_sha256": "ea664ec9acbd646097265825418c284b7169be0ac5707763b90c1125a10e53f4",
+    "duration_s": 721.0,
+    "shots": [
+      {
+        "line": 768,
+        "time": 152.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 64886.3
+      },
+      {
+        "line": 998,
+        "time": 190.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 54993.6
+      },
+      {
+        "line": 1114,
+        "time": 207.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 65347.0
+      },
+      {
+        "line": 1609,
+        "time": 276.0,
+        "shooter": "red_1",
+        "target": "blue_2",
+        "range_m": 62767.5
+      },
+      {
+        "line": 1992,
+        "time": 338.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 46131.8
+      },
+      {
+        "line": 2002,
+        "time": 339.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 45464.7
+      },
+      {
+        "line": 2588,
+        "time": 431.0,
+        "shooter": "blue_2",
+        "target": "red_1",
+        "range_m": 55346.3
+      },
+      {
+        "line": 2754,
+        "time": 459.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 62958.7
+      },
+      {
+        "line": 3056,
+        "time": 502.0,
+        "shooter": "red_2",
+        "target": "blue_1",
+        "range_m": 45870.0
+      },
+      {
+        "line": 3066,
+        "time": 503.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 45203.7
+      },
+      {
+        "line": 3852,
+        "time": 641.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 44994.1
+      },
+      {
+        "line": 3854,
+        "time": 641.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 44992.6
+      }
+    ],
+    "last_aircraft_samples": {
+      "blue_1": {
+        "line": 3557,
+        "time": 568.0,
+        "ammo": "1.0"
+      },
+      "blue_2": {
+        "line": 4302,
+        "time": 721.0,
+        "ammo": "2.0"
+      }
+    }
+  },
+  {
+    "version": "CR8.5",
+    "match_id": 9374,
+    "evaluation_id": 2956,
+    "side": "blue",
+    "opponent": "airprofly-v3.28",
+    "opponent_id": 170,
+    "own_id": 190,
+    "our_score": 2,
+    "opponent_score": 2,
+    "result": "draw",
+    "created_at": "2026-11-29T05:10:04.348066",
+    "replay": "incoming\\cr85_live_review\\match_9374\\replay.acmi",
+    "trajectory_sha256": "72bdabe35cb4bd761bdb6d262a684a808045ad384f4f3ff7e62cafa31198522f",
+    "replay_sha256": "fbebef844a4fef63ecbad342067a2361bec2c67cacbb47a98564d5eaa452def0",
+    "duration_s": 721.0,
+    "shots": [
+      {
+        "line": 828,
+        "time": 164.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 56755.2
+      },
+      {
+        "line": 843,
+        "time": 166.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 55462.2
+      },
+      {
+        "line": 1196,
+        "time": 217.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 56676.7
+      },
+      {
+        "line": 1216,
+        "time": 219.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 55386.4
+      },
+      {
+        "line": 1857,
+        "time": 318.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 46641.2
+      },
+      {
+        "line": 1872,
+        "time": 320.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 45320.6
+      },
+      {
+        "line": 2232,
+        "time": 372.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 47049.6
+      },
+      {
+        "line": 2260,
+        "time": 375.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 45055.7
+      },
+      {
+        "line": 2424,
+        "time": 397.0,
+        "shooter": "blue_2",
+        "target": "red_1",
+        "range_m": 45394.3
+      },
+      {
+        "line": 2687,
+        "time": 431.0,
+        "shooter": "red_2",
+        "target": "blue_2",
+        "range_m": 46678.9
+      },
+      {
+        "line": 2707,
+        "time": 433.0,
+        "shooter": "blue_2",
+        "target": "red_2",
+        "range_m": 45350.8
+      },
+      {
+        "line": 3083,
+        "time": 486.0,
+        "shooter": "red_1",
+        "target": "blue_1",
+        "range_m": 47004.6
+      },
+      {
+        "line": 3107,
+        "time": 489.0,
+        "shooter": "blue_1",
+        "target": "red_1",
+        "range_m": 44991.0
+      },
+      {
+        "line": 3684,
+        "time": 583.0,
+        "shooter": "red_2",
+        "target": "blue_1",
+        "range_m": 47290.7
+      },
+      {
+        "line": 3704,
+        "time": 586.0,
+        "shooter": "blue_1",
+        "target": "red_2",
+        "range_m": 45295.8
+      }
+    ],
+    "last_aircraft_samples": {
+      "blue_1": {
+        "line": 4480,
+        "time": 721.0,
+        "ammo": "0.0"
+      },
+      "blue_2": {
+        "line": 4481,
+        "time": 721.0,
+        "ammo": "0.0"
+      }
+    }
+  }
+]

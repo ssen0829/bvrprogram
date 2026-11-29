@@ -1,0 +1,299 @@
+{
+  "before": {
+    "effective_games": 8,
+    "counts": {
+      "draw": 3,
+      "win": 5
+    },
+    "matches": [
+      {
+        "opponent": "releases/SkateGuard_v3_2_0/player.py",
+        "side": "red",
+        "repeat": 0,
+        "outcome": "draw",
+        "wall_seconds": 27.75,
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "steps": 720,
+        "sim_time": 721.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235308_cr82_baseline\\002_SkateGuard_v3_2_0_red\\replays\\2v2_replay_20261128_235326.acmi",
+        "result": "draw",
+        "source": "experiments\\20261128_235308_cr82_baseline\\matches.json"
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_2_0/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "outcome": "draw",
+        "wall_seconds": 23.86,
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "steps": 720,
+        "sim_time": 721.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235308_cr82_baseline\\003_SkateGuard_v3_2_0_blue\\replays\\2v2_replay_20261128_235351.acmi",
+        "result": "draw",
+        "source": "experiments\\20261128_235308_cr82_baseline\\matches.json"
+      },
+      {
+        "opponent": "benchmarks/cr77_guardian/player.py",
+        "side": "red",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 23.72,
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "steps": 720,
+        "sim_time": 721.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235308_cr82_baseline\\004_cr77_guardian_red\\replays\\2v2_replay_20261128_235414.acmi",
+        "result": "red_win",
+        "source": "experiments\\20261128_235308_cr82_baseline\\matches.json"
+      },
+      {
+        "opponent": "benchmarks/cr77_guardian/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "outcome": "draw",
+        "wall_seconds": 24.94,
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "steps": 720,
+        "sim_time": 721.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235308_cr82_baseline\\005_cr77_guardian_blue\\replays\\2v2_replay_20261128_235438.acmi",
+        "result": "draw",
+        "source": "experiments\\20261128_235308_cr82_baseline\\matches.json"
+      },
+      {
+        "opponent": "wall",
+        "side": "red",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 15.7,
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "steps": 327,
+        "sim_time": 328.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235501_cr82_baseline_broad\\000_wall_bt_red\\replays\\2v2_replay_20261128_235508.acmi",
+        "result": "red_win",
+        "source": "experiments\\20261128_235501_cr82_baseline_broad\\matches.json"
+      },
+      {
+        "opponent": "wall",
+        "side": "blue",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 15.06,
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "steps": 391,
+        "sim_time": 392.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235501_cr82_baseline_broad\\001_wall_bt_blue\\replays\\2v2_replay_20261128_235522.acmi",
+        "result": "blue_win",
+        "source": "experiments\\20261128_235501_cr82_baseline_broad\\matches.json"
+      },
+      {
+        "opponent": "grind",
+        "side": "red",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 12.59,
+        "red_remaining": 1,
+        "blue_remaining": 0,
+        "steps": 269,
+        "sim_time": 270.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235501_cr82_baseline_broad\\002_grind_red\\replays\\2v2_replay_20261128_235538.acmi",
+        "result": "red_win",
+        "source": "experiments\\20261128_235501_cr82_baseline_broad\\matches.json"
+      },
+      {
+        "opponent": "grind",
+        "side": "blue",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 13.47,
+        "red_remaining": 0,
+        "blue_remaining": 1,
+        "steps": 270,
+        "sim_time": 271.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235501_cr82_baseline_broad\\003_grind_blue\\replays\\2v2_replay_20261128_235550.acmi",
+        "result": "blue_win",
+        "source": "experiments\\20261128_235501_cr82_baseline_broad\\matches.json"
+      }
+    ],
+    "platform_elo_delta": null
+  },
+  "after": {
+    "effective_games": 8,
+    "counts": {
+      "win": 5,
+      "draw": 3
+    },
+    "matches": [
+      {
+        "opponent": "releases/SkateGuard_v3_2_0/player.py",
+        "side": "red",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 22.56,
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "steps": 654,
+        "sim_time": 655.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235248_cr82_close\\002_SkateGuard_v3_2_0_red\\replays\\2v2_replay_20261128_235355.acmi",
+        "result": "red_win",
+        "source": "experiments\\20261128_235248_cr82_close\\matches.json"
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_2_0/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 24.47,
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "steps": 720,
+        "sim_time": 721.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235248_cr82_close\\003_SkateGuard_v3_2_0_blue\\replays\\2v2_replay_20261128_235418.acmi",
+        "result": "blue_win",
+        "source": "experiments\\20261128_235248_cr82_close\\matches.json"
+      },
+      {
+        "opponent": "benchmarks/cr77_guardian/player.py",
+        "side": "red",
+        "repeat": 0,
+        "outcome": "draw",
+        "wall_seconds": 23.61,
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "steps": 720,
+        "sim_time": 721.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235248_cr82_close\\004_cr77_guardian_red\\replays\\2v2_replay_20261128_235441.acmi",
+        "result": "draw",
+        "source": "experiments\\20261128_235248_cr82_close\\matches.json"
+      },
+      {
+        "opponent": "benchmarks/cr77_guardian/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 21.39,
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "steps": 505,
+        "sim_time": 506.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235248_cr82_close\\005_cr77_guardian_blue\\replays\\2v2_replay_20261128_235507.acmi",
+        "result": "blue_win",
+        "source": "experiments\\20261128_235248_cr82_close\\matches.json"
+      },
+      {
+        "opponent": "wall",
+        "side": "red",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 15.36,
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "steps": 368,
+        "sim_time": 369.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235501_cr82_close_broad\\000_wall_bt_red\\replays\\2v2_replay_20261128_235506.acmi",
+        "result": "red_win",
+        "source": "experiments\\20261128_235501_cr82_close_broad\\matches.json"
+      },
+      {
+        "opponent": "wall",
+        "side": "blue",
+        "repeat": 0,
+        "outcome": "win",
+        "wall_seconds": 14.77,
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "steps": 364,
+        "sim_time": 365.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235501_cr82_close_broad\\001_wall_bt_blue\\replays\\2v2_replay_20261128_235522.acmi",
+        "result": "blue_win",
+        "source": "experiments\\20261128_235501_cr82_close_broad\\matches.json"
+      },
+      {
+        "opponent": "grind",
+        "side": "red",
+        "repeat": 0,
+        "outcome": "draw",
+        "wall_seconds": 14.03,
+        "red_remaining": 0,
+        "blue_remaining": 0,
+        "steps": 298,
+        "sim_time": 299.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235501_cr82_close_broad\\002_grind_red\\replays\\2v2_replay_20261128_235538.acmi",
+        "result": "draw",
+        "source": "experiments\\20261128_235501_cr82_close_broad\\matches.json"
+      },
+      {
+        "opponent": "grind",
+        "side": "blue",
+        "repeat": 0,
+        "outcome": "draw",
+        "wall_seconds": 12.59,
+        "red_remaining": 0,
+        "blue_remaining": 0,
+        "steps": 298,
+        "sim_time": 299.0,
+        "replay": "D:\\bvrprogram\\experiments\\20261128_235501_cr82_close_broad\\003_grind_blue\\replays\\2v2_replay_20261128_235550.acmi",
+        "result": "draw",
+        "source": "experiments\\20261128_235501_cr82_close_broad\\matches.json"
+      }
+    ],
+    "platform_elo_delta": null
+  },
+  "excluded_errors": [
+    {
+      "opponent": "releases/SkateGuard_v3_6_0/player.py",
+      "side": "red",
+      "repeat": 0,
+      "outcome": "error",
+      "wall_seconds": 4.23,
+      "error": "Local package collision: focus36_core; use distinct package names for different versions"
+    },
+    {
+      "opponent": "releases/SkateGuard_v3_6_0/player.py",
+      "side": "blue",
+      "repeat": 0,
+      "outcome": "error",
+      "wall_seconds": 4.09,
+      "error": "Local package collision: focus36_core; use distinct package names for different versions"
+    }
+  ],
+  "candidate_head_to_head": [
+    {
+      "opponent": "releases/SkateGuard_v3_6_0/player.py",
+      "side": "red",
+      "repeat": 0,
+      "outcome": "draw",
+      "wall_seconds": 36.08,
+      "red_remaining": 2,
+      "blue_remaining": 2,
+      "steps": 720,
+      "sim_time": 721.0,
+      "replay": "D:\\bvrprogram\\experiments\\20261128_235248_cr82_close\\000_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261128_235300.acmi",
+      "result": "draw"
+    },
+    {
+      "opponent": "releases/SkateGuard_v3_6_0/player.py",
+      "side": "blue",
+      "repeat": 0,
+      "outcome": "draw",
+      "wall_seconds": 24.72,
+      "red_remaining": 2,
+      "blue_remaining": 2,
+      "steps": 720,
+      "sim_time": 721.0,
+      "replay": "D:\\bvrprogram\\experiments\\20261128_235248_cr82_close\\001_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261128_235330.acmi",
+      "result": "draw"
+    }
+  ],
+  "limitations": [
+    "Same official local scenario, both sides, one repeat per opponent.",
+    "Fresh containers; mission seed reproducibility is not guaranteed.",
+    "No platform evaluation of the new release, so no measured platform ELO gain.",
+    "Two self-baseline import collisions excluded; not Agent runtime failures.",
+    "Aggregate comparable wins unchanged: 3.2 gains offset Grind regressions."
+  ]
+}

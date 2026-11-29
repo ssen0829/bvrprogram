@@ -1,0 +1,6329 @@
+{
+  "snapshot_at": "2026-11-29T12:10:31+08:00",
+  "counts": {
+    "draw": 42,
+    "win": 63,
+    "loss": 17,
+    "self": 2
+  },
+  "records": [
+    {
+      "match_id": 8788,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1998.18,
+        "red_after": 1994.37,
+        "blue_before": 1817.93,
+        "blue_after": 1821.74,
+        "red_delta": -3.81,
+        "blue_delta": 3.81
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "1ab50a6c021a4b7e4c7282ce2b95db6cffa82632bde84661197d1043cca22c5d",
+          "size": 1096278,
+          "downloaded_at": "2026-11-29T12:10:52+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2941,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "8aa5aa7b435cb2d258883e142320d0191e5df7c0fea30646ae2992d60dedbcea",
+      "same_trajectory_as": [
+        8786,
+        8784,
+        8782,
+        8780
+      ]
+    },
+    {
+      "match_id": 8787,
+      "players": {
+        "red": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1813.98,
+        "red_after": 1817.93,
+        "blue_before": 2002.13,
+        "blue_after": 1998.18,
+        "red_delta": 3.95,
+        "blue_delta": -3.95
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "56792bfe242d9f005dfd512d53a4b996066054aa765f99a33c6ada6d6244bc49",
+          "size": 1093252,
+          "downloaded_at": "2026-11-29T12:10:55+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2940,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "425fed6039ebf6fb3005db240dd406def619c0c558b695d566b137b556e2dada",
+      "same_trajectory_as": [
+        8785,
+        8783,
+        8781,
+        8779
+      ]
+    },
+    {
+      "match_id": 8786,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 2006.22,
+        "red_after": 2002.13,
+        "blue_before": 1809.89,
+        "blue_after": 1813.98,
+        "red_delta": -4.09,
+        "blue_delta": 4.09
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "479f5500a49e9ab7bea577c4b0cafba49f8523674f71a118ef73dd20ae0a3d4e",
+          "size": 1096278,
+          "downloaded_at": "2026-11-29T12:10:56+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2939,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "8aa5aa7b435cb2d258883e142320d0191e5df7c0fea30646ae2992d60dedbcea",
+      "same_trajectory_as": [
+        8788,
+        8784,
+        8782,
+        8780
+      ]
+    },
+    {
+      "match_id": 8785,
+      "players": {
+        "red": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1805.65,
+        "red_after": 1809.89,
+        "blue_before": 2010.46,
+        "blue_after": 2006.22,
+        "red_delta": 4.24,
+        "blue_delta": -4.24
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "2797ace507a3aa337e0d765642ac80533156e092fe7cb44781c0abead24ef274",
+          "size": 1093252,
+          "downloaded_at": "2026-11-29T12:10:58+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2938,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "425fed6039ebf6fb3005db240dd406def619c0c558b695d566b137b556e2dada",
+      "same_trajectory_as": [
+        8787,
+        8783,
+        8781,
+        8779
+      ]
+    },
+    {
+      "match_id": 8784,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 2014.84,
+        "red_after": 2010.46,
+        "blue_before": 1801.27,
+        "blue_after": 1805.65,
+        "red_delta": -4.38,
+        "blue_delta": 4.38
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "799d69184cd57580d5d69c2985208bf0978df9165b1fabf8ba857a2ef9066592",
+          "size": 1096278,
+          "downloaded_at": "2026-11-29T12:11:00+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2937,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "8aa5aa7b435cb2d258883e142320d0191e5df7c0fea30646ae2992d60dedbcea",
+      "same_trajectory_as": [
+        8788,
+        8786,
+        8782,
+        8780
+      ]
+    },
+    {
+      "match_id": 8783,
+      "players": {
+        "red": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1796.75,
+        "red_after": 1801.27,
+        "blue_before": 2019.36,
+        "blue_after": 2014.84,
+        "red_delta": 4.52,
+        "blue_delta": -4.52
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "ba737105a2f2c8149b2cf54805766643a01445754fef26fd873c9ad540af7a00",
+          "size": 1093252,
+          "downloaded_at": "2026-11-29T12:11:03+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2936,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "425fed6039ebf6fb3005db240dd406def619c0c558b695d566b137b556e2dada",
+      "same_trajectory_as": [
+        8787,
+        8785,
+        8781,
+        8779
+      ]
+    },
+    {
+      "match_id": 8782,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 2024.03,
+        "red_after": 2019.36,
+        "blue_before": 1792.08,
+        "blue_after": 1796.75,
+        "red_delta": -4.67,
+        "blue_delta": 4.67
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7d786c52d5ba0c317a4e0a7346e9bce8e94f408e2608ff2e7a72fb35c8e08ae9",
+          "size": 1096278,
+          "downloaded_at": "2026-11-29T12:11:05+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2935,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "8aa5aa7b435cb2d258883e142320d0191e5df7c0fea30646ae2992d60dedbcea",
+      "same_trajectory_as": [
+        8788,
+        8786,
+        8784,
+        8780
+      ]
+    },
+    {
+      "match_id": 8781,
+      "players": {
+        "red": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1787.27,
+        "red_after": 1792.08,
+        "blue_before": 2028.84,
+        "blue_after": 2024.03,
+        "red_delta": 4.81,
+        "blue_delta": -4.81
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "4c7ac47fcabc17b808196311999065fe3b4b2d8aceeb139651ba70fae2e58bfb",
+          "size": 1093252,
+          "downloaded_at": "2026-11-29T12:11:06+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2934,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "425fed6039ebf6fb3005db240dd406def619c0c558b695d566b137b556e2dada",
+      "same_trajectory_as": [
+        8787,
+        8785,
+        8783,
+        8779
+      ]
+    },
+    {
+      "match_id": 8780,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 2033.79,
+        "red_after": 2028.84,
+        "blue_before": 1782.32,
+        "blue_after": 1787.27,
+        "red_delta": -4.95,
+        "blue_delta": 4.95
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "04745104495843a5724df42ea022b0501d8189701b8132b672a45fb33cadfbc2",
+          "size": 1096278,
+          "downloaded_at": "2026-11-29T12:11:09+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2933,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "8aa5aa7b435cb2d258883e142320d0191e5df7c0fea30646ae2992d60dedbcea",
+      "same_trajectory_as": [
+        8788,
+        8786,
+        8784,
+        8782
+      ]
+    },
+    {
+      "match_id": 8779,
+      "players": {
+        "red": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1777.22,
+        "red_after": 1782.32,
+        "blue_before": 2038.89,
+        "blue_after": 2033.79,
+        "red_delta": 5.1,
+        "blue_delta": -5.1
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "fe7deaf562a207f97b3db286d0f5fed2906d4aad0e364f32d5436b934ff9b6df",
+          "size": 1093252,
+          "downloaded_at": "2026-11-29T12:11:11+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2932,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "425fed6039ebf6fb3005db240dd406def619c0c558b695d566b137b556e2dada",
+      "same_trajectory_as": [
+        8787,
+        8785,
+        8783,
+        8781
+      ]
+    },
+    {
+      "match_id": 8778,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 2032.84,
+        "red_after": 2038.89,
+        "blue_before": 1779.98,
+        "blue_after": 1773.93,
+        "red_delta": 6.05,
+        "blue_delta": -6.05
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "080e6a139e1c685639f038c2732c8cc24e5526b408df22583821efb9cdf5a142",
+          "size": 782294,
+          "downloaded_at": "2026-11-29T12:11:12+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2931,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c934770597e7893bb4e3a02f9d8c340876c4231dbb09b6321f2c7fa8e7d8600f",
+      "same_trajectory_as": [
+        8774,
+        8768,
+        8758,
+        8698
+      ]
+    },
+    {
+      "match_id": 8777,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 2037.07,
+        "red_after": 2032.84,
+        "blue_before": 1832.51,
+        "blue_after": 1836.74,
+        "red_delta": -4.23,
+        "blue_delta": 4.23
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "f0285ca565262004242d79f43429ca849388f7b85ee347f2f7efebc0f4596431",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:11:15+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2930,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8773,
+        8772,
+        8767,
+        8766,
+        8754,
+        8748,
+        8696,
+        8694,
+        8691
+      ]
+    },
+    {
+      "match_id": 8776,
+      "players": {
+        "red": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1789.72,
+        "red_after": 1779.98,
+        "blue_before": 2027.33,
+        "blue_after": 2037.07,
+        "red_delta": -9.74,
+        "blue_delta": 9.74
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "1f536c675dc314419d89b48640650697336fb954da772df9b5ff31af7bb08265",
+          "size": 908367,
+          "downloaded_at": "2026-11-29T12:11:17+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2929,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c63b754f7b4bb60389fb00c3d30ffce6fa686eba9f5a69a16d362f067c06342e",
+      "same_trajectory_as": [
+        8771,
+        8765,
+        8700,
+        8669
+      ]
+    },
+    {
+      "match_id": 8775,
+      "players": {
+        "red": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1840.96,
+        "red_after": 1832.51,
+        "blue_before": 2018.88,
+        "blue_after": 2027.33,
+        "red_delta": -8.45,
+        "blue_delta": 8.45
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "522bd0a81a6d9778b6320dfa97c4a66145bd3062c621f80c7a442ad0beb05ec4",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:11:19+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2928,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8770,
+        8769,
+        8764,
+        8762,
+        8697,
+        8695,
+        8692,
+        8690,
+        8678
+      ]
+    },
+    {
+      "match_id": 8774,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 2011.68,
+        "red_after": 2018.88,
+        "blue_before": 1796.92,
+        "blue_after": 1789.72,
+        "red_delta": 7.2,
+        "blue_delta": -7.2
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "5165ddca866372416847c3faa6b2dd79caddc48a0126542c2cfa639adab7c8f2",
+          "size": 782294,
+          "downloaded_at": "2026-11-29T12:11:20+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2927,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c934770597e7893bb4e3a02f9d8c340876c4231dbb09b6321f2c7fa8e7d8600f",
+      "same_trajectory_as": [
+        8778,
+        8768,
+        8758,
+        8698
+      ]
+    },
+    {
+      "match_id": 8773,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 2015.46,
+        "red_after": 2011.68,
+        "blue_before": 1837.18,
+        "blue_after": 1840.96,
+        "red_delta": -3.78,
+        "blue_delta": 3.78
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "96cfb244a18a5afd092d4121d8e3eeffde752e0274e0a87072db89ec0b54cc69",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:11:23+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2926,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8777,
+        8772,
+        8767,
+        8766,
+        8754,
+        8748,
+        8696,
+        8694,
+        8691
+      ]
+    },
+    {
+      "match_id": 8772,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 2019.81,
+        "red_after": 2015.46,
+        "blue_before": 1807.77,
+        "blue_after": 1812.12,
+        "red_delta": -4.35,
+        "blue_delta": 4.35
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "61e2e3f546680a961e060eab16307be2888078f355ac21ec259d3849e80c76f3",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:11:25+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2925,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8777,
+        8773,
+        8767,
+        8766,
+        8754,
+        8748,
+        8696,
+        8694,
+        8691
+      ]
+    },
+    {
+      "match_id": 8771,
+      "players": {
+        "red": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1808.46,
+        "red_after": 1796.92,
+        "blue_before": 2008.27,
+        "blue_after": 2019.81,
+        "red_delta": -11.54,
+        "blue_delta": 11.54
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "53a29fd161c70dfb078a0be79db139c4d75a917fee5a5c24ee510f373dc3659b",
+          "size": 908367,
+          "downloaded_at": "2026-11-29T12:11:26+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2924,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c63b754f7b4bb60389fb00c3d30ffce6fa686eba9f5a69a16d362f067c06342e",
+      "same_trajectory_as": [
+        8776,
+        8765,
+        8700,
+        8669
+      ]
+    },
+    {
+      "match_id": 8770,
+      "players": {
+        "red": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1846.58,
+        "red_after": 1837.18,
+        "blue_before": 1998.87,
+        "blue_after": 2008.27,
+        "red_delta": -9.4,
+        "blue_delta": 9.4
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "9fec1f7e96820c06d78e2077782e63609a47917ecc40d80e234650a6b4977700",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:11:29+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2923,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8775,
+        8769,
+        8764,
+        8762,
+        8697,
+        8695,
+        8692,
+        8690,
+        8678
+      ]
+    },
+    {
+      "match_id": 8769,
+      "players": {
+        "red": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1816.37,
+        "red_after": 1807.77,
+        "blue_before": 1990.27,
+        "blue_after": 1998.87,
+        "red_delta": -8.6,
+        "blue_delta": 8.6
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "26e09497cf0922d223092e7256f6b57990607cf844c37b102601a7681207ba74",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:11:31+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2922,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8775,
+        8770,
+        8764,
+        8762,
+        8697,
+        8695,
+        8692,
+        8690,
+        8678
+      ]
+    },
+    {
+      "match_id": 8768,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1981.3,
+        "red_after": 1990.27,
+        "blue_before": 1817.43,
+        "blue_after": 1808.46,
+        "red_delta": 8.97,
+        "blue_delta": -8.97
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "8f520d07fee587caeee7c06bcbb656b5439322d298930e45884463c439c38c0a",
+          "size": 782294,
+          "downloaded_at": "2026-11-29T12:11:32+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2921,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c934770597e7893bb4e3a02f9d8c340876c4231dbb09b6321f2c7fa8e7d8600f",
+      "same_trajectory_as": [
+        8778,
+        8774,
+        8758,
+        8698
+      ]
+    },
+    {
+      "match_id": 8767,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1984.38,
+        "red_after": 1981.3,
+        "blue_before": 1843.5,
+        "blue_after": 1846.58,
+        "red_delta": -3.08,
+        "blue_delta": 3.08
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "72dae6fe203c0a3f7ec7bbef4a3c73fe68dc3a79add165c64953a484ce072af3",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:11:35+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2920,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8777,
+        8773,
+        8772,
+        8766,
+        8754,
+        8748,
+        8696,
+        8694,
+        8691
+      ]
+    },
+    {
+      "match_id": 8766,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1988.11,
+        "red_after": 1984.38,
+        "blue_before": 1812.64,
+        "blue_after": 1816.37,
+        "red_delta": -3.73,
+        "blue_delta": 3.73
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "594237dd91d1adeaacc0df9f9861583d9cc345519cfabbc9536503ea84929de6",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:11:37+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2919,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8777,
+        8773,
+        8772,
+        8767,
+        8754,
+        8748,
+        8696,
+        8694,
+        8691
+      ]
+    },
+    {
+      "match_id": 8765,
+      "players": {
+        "red": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1832.18,
+        "red_after": 1817.43,
+        "blue_before": 1973.36,
+        "blue_after": 1988.11,
+        "red_delta": -14.75,
+        "blue_delta": 14.75
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "2ee4883b83c464db2ac86a6875f1bc81693e462235055553f62b3831bba7b371",
+          "size": 908367,
+          "downloaded_at": "2026-11-29T12:11:39+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2918,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c63b754f7b4bb60389fb00c3d30ffce6fa686eba9f5a69a16d362f067c06342e",
+      "same_trajectory_as": [
+        8776,
+        8771,
+        8700,
+        8669
+      ]
+    },
+    {
+      "match_id": 8764,
+      "players": {
+        "red": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1854.7,
+        "red_after": 1843.5,
+        "blue_before": 1962.16,
+        "blue_after": 1973.36,
+        "red_delta": -11.2,
+        "blue_delta": 11.2
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "1a3ad16ec3ea30fa9b91b13ec4c366fa357901945307d6b6533f956c5f15fb1b",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:11:41+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2917,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8775,
+        8770,
+        8769,
+        8762,
+        8697,
+        8695,
+        8692,
+        8690,
+        8678
+      ]
+    },
+    {
+      "match_id": 8762,
+      "players": {
+        "red": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1822.96,
+        "red_after": 1812.64,
+        "blue_before": 1951.84,
+        "blue_after": 1962.16,
+        "red_delta": -10.32,
+        "blue_delta": 10.32
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "f905bfabb05f1473b73ce650f06a1c8d98ec7e7b09469804982a1cdb189412d2",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:11:43+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2916,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8775,
+        8770,
+        8769,
+        8764,
+        8697,
+        8695,
+        8692,
+        8690,
+        8678
+      ]
+    },
+    {
+      "match_id": 8758,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1940.17,
+        "red_after": 1951.84,
+        "blue_before": 1843.85,
+        "blue_after": 1832.18,
+        "red_delta": 11.67,
+        "blue_delta": -11.67
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "8598cca3bd9f3efd3a116a5b072439bbfd573affb860fe9565e49707ee496747",
+          "size": 782294,
+          "downloaded_at": "2026-11-29T12:11:44+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2915,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c934770597e7893bb4e3a02f9d8c340876c4231dbb09b6321f2c7fa8e7d8600f",
+      "same_trajectory_as": [
+        8778,
+        8774,
+        8768,
+        8698
+      ]
+    },
+    {
+      "match_id": 8754,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1942.19,
+        "red_after": 1940.17,
+        "blue_before": 1852.68,
+        "blue_after": 1854.7,
+        "red_delta": -2.02,
+        "blue_delta": 2.02
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "c58454626b9a735c7759bc2f69280643bd3ec86414f86bf112ffd5aeb6f41fb8",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:11:50+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2914,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8777,
+        8773,
+        8772,
+        8767,
+        8766,
+        8748,
+        8696,
+        8694,
+        8691
+      ]
+    },
+    {
+      "match_id": 8748,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1944.94,
+        "red_after": 1942.19,
+        "blue_before": 1820.21,
+        "blue_after": 1822.96,
+        "red_delta": -2.75,
+        "blue_delta": 2.75
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "5bce5b8834b358a114e33347a14b29b0378b740853558cca8db4c8c209c568b5",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:11:56+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2913,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8777,
+        8773,
+        8772,
+        8767,
+        8766,
+        8754,
+        8696,
+        8694,
+        8691
+      ]
+    },
+    {
+      "match_id": 8742,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1945.55,
+        "red_after": 1944.94,
+        "blue_before": 1918.88,
+        "blue_after": 1919.49,
+        "red_delta": -0.61,
+        "blue_delta": 0.61
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "a3eed282ca5ad9ac83319a8f895636afdf836613e830b8bca42b466d5c8e925f",
+          "size": 588017,
+          "downloaded_at": "2026-11-29T12:12:00+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2912,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "aba6f132f479c0f50a7aa9998e6f18e716caed7f50fe8a806ab55e55374cc04a",
+      "same_trajectory_as": [
+        8734,
+        8726,
+        8718,
+        8709
+      ]
+    },
+    {
+      "match_id": 8739,
+      "players": {
+        "red": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1935.15,
+        "red_after": 1918.88,
+        "blue_before": 1929.28,
+        "blue_after": 1945.55,
+        "red_delta": -16.27,
+        "blue_delta": 16.27
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "fa2deee2c83dbe053c0ad34ea6c193a240db51144909bef2d8bca706919f1f04",
+          "size": 770928,
+          "downloaded_at": "2026-11-29T12:12:05+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2911,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "a6663c564b080c85399785bc8f9d8f4922a7ae71ba09519bc35eee5f5338b45f",
+      "same_trajectory_as": [
+        8731,
+        8722,
+        8713,
+        8649
+      ]
+    },
+    {
+      "match_id": 8734,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1929.14,
+        "red_after": 1929.28,
+        "blue_before": 1935.29,
+        "blue_after": 1935.15,
+        "red_delta": 0.14,
+        "blue_delta": -0.14
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "b686af45b0205e3897fc35d72f09922140e4108967b391f1aec905ad5c3d2273",
+          "size": 588017,
+          "downloaded_at": "2026-11-29T12:12:09+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2910,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "aba6f132f479c0f50a7aa9998e6f18e716caed7f50fe8a806ab55e55374cc04a",
+      "same_trajectory_as": [
+        8742,
+        8726,
+        8718,
+        8709
+      ]
+    },
+    {
+      "match_id": 8731,
+      "players": {
+        "red": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1953.22,
+        "red_after": 1935.29,
+        "blue_before": 1911.21,
+        "blue_after": 1929.14,
+        "red_delta": -17.93,
+        "blue_delta": 17.93
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "416546a381f3d817b5c801590fdc47ff75f245e0ac8406d5215a12322b29b686",
+          "size": 770928,
+          "downloaded_at": "2026-11-29T12:12:10+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2909,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "a6663c564b080c85399785bc8f9d8f4922a7ae71ba09519bc35eee5f5338b45f",
+      "same_trajectory_as": [
+        8739,
+        8722,
+        8713,
+        8649
+      ]
+    },
+    {
+      "match_id": 8726,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1910.2,
+        "red_after": 1911.21,
+        "blue_before": 1954.23,
+        "blue_after": 1953.22,
+        "red_delta": 1.01,
+        "blue_delta": -1.01
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "81ac021f363973ffbbfd12e11016f90a52a30e07d5fc1546b4e7ee4f6129765f",
+          "size": 588017,
+          "downloaded_at": "2026-11-29T12:12:12+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2908,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "aba6f132f479c0f50a7aa9998e6f18e716caed7f50fe8a806ab55e55374cc04a",
+      "same_trajectory_as": [
+        8742,
+        8734,
+        8718,
+        8709
+      ]
+    },
+    {
+      "match_id": 8722,
+      "players": {
+        "red": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1974.01,
+        "red_after": 1954.23,
+        "blue_before": 1890.42,
+        "blue_after": 1910.2,
+        "red_delta": -19.78,
+        "blue_delta": 19.78
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "cb6296bf4427bd47bca6970fa5353c0f9d1f0d8f795bdeba2470c8b12e4f4006",
+          "size": 770928,
+          "downloaded_at": "2026-11-29T12:12:14+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2907,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "a6663c564b080c85399785bc8f9d8f4922a7ae71ba09519bc35eee5f5338b45f",
+      "same_trajectory_as": [
+        8739,
+        8731,
+        8713,
+        8649
+      ]
+    },
+    {
+      "match_id": 8718,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1888.45,
+        "red_after": 1890.42,
+        "blue_before": 1975.98,
+        "blue_after": 1974.01,
+        "red_delta": 1.97,
+        "blue_delta": -1.97
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7839b070f910b80024f7e21a68e5c87eed85d709c79e54935a07a989c6451773",
+          "size": 588017,
+          "downloaded_at": "2026-11-29T12:12:16+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2906,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "aba6f132f479c0f50a7aa9998e6f18e716caed7f50fe8a806ab55e55374cc04a",
+      "same_trajectory_as": [
+        8742,
+        8734,
+        8726,
+        8709
+      ]
+    },
+    {
+      "match_id": 8713,
+      "players": {
+        "red": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1997.74,
+        "red_after": 1975.98,
+        "blue_before": 1866.69,
+        "blue_after": 1888.45,
+        "red_delta": -21.76,
+        "blue_delta": 21.76
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "5b8e367152933acb92a12bcfea81ef6effe7f42fe0b5dd66d42b6b619b568a7b",
+          "size": 770928,
+          "downloaded_at": "2026-11-29T12:12:18+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2905,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "a6663c564b080c85399785bc8f9d8f4922a7ae71ba09519bc35eee5f5338b45f",
+      "same_trajectory_as": [
+        8739,
+        8731,
+        8722,
+        8649
+      ]
+    },
+    {
+      "match_id": 8709,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1863.69,
+        "red_after": 1866.69,
+        "blue_before": 2000.74,
+        "blue_after": 1997.74,
+        "red_delta": 3.0,
+        "blue_delta": -3.0
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "65fd3c50aa964d18cedeedaf1c4e75eef06f5f60890d4a0a95a231340f3c4ce8",
+          "size": 588017,
+          "downloaded_at": "2026-11-29T12:12:20+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2903,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "aba6f132f479c0f50a7aa9998e6f18e716caed7f50fe8a806ab55e55374cc04a",
+      "same_trajectory_as": [
+        8742,
+        8734,
+        8726,
+        8718
+      ]
+    },
+    {
+      "match_id": 8708,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1874.58,
+        "red_after": 1863.69,
+        "blue_before": 1989.52,
+        "blue_after": 2000.41,
+        "red_delta": -10.89,
+        "blue_delta": 10.89
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "39b2b5dfb19b98989a18cd421db7e9f7baa8642d2c1e2af7730c918aaba92395",
+          "size": 1051103,
+          "downloaded_at": "2026-11-29T12:12:22+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2902,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "1387ab0e1668f0a1502cb8144a092d32ac90ccda809ffb09031db14bf15ef3b5",
+      "same_trajectory_as": [
+        8706,
+        8704,
+        8702,
+        8699
+      ]
+    },
+    {
+      "match_id": 8707,
+      "players": {
+        "red": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1992.18,
+        "red_after": 1989.52,
+        "blue_before": 1871.92,
+        "blue_after": 1874.58,
+        "red_delta": -2.66,
+        "blue_delta": 2.66
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7029ca77af9eb99aa08ff5a141708166831570a45e9cefb2a7892a1b4ac901a6",
+          "size": 1096468,
+          "downloaded_at": "2026-11-29T12:12:25+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2901,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "4d9447bdc7946e94d5bbddce7ef764f1f3558a57e54df070edd956c1553c45d7",
+      "same_trajectory_as": [
+        8705,
+        8703,
+        8701,
+        8654
+      ]
+    },
+    {
+      "match_id": 8706,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1883.57,
+        "red_after": 1871.92,
+        "blue_before": 1980.53,
+        "blue_after": 1992.18,
+        "red_delta": -11.65,
+        "blue_delta": 11.65
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "df3db4db85f1573df128e5be65626505576cf2c9e15c0c9a5a988dd4ff51f2aa",
+          "size": 1051103,
+          "downloaded_at": "2026-11-29T12:12:26+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2900,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "1387ab0e1668f0a1502cb8144a092d32ac90ccda809ffb09031db14bf15ef3b5",
+      "same_trajectory_as": [
+        8708,
+        8704,
+        8702,
+        8699
+      ]
+    },
+    {
+      "match_id": 8705,
+      "players": {
+        "red": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1982.8,
+        "red_after": 1980.53,
+        "blue_before": 1881.3,
+        "blue_after": 1883.57,
+        "red_delta": -2.27,
+        "blue_delta": 2.27
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "29e08f0311a9642217907e1ad9f80c0848b52bd19de82000bd817abd33192ac9",
+          "size": 1096468,
+          "downloaded_at": "2026-11-29T12:12:29+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2899,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "4d9447bdc7946e94d5bbddce7ef764f1f3558a57e54df070edd956c1553c45d7",
+      "same_trajectory_as": [
+        8707,
+        8703,
+        8701,
+        8654
+      ]
+    },
+    {
+      "match_id": 8704,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1893.84,
+        "red_after": 1881.3,
+        "blue_before": 1970.26,
+        "blue_after": 1982.8,
+        "red_delta": -12.54,
+        "blue_delta": 12.54
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7819c1da30038399a814e6d951b7e6e01934cdb3d36a983f663075d7bca811a4",
+          "size": 1051103,
+          "downloaded_at": "2026-11-29T12:12:30+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2898,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "1387ab0e1668f0a1502cb8144a092d32ac90ccda809ffb09031db14bf15ef3b5",
+      "same_trajectory_as": [
+        8708,
+        8706,
+        8702,
+        8699
+      ]
+    },
+    {
+      "match_id": 8703,
+      "players": {
+        "red": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1972.07,
+        "red_after": 1970.26,
+        "blue_before": 1892.03,
+        "blue_after": 1893.84,
+        "red_delta": -1.81,
+        "blue_delta": 1.81
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "fb9edbbd1365bf4f853c8b83244183b9f5528d5b8cc5304c70b6099d1745d1e1",
+          "size": 1096468,
+          "downloaded_at": "2026-11-29T12:12:33+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2897,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "4d9447bdc7946e94d5bbddce7ef764f1f3558a57e54df070edd956c1553c45d7",
+      "same_trajectory_as": [
+        8707,
+        8705,
+        8701,
+        8654
+      ]
+    },
+    {
+      "match_id": 8702,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1905.61,
+        "red_after": 1892.03,
+        "blue_before": 1958.49,
+        "blue_after": 1972.07,
+        "red_delta": -13.58,
+        "blue_delta": 13.58
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "e64839125c5d20301645762b9e2c2b7001d3eb85ad54bbc06614df375352639c",
+          "size": 1051103,
+          "downloaded_at": "2026-11-29T12:12:34+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2896,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "1387ab0e1668f0a1502cb8144a092d32ac90ccda809ffb09031db14bf15ef3b5",
+      "same_trajectory_as": [
+        8708,
+        8706,
+        8704,
+        8699
+      ]
+    },
+    {
+      "match_id": 8701,
+      "players": {
+        "red": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1959.75,
+        "red_after": 1958.49,
+        "blue_before": 1904.35,
+        "blue_after": 1905.61,
+        "red_delta": -1.26,
+        "blue_delta": 1.26
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "b7ea3d03001d6742953272d7460e8b9a65cbe58a4cf4d85fb9b0bd5ee9fd2e8b",
+          "size": 1096468,
+          "downloaded_at": "2026-11-29T12:12:37+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2895,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "4d9447bdc7946e94d5bbddce7ef764f1f3558a57e54df070edd956c1553c45d7",
+      "same_trajectory_as": [
+        8707,
+        8705,
+        8703,
+        8654
+      ]
+    },
+    {
+      "match_id": 8700,
+      "players": {
+        "red": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1866.85,
+        "red_after": 1843.85,
+        "blue_before": 1881.35,
+        "blue_after": 1904.35,
+        "red_delta": -23.0,
+        "blue_delta": 23.0
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "e950b6199aa6d78afcca17f5876e9bf3935f79da45623211ca3865ec6d277454",
+          "size": 908367,
+          "downloaded_at": "2026-11-29T12:12:38+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2894,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c63b754f7b4bb60389fb00c3d30ffce6fa686eba9f5a69a16d362f067c06342e",
+      "same_trajectory_as": [
+        8776,
+        8771,
+        8765,
+        8669
+      ]
+    },
+    {
+      "match_id": 8699,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1895.01,
+        "red_after": 1881.35,
+        "blue_before": 1946.09,
+        "blue_after": 1959.75,
+        "red_delta": -13.66,
+        "blue_delta": 13.66
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "f3bfd2f3b617deade73de25ae9860a6cb0e3eef642afb43c9498a8a461c6396b",
+          "size": 1051103,
+          "downloaded_at": "2026-11-29T12:12:41+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2893,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "1387ab0e1668f0a1502cb8144a092d32ac90ccda809ffb09031db14bf15ef3b5",
+      "same_trajectory_as": [
+        8708,
+        8706,
+        8704,
+        8702
+      ]
+    },
+    {
+      "match_id": 8698,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1878.82,
+        "red_after": 1895.01,
+        "blue_before": 1883.04,
+        "blue_after": 1866.85,
+        "red_delta": 16.19,
+        "blue_delta": -16.19
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "ef3cb3565af95b09e69e1f9b4bf6853f56790766c5848b93494f64cf04a229f9",
+          "size": 782294,
+          "downloaded_at": "2026-11-29T12:12:42+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2892,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c934770597e7893bb4e3a02f9d8c340876c4231dbb09b6321f2c7fa8e7d8600f",
+      "same_trajectory_as": [
+        8778,
+        8774,
+        8768,
+        8758
+      ]
+    },
+    {
+      "match_id": 8697,
+      "players": {
+        "red": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1868.98,
+        "red_after": 1852.68,
+        "blue_before": 1862.52,
+        "blue_after": 1878.82,
+        "red_delta": -16.3,
+        "blue_delta": 16.3
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "0f93fbcdaed43d1f5da20b945b1a841c7145a51b01c82ec495d209d7da0bb5a1",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:12:45+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2891,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8775,
+        8770,
+        8769,
+        8764,
+        8762,
+        8695,
+        8692,
+        8690,
+        8678
+      ]
+    },
+    {
+      "match_id": 8696,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1862.36,
+        "red_after": 1862.52,
+        "blue_before": 1869.14,
+        "blue_after": 1868.98,
+        "red_delta": 0.16,
+        "blue_delta": -0.16
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "4a6482341f05b20d038c1e5c6ec1ab3c0584e0c9c2174c190a85fa295a98f964",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:12:46+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2890,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8777,
+        8773,
+        8772,
+        8767,
+        8766,
+        8754,
+        8748,
+        8694,
+        8691
+      ]
+    },
+    {
+      "match_id": 8695,
+      "players": {
+        "red": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1835.7,
+        "red_after": 1820.21,
+        "blue_before": 1846.87,
+        "blue_after": 1862.36,
+        "red_delta": -15.49,
+        "blue_delta": 15.49
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "5109707faf9cb3056d12b6023fc86982e82adc82b3f18381748e579c6ef502af",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:12:49+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2889,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8775,
+        8770,
+        8769,
+        8764,
+        8762,
+        8697,
+        8692,
+        8690,
+        8678
+      ]
+    },
+    {
+      "match_id": 8694,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1847.14,
+        "red_after": 1846.87,
+        "blue_before": 1835.43,
+        "blue_after": 1835.7,
+        "red_delta": -0.27,
+        "blue_delta": 0.27
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "b2fa4608b32942d7d251b4e0b6ec44836a1199e58d9cc4259507e71828ef4594",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:12:50+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2888,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8777,
+        8773,
+        8772,
+        8767,
+        8766,
+        8754,
+        8748,
+        8696,
+        8691
+      ]
+    },
+    {
+      "match_id": 8693,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1846.87,
+        "red_after": 1847.14,
+        "blue_before": 1858.44,
+        "blue_after": 1858.17,
+        "red_delta": 0.27,
+        "blue_delta": -0.27
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "d7f180114b5b7dffb248fbd2313066c859beb8e2b0cf505c1fdcf46cded92263",
+          "size": 1018209,
+          "downloaded_at": "2026-11-29T12:12:52+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2887,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "7930d9e2c9fe703e2904ddbe54328b81b543188f749fe4ab15aa483ec8e7c454",
+      "same_trajectory_as": [
+        8684,
+        8676,
+        8672,
+        8659
+      ]
+    },
+    {
+      "match_id": 8692,
+      "players": {
+        "red": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1852.47,
+        "red_after": 1835.43,
+        "blue_before": 1829.83,
+        "blue_after": 1846.87,
+        "red_delta": -17.04,
+        "blue_delta": 17.04
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "8406eda2dbc401ce86a51d96d6a8a0313bf757f8a1b184450d028e59694d5e44",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:12:54+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2886,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8775,
+        8770,
+        8769,
+        8764,
+        8762,
+        8697,
+        8695,
+        8690,
+        8678
+      ]
+    },
+    {
+      "match_id": 8691,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1829.28,
+        "red_after": 1829.83,
+        "blue_before": 1853.02,
+        "blue_after": 1852.47,
+        "red_delta": 0.55,
+        "blue_delta": -0.55
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "93ed33256907149e0e87fb55281f5cdb3d7a471fc2d3dd0ad2a6ecdc94d52dca",
+          "size": 951672,
+          "downloaded_at": "2026-11-29T12:12:56+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2885,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "56f79c3cc43e9ee100e86b1c06ef0ba3d1ee8e46b25b96fd16829ed3b595e42d",
+      "same_trajectory_as": [
+        8777,
+        8773,
+        8772,
+        8767,
+        8766,
+        8754,
+        8748,
+        8696,
+        8694
+      ]
+    },
+    {
+      "match_id": 8690,
+      "players": {
+        "red": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1871.82,
+        "red_after": 1853.02,
+        "blue_before": 1810.48,
+        "blue_after": 1829.28,
+        "red_delta": -18.8,
+        "blue_delta": 18.8
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "f1141b7c236e682f106995762bb78c09bbc19b172d6fbd850cdd62367d3320dc",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:12:58+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2884,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8775,
+        8770,
+        8769,
+        8764,
+        8762,
+        8697,
+        8695,
+        8692,
+        8678
+      ]
+    },
+    {
+      "match_id": 8689,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1792.61,
+        "red_after": 1810.48,
+        "blue_before": 1833.51,
+        "blue_after": 1815.64,
+        "red_delta": 17.87,
+        "blue_delta": -17.87
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "871af851599fce0179aa73863b3883464cfc8d42a853ff5cc8ca1fa9aaa72387",
+          "size": 1058643,
+          "downloaded_at": "2026-11-29T12:13:01+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2883,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c025197b09016a6368e771a674c7171147114fea96c728892889675994be44c7",
+      "same_trajectory_as": [
+        8686,
+        8683,
+        8681,
+        8679
+      ]
+    },
+    {
+      "match_id": 8688,
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1817.96,
+        "red_after": 1833.51,
+        "blue_before": 1808.16,
+        "blue_after": 1792.61,
+        "red_delta": 15.55,
+        "blue_delta": -15.55
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "28210bff66c9bdff2cffc124914d0bd10a0bf9b5ed1af16788c12cb18cf23eef",
+          "size": 823327,
+          "downloaded_at": "2026-11-29T12:13:02+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2882,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "554ce35842417000d3b0d3991dd2ee1823737b853d281c65de47e4421c62ea20",
+      "same_trajectory_as": [
+        8685,
+        8682,
+        8680,
+        8675
+      ]
+    },
+    {
+      "match_id": 8687,
+      "players": {
+        "red": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1843.37,
+        "red_after": 1858.44,
+        "blue_before": 1823.23,
+        "blue_after": 1808.16,
+        "red_delta": 15.07,
+        "blue_delta": -15.07
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "0fdebbfe6705dc493d06dffe620365cf4c7e6e1d523644105ca7dab7876de382",
+          "size": 814771,
+          "downloaded_at": "2026-11-29T12:13:04+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2881,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "622eef70f5ede010aaa94f9292b2e13258e854f4e2b5d5a944cd9d5cca0292e8",
+      "same_trajectory_as": [
+        8677,
+        8674,
+        8665,
+        8645
+      ]
+    },
+    {
+      "match_id": 8686,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1805.88,
+        "red_after": 1823.23,
+        "blue_before": 1835.31,
+        "blue_after": 1817.96,
+        "red_delta": 17.35,
+        "blue_delta": -17.35
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7ff246fa5d92a304e3ea9fc070c84bc1c6ae8b2d2344d680c0009fadae55f418",
+          "size": 1058643,
+          "downloaded_at": "2026-11-29T12:13:07+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2880,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c025197b09016a6368e771a674c7171147114fea96c728892889675994be44c7",
+      "same_trajectory_as": [
+        8689,
+        8683,
+        8681,
+        8679
+      ]
+    },
+    {
+      "match_id": 8685,
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1819.18,
+        "red_after": 1835.31,
+        "blue_before": 1822.01,
+        "blue_after": 1805.88,
+        "red_delta": 16.13,
+        "blue_delta": -16.13
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "0b3d06ecad9ce0b123b41ec5fba64d872d0be234da9e7f764a2c36f7d8fc7338",
+          "size": 823327,
+          "downloaded_at": "2026-11-29T12:13:08+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2879,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "554ce35842417000d3b0d3991dd2ee1823737b853d281c65de47e4421c62ea20",
+      "same_trajectory_as": [
+        8688,
+        8682,
+        8680,
+        8675
+      ]
+    },
+    {
+      "match_id": 8684,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1821.49,
+        "red_after": 1822.01,
+        "blue_before": 1843.89,
+        "blue_after": 1843.37,
+        "red_delta": 0.52,
+        "blue_delta": -0.52
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "461a065c6528331c7145d14e40db5809bbed52a915f3c155680f7bdd857fd949",
+          "size": 1018209,
+          "downloaded_at": "2026-11-29T12:13:10+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2878,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "7930d9e2c9fe703e2904ddbe54328b81b543188f749fe4ab15aa483ec8e7c454",
+      "same_trajectory_as": [
+        8693,
+        8676,
+        8672,
+        8659
+      ]
+    },
+    {
+      "match_id": 8683,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1803.99,
+        "red_after": 1821.49,
+        "blue_before": 1836.68,
+        "blue_after": 1819.18,
+        "red_delta": 17.5,
+        "blue_delta": -17.5
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "6e4f14ebabc9ae36ea14900b3d4c4d69870d9a4a5e83d1cf64f4ef2b1f40e875",
+          "size": 1058643,
+          "downloaded_at": "2026-11-29T12:13:12+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2877,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c025197b09016a6368e771a674c7171147114fea96c728892889675994be44c7",
+      "same_trajectory_as": [
+        8689,
+        8686,
+        8681,
+        8679
+      ]
+    },
+    {
+      "match_id": 8682,
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1820.71,
+        "red_after": 1836.68,
+        "blue_before": 1819.96,
+        "blue_after": 1803.99,
+        "red_delta": 15.97,
+        "blue_delta": -15.97
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "8d0507abbb9144fc96bebf47c146865112d4a0af10a891833df91810994afb7a",
+          "size": 823327,
+          "downloaded_at": "2026-11-29T12:13:14+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2876,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "554ce35842417000d3b0d3991dd2ee1823737b853d281c65de47e4421c62ea20",
+      "same_trajectory_as": [
+        8688,
+        8685,
+        8680,
+        8675
+      ]
+    },
+    {
+      "match_id": 8681,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1802.31,
+        "red_after": 1819.96,
+        "blue_before": 1838.36,
+        "blue_after": 1820.71,
+        "red_delta": 17.65,
+        "blue_delta": -17.65
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "706120c599920477f74de1ca39cbea43d355976c27472e29e83b3bf7f3400de2",
+          "size": 1058643,
+          "downloaded_at": "2026-11-29T12:13:17+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2875,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c025197b09016a6368e771a674c7171147114fea96c728892889675994be44c7",
+      "same_trajectory_as": [
+        8689,
+        8686,
+        8683,
+        8679
+      ]
+    },
+    {
+      "match_id": 8680,
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1822.56,
+        "red_after": 1838.36,
+        "blue_before": 1818.11,
+        "blue_after": 1802.31,
+        "red_delta": 15.8,
+        "blue_delta": -15.8
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "8cb8d1f2ee3c146edd356b190255b3ed0f7db662b703b199d11fc47a158f27ae",
+          "size": 823327,
+          "downloaded_at": "2026-11-29T12:13:18+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2874,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "554ce35842417000d3b0d3991dd2ee1823737b853d281c65de47e4421c62ea20",
+      "same_trajectory_as": [
+        8688,
+        8685,
+        8682,
+        8675
+      ]
+    },
+    {
+      "match_id": 8679,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1800.27,
+        "red_after": 1818.11,
+        "blue_before": 1840.4,
+        "blue_after": 1822.56,
+        "red_delta": 17.84,
+        "blue_delta": -17.84
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "d17e9619a370ce8044407a894c2b7ab15fa5951c2afd6f2435f93d30e82a021c",
+          "size": 1058643,
+          "downloaded_at": "2026-11-29T12:13:21+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2873,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c025197b09016a6368e771a674c7171147114fea96c728892889675994be44c7",
+      "same_trajectory_as": [
+        8689,
+        8686,
+        8683,
+        8681
+      ]
+    },
+    {
+      "match_id": 8678,
+      "players": {
+        "red": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1890.07,
+        "red_after": 1869.14,
+        "blue_before": 1779.34,
+        "blue_after": 1800.27,
+        "red_delta": -20.93,
+        "blue_delta": 20.93
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "40788f1709379d14b8f4931b955fc910d1e6d479c52154e64c6754153479cfc2",
+          "size": 1024711,
+          "downloaded_at": "2026-11-29T12:13:23+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2872,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "26cd901c0b858a776f5869ae87542077eb1281dc17ad1efdfe27d9f0805de2f5",
+      "same_trajectory_as": [
+        8775,
+        8770,
+        8769,
+        8764,
+        8762,
+        8697,
+        8695,
+        8692,
+        8690
+      ]
+    },
+    {
+      "match_id": 8677,
+      "players": {
+        "red": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1829.53,
+        "red_after": 1843.89,
+        "blue_before": 1793.7,
+        "blue_after": 1779.34,
+        "red_delta": 14.36,
+        "blue_delta": -14.36
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "32197c4fd426fc17322283d377ef001237ec1e6c04ef048bf7cea13430331bec",
+          "size": 814771,
+          "downloaded_at": "2026-11-29T12:13:24+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2871,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "622eef70f5ede010aaa94f9292b2e13258e854f4e2b5d5a944cd9d5cca0292e8",
+      "same_trajectory_as": [
+        8687,
+        8674,
+        8665,
+        8645
+      ]
+    },
+    {
+      "match_id": 8676,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1792.84,
+        "red_after": 1793.7,
+        "blue_before": 1830.39,
+        "blue_after": 1829.53,
+        "red_delta": 0.86,
+        "blue_delta": -0.86
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "8eb623302065080b1c13e05c642b0d106a8ab46a12c117bde99e73785c25629c",
+          "size": 1018209,
+          "downloaded_at": "2026-11-29T12:13:27+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2870,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "7930d9e2c9fe703e2904ddbe54328b81b543188f749fe4ab15aa483ec8e7c454",
+      "same_trajectory_as": [
+        8693,
+        8684,
+        8672,
+        8659
+      ]
+    },
+    {
+      "match_id": 8675,
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1825.19,
+        "red_after": 1840.4,
+        "blue_before": 1808.05,
+        "blue_after": 1792.84,
+        "red_delta": 15.21,
+        "blue_delta": -15.21
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "52e213b0943af44d2f204a072c80ff1371fb881a4083d4e113a32aa127515bb5",
+          "size": 823327,
+          "downloaded_at": "2026-11-29T12:13:28+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2869,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "554ce35842417000d3b0d3991dd2ee1823737b853d281c65de47e4421c62ea20",
+      "same_trajectory_as": [
+        8688,
+        8685,
+        8682,
+        8680
+      ]
+    },
+    {
+      "match_id": 8674,
+      "players": {
+        "red": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1813.9,
+        "red_after": 1830.39,
+        "blue_before": 1824.54,
+        "blue_after": 1808.05,
+        "red_delta": 16.49,
+        "blue_delta": -16.49
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7819bb5ebb5cfb02c18347985caf24234141b8407ad61035387a7bedefa20701",
+          "size": 814771,
+          "downloaded_at": "2026-11-29T12:13:30+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2868,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "622eef70f5ede010aaa94f9292b2e13258e854f4e2b5d5a944cd9d5cca0292e8",
+      "same_trajectory_as": [
+        8687,
+        8677,
+        8665,
+        8645
+      ]
+    },
+    {
+      "match_id": 8673,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 174,
+          "name": "第四次提交v3",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1810.8,
+        "red_after": 1824.54,
+        "blue_before": 1761.44,
+        "blue_after": 1747.7,
+        "red_delta": 13.74,
+        "blue_delta": -13.74
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "10846e17759b681ac4e7185b123e4c14d3b7487a8fea4fb28c0e6879f0d0f82b",
+          "size": 851588,
+          "downloaded_at": "2026-11-29T12:13:32+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2860,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "25ffd938c11b77e9bf2db95249a516a8ac35b628639a00e790f56db2aaf75f63",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8672,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1810.73,
+        "red_after": 1810.8,
+        "blue_before": 1813.97,
+        "blue_after": 1813.9,
+        "red_delta": 0.07,
+        "blue_delta": -0.07
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "ab05dd966d976d64242ab016c87bf1a1ac3dfd6cf1f3cad9f00ce695b1c9c2b3",
+          "size": 1018209,
+          "downloaded_at": "2026-11-29T12:13:35+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2867,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "7930d9e2c9fe703e2904ddbe54328b81b543188f749fe4ab15aa483ec8e7c454",
+      "same_trajectory_as": [
+        8693,
+        8684,
+        8676,
+        8659
+      ]
+    },
+    {
+      "match_id": 8669,
+      "players": {
+        "red": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1916.13,
+        "red_after": 1883.04,
+        "blue_before": 1777.64,
+        "blue_after": 1810.73,
+        "red_delta": -33.09,
+        "blue_delta": 33.09
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "84bc6da40b854885907cd0e0a717cbdeb2d549585a933e321b7eca1d14160865",
+          "size": 908367,
+          "downloaded_at": "2026-11-29T12:13:37+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2866,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "c63b754f7b4bb60389fb00c3d30ffce6fa686eba9f5a69a16d362f067c06342e",
+      "same_trajectory_as": [
+        8776,
+        8771,
+        8765,
+        8700
+      ]
+    },
+    {
+      "match_id": 8665,
+      "players": {
+        "red": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1798.19,
+        "red_after": 1813.97,
+        "blue_before": 1793.42,
+        "blue_after": 1777.64,
+        "red_delta": 15.78,
+        "blue_delta": -15.78
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7ce015d708f95940d01e0b48f1b69f2a45dd841a2da3dff5cf248215937687ed",
+          "size": 814771,
+          "downloaded_at": "2026-11-29T12:13:38+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2865,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "622eef70f5ede010aaa94f9292b2e13258e854f4e2b5d5a944cd9d5cca0292e8",
+      "same_trajectory_as": [
+        8687,
+        8677,
+        8674,
+        8645
+      ]
+    },
+    {
+      "match_id": 8659,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1793.31,
+        "red_after": 1793.42,
+        "blue_before": 1798.3,
+        "blue_after": 1798.19,
+        "red_delta": 0.11,
+        "blue_delta": -0.11
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "a48bef8e00605d4beb1702f2f84b210ed786473f2de4e5fef5958bedd6d3dd2a",
+          "size": 1018209,
+          "downloaded_at": "2026-11-29T12:13:41+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2864,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "7930d9e2c9fe703e2904ddbe54328b81b543188f749fe4ab15aa483ec8e7c454",
+      "same_trajectory_as": [
+        8693,
+        8684,
+        8676,
+        8672
+      ]
+    },
+    {
+      "match_id": 8654,
+      "players": {
+        "red": {
+          "id": 87,
+          "name": "第一组-ver5.2",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1949.53,
+        "red_after": 1946.09,
+        "blue_before": 1789.87,
+        "blue_after": 1793.31,
+        "red_delta": -3.44,
+        "blue_delta": 3.44
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "28b8c03fd306e43b9612542dfc97ddfa049bfd8c1ecb16b7f5239278281357b2",
+          "size": 1096468,
+          "downloaded_at": "2026-11-29T12:13:43+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2863,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "4d9447bdc7946e94d5bbddce7ef764f1f3558a57e54df070edd956c1553c45d7",
+      "same_trajectory_as": [
+        8707,
+        8705,
+        8703,
+        8701
+      ]
+    },
+    {
+      "match_id": 8649,
+      "players": {
+        "red": {
+          "id": 140,
+          "name": "第一组-5.0.11",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 2026.98,
+        "red_after": 2000.74,
+        "blue_before": 1763.63,
+        "blue_after": 1789.87,
+        "red_delta": -26.24,
+        "blue_delta": 26.24
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "605f034440e8f400ac9da56e1c37f2ddd46c929671261eda74fc6ceb8ab554bb",
+          "size": 770928,
+          "downloaded_at": "2026-11-29T12:13:44+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2862,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "a6663c564b080c85399785bc8f9d8f4922a7ae71ba09519bc35eee5f5338b45f",
+      "same_trajectory_as": [
+        8739,
+        8731,
+        8722,
+        8713
+      ]
+    },
+    {
+      "match_id": 8645,
+      "players": {
+        "red": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1782.43,
+        "red_after": 1798.3,
+        "blue_before": 1779.5,
+        "blue_after": 1763.63,
+        "red_delta": 15.87,
+        "blue_delta": -15.87
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "51a35d37a6746907619aa71268b74cdc74c2e9c8c57e014eaed3817834a11697",
+          "size": 814771,
+          "downloaded_at": "2026-11-29T12:13:46+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2861,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "622eef70f5ede010aaa94f9292b2e13258e854f4e2b5d5a944cd9d5cca0292e8",
+      "same_trajectory_as": [
+        8687,
+        8677,
+        8674,
+        8665
+      ]
+    },
+    {
+      "match_id": 8641,
+      "players": {
+        "red": {
+          "id": 174,
+          "name": "第四次提交v3",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1675.17,
+        "red_after": 1663.33,
+        "blue_before": 1767.66,
+        "blue_after": 1779.5,
+        "red_delta": -11.84,
+        "blue_delta": 11.84
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "c028e2e9107b87a97d798a7361f62397eb878e06b293153a98515a3762a2322b",
+          "size": 745112,
+          "downloaded_at": "2026-11-29T12:13:48+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2860,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "trajectory_sha256": "1295083baa62f5a4445cc823daa681c62f8e17b368ec119ee58ae33fb73b6f68",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8507,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 153,
+          "name": "v8finetune",
+          "team": "第六组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1772.34,
+        "red_after": 1767.66,
+        "blue_before": 1539.78,
+        "blue_after": 1544.46,
+        "red_delta": -4.68,
+        "blue_delta": 4.68
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "d96f90852cd453c267c1bb446d09a353f4f9eba9fac42a4c9c2b25ee74cb63d8",
+          "size": 847278,
+          "downloaded_at": "2026-11-29T12:13:49+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "29b2ed72c49b4915088fad2398068cf2ae3f20575d5e7ed213331a4bf3f54748",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8504,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 152,
+          "name": "v13-Player",
+          "team": "第四组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1777.3,
+        "red_after": 1772.34,
+        "blue_before": 1525.43,
+        "blue_after": 1530.39,
+        "red_delta": -4.96,
+        "blue_delta": 4.96
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "24bcff7dc8efcbb389bab548a47f5d86bb357351c2528c6bca485d0f3ed8dc32",
+          "size": 569718,
+          "downloaded_at": "2026-11-29T12:13:51+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "06a67fab8d365d7f7a0b09618029b9c630d066a4aadbf50ef95083dcbe84f9b4",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8502,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 148,
+          "name": "v11-Player",
+          "team": "第四组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1768.1,
+        "red_after": 1777.3,
+        "blue_before": 1517.97,
+        "blue_after": 1508.77,
+        "red_delta": 9.2,
+        "blue_delta": -9.2
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7b4e9ae3740716ed596398d7667a074513aa5ff43ed135e5f0fd5c428da5ff0d",
+          "size": 952115,
+          "downloaded_at": "2026-11-29T12:13:52+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "9b03690a921fb14691c4d434e77138b73d1d80b7ab3417b42a74ecf4420e5e10",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8501,
+      "players": {
+        "red": {
+          "id": 166,
+          "name": "v16-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1551.75,
+        "red_after": 1540.47,
+        "blue_before": 1756.82,
+        "blue_after": 1768.1,
+        "red_delta": -11.28,
+        "blue_delta": 11.28
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "163bcba4fd6e87f0be1d24a97640bd5e14053a6ef12cf09f29cbcc353deda923",
+          "size": 540118,
+          "downloaded_at": "2026-11-29T12:13:53+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "e1c5ee47a6e547d0adc0b56e4fdfbba86431ac89ac3a480bbfc6b3bb04228cce",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8498,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 171,
+          "name": "airprofly-v3.29",
+          "team": "第三组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1747.24,
+        "red_after": 1756.82,
+        "blue_before": 1599.45,
+        "blue_after": 1589.87,
+        "red_delta": 9.58,
+        "blue_delta": -9.58
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "c61e819fe771f69745f94b9a20f2719adfd8e94a8af7861b5efe0c4f6f2367d1",
+          "size": 927171,
+          "downloaded_at": "2026-11-29T12:13:54+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "13ee8a15df59f8d4b6a5e3bf0e46e6b40616106f24ddbe5f5f6693100154c517",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8495,
+      "players": {
+        "red": {
+          "id": 161,
+          "name": "v8.18.2",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1322.83,
+        "red_after": 1318.91,
+        "blue_before": 1743.32,
+        "blue_after": 1747.24,
+        "red_delta": -3.92,
+        "blue_delta": 3.92
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "26377c28c9086ded2f09b93b2bdd97c17155da355b15ba05e7d2f03fc8730016",
+          "size": 693029,
+          "downloaded_at": "2026-11-29T12:13:55+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "e4a7f0358fa9543e47124c1ce45f14aa3613d49f9f0584e3a1a5c7ed4d03ba11",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8494,
+      "players": {
+        "red": {
+          "id": 148,
+          "name": "v11-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1529.37,
+        "red_after": 1517.97,
+        "blue_before": 1731.92,
+        "blue_after": 1743.32,
+        "red_delta": -11.4,
+        "blue_delta": 11.4
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "ff60cfa7822c223424f117a83473b09f6fcde17beb7cb1124f615d9c76f3a55e",
+          "size": 806892,
+          "downloaded_at": "2026-11-29T12:13:57+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "9e8c1698083154f19fc9ca0206cd4ece2bd3fd0752ebb07eb97bd21557dd297e",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8491,
+      "players": {
+        "red": {
+          "id": 170,
+          "name": "airprofly-v3.28",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1554.79,
+        "red_after": 1558.62,
+        "blue_before": 1735.75,
+        "blue_after": 1731.92,
+        "red_delta": 3.83,
+        "blue_delta": -3.83
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "00218d190376ba5953ef342b4a62bc4214c85f8c79c03591084b95262bd729ec",
+          "size": 1125630,
+          "downloaded_at": "2026-11-29T12:13:58+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "810a0d8da064675bf92fbedaf5e69962ab5b8c1a56d3854c0d301fdf590f17a7",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8488,
+      "players": {
+        "red": {
+          "id": 165,
+          "name": "v14.1",
+          "team": "第七组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1183.41,
+        "red_after": 1181.47,
+        "blue_before": 1733.81,
+        "blue_after": 1735.75,
+        "red_delta": -1.94,
+        "blue_delta": 1.94
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7da2512cee3c9ff29f8fcbe6c9e43667926c4dd6deeb1819c6153e6535ec2899",
+          "size": 812523,
+          "downloaded_at": "2026-11-29T12:13:59+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "1f1c4acbd62860cc10cc6c420671456a2a95c6f8bffe803184f067a543d94bdd",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8487,
+      "players": {
+        "red": {
+          "id": 163,
+          "name": "v12-Player",
+          "team": "第七组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1192.39,
+        "red_after": 1190.33,
+        "blue_before": 1731.75,
+        "blue_after": 1733.81,
+        "red_delta": -2.06,
+        "blue_delta": 2.06
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "3afc40f6fab1ed0b5570fb7957bb0d108929fb3f82b8e0c29226cba23688c883",
+          "size": 964519,
+          "downloaded_at": "2026-11-29T12:14:01+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "b8415f3626bcdc6157d2101afebbbd3e73480a002c2caa3ebfa4de2799cd1e7f",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8484,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 166,
+          "name": "v16-Player",
+          "team": "第四组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1717.61,
+        "red_after": 1731.75,
+        "blue_before": 1565.89,
+        "blue_after": 1551.75,
+        "red_delta": 14.14,
+        "blue_delta": -14.14
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "d873b0d694b8412c3780bafffc93c45bc78abbc578c307ad5164d379417f1ada",
+          "size": 543370,
+          "downloaded_at": "2026-11-29T12:14:01+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "e1c255aad91c82e4f511d9ce128604107a817bb614909555209434c8814fb4ac",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8481,
+      "players": {
+        "red": {
+          "id": 157,
+          "name": "airprofly-v3.27",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1587.3,
+        "red_after": 1576.6,
+        "blue_before": 1706.91,
+        "blue_after": 1717.61,
+        "red_delta": -10.7,
+        "blue_delta": 10.7
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "9c9acaed728c64bc7d3ad6a7a95653d8455d5b7404e3ad1d0473e398a1fcff4f",
+          "size": 917738,
+          "downloaded_at": "2026-11-29T12:14:03+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "62f9579d5952e936c5b3a4e452d2dbf72082179f4fda81cc1e02e1917d818ee5",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8480,
+      "players": {
+        "red": {
+          "id": 169,
+          "name": "v15-Player",
+          "team": "第七组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1213.86,
+        "red_after": 1211.17,
+        "blue_before": 1704.22,
+        "blue_after": 1706.91,
+        "red_delta": -2.69,
+        "blue_delta": 2.69
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "86dd6f45fc47de19f1caf485be5aa6e1d37d37fcce376ab3b24bbb6fd1b422cf",
+          "size": 419701,
+          "downloaded_at": "2026-11-29T12:14:03+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "b2633efb015a20eb00ddcf54863a1f57fcc2e55e0a66be49e0079ad91d29460e",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8477,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 145,
+          "name": "v9-Player",
+          "team": "第四组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1698.97,
+        "red_after": 1704.22,
+        "blue_before": 1416.09,
+        "blue_after": 1410.84,
+        "red_delta": 5.25,
+        "blue_delta": -5.25
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "3114974e807fc38f30629dd3f4f3ee9cbfc796e48528ccb70a1b42582439020f",
+          "size": 593114,
+          "downloaded_at": "2026-11-29T12:14:04+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "7a470d403d68a02346a12047de725ea8b8d7917155c6ce5aa4eb1fdaa7378952",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8474,
+      "players": {
+        "red": {
+          "id": 171,
+          "name": "airprofly-v3.29",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1558.68,
+        "red_after": 1542.93,
+        "blue_before": 1683.22,
+        "blue_after": 1698.97,
+        "red_delta": -15.75,
+        "blue_delta": 15.75
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "934ed16a9eaedc6be2cdabb4cb6517c95429bd88ccf542e2dcddde66020dfe18",
+          "size": 747961,
+          "downloaded_at": "2026-11-29T12:14:05+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "6e1b8137c8594b3227fae0ad7802f47e5bfca1d8b00bdab7671afb27b32b2d23",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8473,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 170,
+          "name": "airprofly-v3.28",
+          "team": "第三组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1686.17,
+        "red_after": 1683.22,
+        "blue_before": 1551.84,
+        "blue_after": 1554.79,
+        "red_delta": -2.95,
+        "blue_delta": 2.95
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "606578429def9cda61674012e91a08ba97609b9917153648d97f8c233213ef19",
+          "size": 1007630,
+          "downloaded_at": "2026-11-29T12:14:07+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "283bd9092cf16f75e744ec27afc670f59d1c738aa824b3c27cd4a6fb72805cc0",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8471,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 151,
+          "name": "airprofly-v3.26",
+          "team": "第三组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1670.31,
+        "red_after": 1686.17,
+        "blue_before": 1547.55,
+        "blue_after": 1531.69,
+        "red_delta": 15.86,
+        "blue_delta": -15.86
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "67837c326d5fc658cdcb4a3b00e313417a82343b74ed30aefa2a196817a3e395",
+          "size": 746634,
+          "downloaded_at": "2026-11-29T12:14:08+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "dd489b455bb5763a317f13c90873f7555354811c3eea1d75071105643cc47c80",
+      "same_trajectory_as": [
+        8453
+      ]
+    },
+    {
+      "match_id": 8468,
+      "players": {
+        "red": {
+          "id": 151,
+          "name": "airprofly-v3.26",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1559.08,
+        "red_after": 1547.55,
+        "blue_before": 1658.78,
+        "blue_after": 1670.31,
+        "red_delta": -11.53,
+        "blue_delta": 11.53
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "dd48c0683bbd6af4f862f3c1c3be675ddeb6cba3cb4d411a2d06d782d4369d89",
+          "size": 919416,
+          "downloaded_at": "2026-11-29T12:14:09+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "548e11fb1d834ba63db23af4010456cac45473573c7545e7f22a86a6caa79cdc",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8466,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 161,
+          "name": "v8.18.2",
+          "team": "第六组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1652.31,
+        "red_after": 1658.78,
+        "blue_before": 1329.3,
+        "blue_after": 1322.83,
+        "red_delta": 6.47,
+        "blue_delta": -6.47
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "5486846629162fa9db5a78342df820a8b0af6e8d17166e57b9b1f37bb44a5d92",
+          "size": 709523,
+          "downloaded_at": "2026-11-29T12:14:10+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "57a1d2718aafd3a7c7862d609808ebdba2677b774083fe68b7b194ca4287a524",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8465,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 147,
+          "name": "v10-Player",
+          "team": "第四组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1641.91,
+        "red_after": 1652.31,
+        "blue_before": 1514.9,
+        "blue_after": 1504.5,
+        "red_delta": 10.4,
+        "blue_delta": -10.4
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7fb555066d0e1a688c0d159f45b117a026ef304cc7c18cce29899166bb1a2baf",
+          "size": 992298,
+          "downloaded_at": "2026-11-29T12:14:12+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "234755b9c3b5d0fe455b55d669dc19112aab5fe29c1ca7e1a91ab3288725a365",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8462,
+      "players": {
+        "red": {
+          "id": 149,
+          "name": "v12-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1502.31,
+        "red_after": 1486.52,
+        "blue_before": 1626.12,
+        "blue_after": 1641.91,
+        "red_delta": -15.79,
+        "blue_delta": 15.79
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "36593a3e4d462ac8e47338a60f87b6e1cb95dc1ac46c6f01aed0e0e116813a61",
+          "size": 832491,
+          "downloaded_at": "2026-11-29T12:14:13+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "377e2da13729ab90605fd818bbcdfce3108d2c94568ea94486e6ebb08fb5f23e",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8460,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 168,
+          "name": "v14.2",
+          "team": "第七组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1622.6,
+        "red_after": 1626.12,
+        "blue_before": 1181.78,
+        "blue_after": 1178.26,
+        "red_delta": 3.52,
+        "blue_delta": -3.52
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "0c01c3e87bb8765013efddbeea73a1979dfe7482d372d825d215657620ed3162",
+          "size": 838506,
+          "downloaded_at": "2026-11-29T12:14:14+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "ed98224460fe99cdd948d9e2b608cdfc72674f11e29fe70c8a7ba75b1ff83dd4",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8459,
+      "players": {
+        "red": {
+          "id": 160,
+          "name": "v8.18.1",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1359.57,
+        "red_after": 1364.75,
+        "blue_before": 1627.78,
+        "blue_after": 1622.6,
+        "red_delta": 5.18,
+        "blue_delta": -5.18
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7e5678a69c4e75e018e61acaff6513a8a442718864f460bd6600329734d12939",
+          "size": 1109244,
+          "downloaded_at": "2026-11-29T12:14:16+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "89877874c6d3def4d6caef58b9aaa884c57be991d1dcd07866c5d23841e00bdb",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8456,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 169,
+          "name": "v15-Player",
+          "team": "第七组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1623.54,
+        "red_after": 1627.78,
+        "blue_before": 1218.1,
+        "blue_after": 1213.86,
+        "red_delta": 4.24,
+        "blue_delta": -4.24
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "745b4aa85ce17c64c727e4f4e425b2f802f8f7b5aeb697a71c0f2a529abce091",
+          "size": 421133,
+          "downloaded_at": "2026-11-29T12:14:16+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "7fdea546c7b004d316f61b21700982ab3f4eff035668e1108c70659f6a406c8e",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8454,
+      "players": {
+        "red": {
+          "id": 153,
+          "name": "v8finetune",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1549.77,
+        "red_after": 1536.53,
+        "blue_before": 1610.3,
+        "blue_after": 1623.54,
+        "red_delta": -13.24,
+        "blue_delta": 13.24
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "178253dcf2204e7e4f3a86d44c607d745c5e6b44f9a7db4ef988b33f14bda3dc",
+          "size": 1032754,
+          "downloaded_at": "2026-11-29T12:14:18+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "230f9bd9abcb529ce5f9115ea6fd06e7a0578efa07d56324591f9f134e1019bb",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8453,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 157,
+          "name": "airprofly-v3.27",
+          "team": "第三组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1584.3,
+        "red_after": 1610.3,
+        "blue_before": 1613.3,
+        "blue_after": 1587.3,
+        "red_delta": 26.0,
+        "blue_delta": -26.0
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "10c1ec209bc812d86d63d4e7445f85faf44ca4315b26ae0bf8694f952fee1c2d",
+          "size": 746634,
+          "downloaded_at": "2026-11-29T12:14:19+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "dd489b455bb5763a317f13c90873f7555354811c3eea1d75071105643cc47c80",
+      "same_trajectory_as": [
+        8471
+      ]
+    },
+    {
+      "match_id": 8451,
+      "players": {
+        "red": {
+          "id": 156,
+          "name": "v15-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1534.53,
+        "red_after": 1520.15,
+        "blue_before": 1569.92,
+        "blue_after": 1584.3,
+        "red_delta": -14.38,
+        "blue_delta": 14.38
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7b4d6d4d6a2b92bf3aa1c4f1d73be30918b0a48d7d21fba982b848214c7b51bc",
+          "size": 950970,
+          "downloaded_at": "2026-11-29T12:14:20+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "9e29b7c4a9707894c1096f624571510382378afa0146992154440d3078795eda",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8448,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 158,
+          "name": "v8.18",
+          "team": "第六组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1555.78,
+        "red_after": 1569.92,
+        "blue_before": 1404.05,
+        "blue_after": 1389.91,
+        "red_delta": 14.14,
+        "blue_delta": -14.14
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "9bd8040b8cab5ab5d6b46c200746c44de38ba7949dbf40624f86707d4d5dc551",
+          "size": 774428,
+          "downloaded_at": "2026-11-29T12:14:21+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "8eee34712ed8642dafc179d72b733a6267be2409202d449cd394ea101599a5a5",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8447,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 149,
+          "name": "v12-Player",
+          "team": "第四组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1532.3,
+        "red_after": 1555.78,
+        "blue_before": 1524.83,
+        "blue_after": 1501.35,
+        "red_delta": 23.48,
+        "blue_delta": -23.48
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "88b72b0fc772241c35ec01d233030277988472d5f493511a3fe05336f6f91d28",
+          "size": 828342,
+          "downloaded_at": "2026-11-29T12:14:22+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "121dd0d7a77355c1d624cc14cf93f9ba45c83216fe972f2748fc73636756c443",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8445,
+      "players": {
+        "red": {
+          "id": 168,
+          "name": "v14.2",
+          "team": "第七组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1187.76,
+        "red_after": 1181.78,
+        "blue_before": 1526.32,
+        "blue_after": 1532.3,
+        "red_delta": -5.98,
+        "blue_delta": 5.98
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "572158df6bbd83c3cad03584ffd82312583cc027f90086762d1be516e8dc3776",
+          "size": 883073,
+          "downloaded_at": "2026-11-29T12:14:24+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "c79f0da7497623c0fd21f4157c5981a77104366740ce142017ee17717b585002",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8442,
+      "players": {
+        "red": {
+          "id": 145,
+          "name": "v9-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1428.21,
+        "red_after": 1416.09,
+        "blue_before": 1514.2,
+        "blue_after": 1526.32,
+        "red_delta": -12.12,
+        "blue_delta": 12.12
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "6e0bf73c6515dc6b313243d612dde40d4d98066de7f2ea866c949593238c486a",
+          "size": 595013,
+          "downloaded_at": "2026-11-29T12:14:25+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "e2ca6aca8ef5de3f22e9ddebb676e7e95ff262267bdf0ce9904ad06c9b39a61c",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8441,
+      "players": {
+        "red": {
+          "id": 147,
+          "name": "v10-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1531.39,
+        "red_after": 1530.99,
+        "blue_before": 1513.8,
+        "blue_after": 1514.2,
+        "red_delta": -0.4,
+        "blue_delta": 0.4
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "b3433e4f288b766e9b887465ab45aa73d96e2490f45df8db1c635b9dcf75fb6b",
+          "size": 1128192,
+          "downloaded_at": "2026-11-29T12:14:26+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "b362b79f216b9683a298e7289c5d60289e998d12cb0d8f32501dd907911137b0",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8439,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 160,
+          "name": "v8.18.1",
+          "team": "第六组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1551.22,
+        "red_after": 1513.8,
+        "blue_before": 1331.8,
+        "blue_after": 1369.22,
+        "red_delta": -37.42,
+        "blue_delta": 37.42
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "16e5f394743981a875ade70522f05871fcdbcf9170692a6f7a8dacdc57b481af",
+          "size": 686316,
+          "downloaded_at": "2026-11-29T12:14:27+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "b8c8beab758203433de2ccc572ca775f8d8a0328322971c039a3aeb44bad730d",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8436,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 165,
+          "name": "v14.1",
+          "team": "第七组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1545.67,
+        "red_after": 1551.22,
+        "blue_before": 1192.36,
+        "blue_after": 1186.81,
+        "red_delta": 5.55,
+        "blue_delta": -5.55
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "3d7c348be3e6225b29dccc6a7e89cdf469300dec76c9396875306d27c016237e",
+          "size": 819725,
+          "downloaded_at": "2026-11-29T12:14:28+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "556e3f67e36c5430ee50cc9bfba210753edf343712fc0dbf9c3189f1f415409a",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8435,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 163,
+          "name": "v12-Player",
+          "team": "第七组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1539.5,
+        "red_after": 1545.67,
+        "blue_before": 1207.12,
+        "blue_after": 1200.95,
+        "red_delta": 6.17,
+        "blue_delta": -6.17
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "0ea51761790aaf74b1e42601c57930802298ccbd2f5170f41babafcb5bea64d9",
+          "size": 1024673,
+          "downloaded_at": "2026-11-29T12:14:30+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "175f19074fd4517f9d9bd756458bd95316235a89943adf2a870744c57c07857d",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8434,
+      "players": {
+        "red": {
+          "id": 152,
+          "name": "v13-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1539.54,
+        "red_after": 1522.77,
+        "blue_before": 1522.73,
+        "blue_after": 1539.5,
+        "red_delta": -16.77,
+        "blue_delta": 16.77
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "27aa21184641b573cbea390f09a630a3bf383e65fc13a729720b8fe4352661e3",
+          "size": 463266,
+          "downloaded_at": "2026-11-29T12:14:31+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "bf0234e4d0eb777ac7c19355e7ebc09a82d74531343e11626f4ea633562656fa",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8430,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 156,
+          "name": "v15-Player",
+          "team": "第四组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1494.01,
+        "red_after": 1522.73,
+        "blue_before": 1563.25,
+        "blue_after": 1534.53,
+        "red_delta": 28.72,
+        "blue_delta": -28.72
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "c965f97cd89e158e5056d1c5a0a663a1b6a7a31ed6424a0b8dc210d54c297415",
+          "size": 673542,
+          "downloaded_at": "2026-11-29T12:14:32+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "4c370950ace7ee4472ad19fdae7dae82e03127caf448e0407694bbcda74773b9",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8429,
+      "players": {
+        "red": {
+          "id": 158,
+          "name": "v8.18",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "outcome": "win",
+      "elo": {
+        "red_before": 1429.49,
+        "red_after": 1415.82,
+        "blue_before": 1480.34,
+        "blue_after": 1494.01,
+        "red_delta": -13.67,
+        "blue_delta": 13.67
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "cda09000473e55aa47c8755b23b1105f2eefea229c6303827f9588789b76fe6e",
+          "size": 981264,
+          "downloaded_at": "2026-11-29T12:14:33+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "05d7c353690e9e8d83f878407e9f05505ae589bd54b0455320a35c59c079f2e6",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8428,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 155,
+          "name": "v14-Player",
+          "team": "第四组"
+        }
+      },
+      "side": "red",
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "outcome": "loss",
+      "elo": {
+        "red_before": 1498.74,
+        "red_after": 1480.34,
+        "blue_before": 1446.27,
+        "blue_after": 1464.67,
+        "red_delta": -18.4,
+        "blue_delta": 18.4
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "f1a86eaedc7c7c7440150a4c8698dd436d088984002cdbc5028a892771f927f3",
+          "size": 511531,
+          "downloaded_at": "2026-11-29T12:14:34+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "13823c08ca8b59a9ff8e4308cca5c760b87a56646b665fa4763ed0ab40776807",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8424,
+      "players": {
+        "red": {
+          "id": 155,
+          "name": "v14-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "blue",
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "outcome": "draw",
+      "elo": {
+        "red_before": 1445.01,
+        "red_after": 1446.27,
+        "blue_before": 1500.0,
+        "blue_after": 1498.74,
+        "red_delta": 1.26,
+        "blue_delta": -1.26
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "3c5541b22a863e79c19c7b0cc879ab5d7ddbcb0982b7b6354cb1ff15b7c179ae",
+          "size": 715742,
+          "downloaded_at": "2026-11-29T12:14:35+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "64fe248629d9dcabdf6762017900a87c7c59f0ce3a1a89a502ba7a81a2a180ba",
+      "same_trajectory_as": []
+    },
+    {
+      "match_id": 8423,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "both",
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "outcome": "self",
+      "elo": {
+        "red_before": 1500.0,
+        "red_after": 1500.0,
+        "blue_before": 1500.0,
+        "blue_after": 1500.0,
+        "red_delta": 0.0,
+        "blue_delta": 0.0
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "05df9ff54296080c7a832429e4c6d8b36da705548b1dbf71196404ff1b0412f7",
+          "size": 603506,
+          "downloaded_at": "2026-11-29T12:14:36+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "51f236459665a50c7a7466feadd13f75d5141955634244c8d3713488e51b755c",
+      "same_trajectory_as": [
+        8422
+      ]
+    },
+    {
+      "match_id": 8422,
+      "players": {
+        "red": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 172,
+          "name": "CR8.4",
+          "team": "第二组"
+        }
+      },
+      "side": "both",
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "outcome": "self",
+      "elo": {
+        "red_before": 1500.0,
+        "red_after": 1500.0,
+        "blue_before": 1500.0,
+        "blue_after": 1500.0,
+        "red_delta": 0.0,
+        "blue_delta": 0.0
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "61d84a737f44f8be7dbbf45a2648a475793475f54cc553b11bd9edf59c69d6f9",
+          "size": 603506,
+          "downloaded_at": "2026-11-29T12:14:37+08:00"
+        }
+      },
+      "logs": {
+        "evaluation_id": 2778,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2778",
+        "files": {
+          "backend.log": {
+            "sha256": "08aae0c85d5a089a336c4d7564fffa7a5da32b559e9bea38c75e369add440ed8",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "trajectory_sha256": "51f236459665a50c7a7466feadd13f75d5141955634244c8d3713488e51b755c",
+      "same_trajectory_as": [
+        8423
+      ]
+    }
+  ],
+  "independent_trajectories": 56,
+  "duplicate_groups": [
+    [
+      8788,
+      8786,
+      8784,
+      8782,
+      8780
+    ],
+    [
+      8787,
+      8785,
+      8783,
+      8781,
+      8779
+    ],
+    [
+      8778,
+      8774,
+      8768,
+      8758,
+      8698
+    ],
+    [
+      8777,
+      8773,
+      8772,
+      8767,
+      8766,
+      8754,
+      8748,
+      8696,
+      8694,
+      8691
+    ],
+    [
+      8776,
+      8771,
+      8765,
+      8700,
+      8669
+    ],
+    [
+      8775,
+      8770,
+      8769,
+      8764,
+      8762,
+      8697,
+      8695,
+      8692,
+      8690,
+      8678
+    ],
+    [
+      8742,
+      8734,
+      8726,
+      8718,
+      8709
+    ],
+    [
+      8739,
+      8731,
+      8722,
+      8713,
+      8649
+    ],
+    [
+      8708,
+      8706,
+      8704,
+      8702,
+      8699
+    ],
+    [
+      8707,
+      8705,
+      8703,
+      8701,
+      8654
+    ],
+    [
+      8693,
+      8684,
+      8676,
+      8672,
+      8659
+    ],
+    [
+      8689,
+      8686,
+      8683,
+      8681,
+      8679
+    ],
+    [
+      8688,
+      8685,
+      8682,
+      8680,
+      8675
+    ],
+    [
+      8687,
+      8677,
+      8674,
+      8665,
+      8645
+    ],
+    [
+      8471,
+      8453
+    ],
+    [
+      8423,
+      8422
+    ]
+  ],
+  "paired_cells": 56,
+  "paired_counts": {
+    "CR8.1": {
+      "draw": 13,
+      "win": 36,
+      "loss": 7
+    },
+    "CR8.4": {
+      "draw": 14,
+      "win": 37,
+      "loss": 5
+    }
+  },
+  "missing": [
+    "Player runtime decisions",
+    "own radar visibility at weapon-gate time",
+    "opponent source code"
+  ],
+  "security": {
+    "read_only": true,
+    "no_platform_writes": true,
+    "no_permission_bypass": true
+  }
+}

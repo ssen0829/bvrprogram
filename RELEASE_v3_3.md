@@ -1,6 +1,6 @@
 # SkateGuard 3.3：恢复攻击与双机分工候选
 
-提交包：`dist/SkateGuard_v3_3_0.zip`。对应源码 `releases/SkateGuard_v3_3_0/`，由本轮 `cooperate33` 原样复制，内部包保留名称 `cooperate33_core`。线上比较基线为 CR7.6 / `SkateGuard_v3_2_0.zip`。
+提交包：`dist/CR7.7.zip`。对应源码 `releases/SkateGuard_v3_3_0/`，由本轮 `cooperate33` 原样复制，内部包保留名称 `cooperate33_core`。线上比较基线为 CR7.6 / `SkateGuard_v3_2_0.zip`。
 
 本轮五种候选、基线对照及补充检查共 88 场，无运行错误。所选候选实际完成 24 场：22 胜、1 平、1 负。固定场景测试不能当作平台泛化胜率；本版尚未上传或启动平台对局，不能承诺榜首。
 

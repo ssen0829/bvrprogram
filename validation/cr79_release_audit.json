@@ -1,0 +1,66 @@
+{
+  "tests": [
+    {
+      "command": "python scripts/test_cr79.py",
+      "exit_code": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.005s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_agent.py",
+      "exit_code": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.006s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_recovery.py",
+      "exit_code": 0,
+      "output": ".s....\n----------------------------------------------------------------------\nRan 6 tests in 0.006s\n\nOK (skipped=1)\n"
+    },
+    {
+      "command": "python scripts/test_cr78_coverage.py",
+      "exit_code": 0,
+      "output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_maneuver_contract.py",
+      "exit_code": 0,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_terminal_rules.py",
+      "exit_code": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.002s\n\nOK\n"
+    }
+  ],
+  "old_baseline_expected_failures": [
+    {
+      "case": "test_opening_preserved_but_51km_followup_rejected",
+      "exit_code": 1,
+      "output": "F\n======================================================================\nFAIL: test_opening_preserved_but_51km_followup_rejected (__main__.EconomyChecks.test_opening_preserved_but_51km_followup_rejected)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_cr79.py\", line 29, in test_opening_preserved_but_51km_followup_rejected\n    self.assertFalse(f.shot_window(pid)[0])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "case": "test_last_round_not_spent_at_46km",
+      "exit_code": 1,
+      "output": "F\n======================================================================\nFAIL: test_last_round_not_spent_at_46km (__main__.EconomyChecks.test_last_round_not_spent_at_46km)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_cr79.py\", line 36, in test_last_round_not_spent_at_46km\n    self.assertFalse(f.shot_window(pid)[0])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "case": "test_one_confirmed_airborne_missile_covers_target",
+      "exit_code": 1,
+      "output": "F\n======================================================================\nFAIL: test_one_confirmed_airborne_missile_covers_target (__main__.EconomyChecks.test_one_confirmed_airborne_missile_covers_target)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_cr79.py\", line 69, in test_one_confirmed_airborne_missile_covers_target\n    self.assertFalse(f.shot_window(pid)[0])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+    }
+  ],
+  "archive": {
+    "path": "dist\\CR7.9.zip",
+    "bytes": 39465,
+    "sha256": "4f7266001d542c7661c309dfb4eee05873a7449896ab1c3f36a0f95a9bf376a2",
+    "python_files": 12,
+    "crc_ok": true,
+    "all_sources_match": true
+  },
+  "synthetic_profile": {
+    "steps": 1500,
+    "median_ms": 0.2832000609487295,
+    "p99_ms": 0.6428000051528215,
+    "max_ms": 1.0240001138299704,
+    "note": "Synthetic two-jet observations; not a platform timeout guarantee."
+  }
+}

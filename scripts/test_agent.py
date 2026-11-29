@@ -12,7 +12,9 @@ from package import validate_action
 spec = importlib.util.spec_from_file_location('tested_agent',ROOT/os.environ.get('BVR_TEST_AGENT', 'my_agent/player.py'))
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
-incoming = module._core.AdaptiveFlight.update.__globals__['incoming']
+incoming = next(cls.update.__globals__['incoming']
+                for cls in module._core.AdaptiveFlight.__mro__
+                if hasattr(cls, 'update') and 'incoming' in cls.update.__globals__)
 
 
 def fixture(side='red'):

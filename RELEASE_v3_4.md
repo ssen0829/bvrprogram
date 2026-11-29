@@ -1,6 +1,6 @@
 # CR7.8 / SkateGuard 3.4 提交版
 
-提交文件：`dist/SkateGuard_v3_4_0.zip`（37,778 字节）。平台 Player 可命名为 **CR7.8**。只上传 ZIP，沿用已成功提交 7.7 的操作；不用额外上传 JSON。源码为 `releases/SkateGuard_v3_4_0/`，内部包名 `split66_core`。
+提交文件：`dist/CR7.8.zip`（37,778 字节）。平台 Player 可命名为 **CR7.8**。只上传 ZIP，沿用已成功提交 7.7 的操作；不用额外上传 JSON。源码为 `releases/SkateGuard_v3_4_0/`，内部包名 `split66_core`。
 
 本轮选中版本实跑 **16 场：14 胜、2 平、0 负、0 错误**，包括对 7.7 红蓝均 2:1 获胜。本地固定场景成绩不代表平台胜率；尚未上传平台或发起对局。
 

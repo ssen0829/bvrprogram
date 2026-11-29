@@ -1,0 +1,266 @@
+[
+  {
+    "id": 7732,
+    "opponent": "v14-Player",
+    "side": "red",
+    "score": {
+      "red": 0,
+      "blue": 1
+    },
+    "last_ammo": [
+      [
+        "red_1",
+        419.0,
+        "2.0"
+      ],
+      [
+        "red_2",
+        275.0,
+        "2.0"
+      ]
+    ],
+    "actual_shots": 4
+  },
+  {
+    "id": 7738,
+    "opponent": "airprofly-v3.26",
+    "side": "blue",
+    "score": {
+      "red": 2,
+      "blue": 1
+    },
+    "last_ammo": [
+      [
+        "blue_1",
+        614.0,
+        "1.0"
+      ],
+      [
+        "blue_2",
+        721.0,
+        "0.0"
+      ]
+    ],
+    "actual_shots": 7
+  },
+  {
+    "id": 7745,
+    "opponent": "7_v7-Player",
+    "side": "red",
+    "score": {
+      "red": 0,
+      "blue": 2
+    },
+    "last_ammo": [
+      [
+        "red_1",
+        373.0,
+        "4.0"
+      ],
+      [
+        "red_2",
+        573.0,
+        "3.0"
+      ]
+    ],
+    "actual_shots": 1
+  },
+  {
+    "id": 7752,
+    "opponent": "v11-Player",
+    "side": "blue",
+    "score": {
+      "red": 2,
+      "blue": 1
+    },
+    "last_ammo": [
+      [
+        "blue_1",
+        721.0,
+        "3.0"
+      ],
+      [
+        "blue_2",
+        519.0,
+        "1.0"
+      ]
+    ],
+    "actual_shots": 4
+  },
+  {
+    "id": 7754,
+    "opponent": "v14-Player",
+    "side": "blue",
+    "score": {
+      "red": 1,
+      "blue": 0
+    },
+    "last_ammo": [
+      [
+        "blue_1",
+        406.0,
+        "2.0"
+      ],
+      [
+        "blue_2",
+        275.0,
+        "2.0"
+      ]
+    ],
+    "actual_shots": 4
+  },
+  {
+    "id": 7757,
+    "opponent": "第一组-5.0.11",
+    "side": "blue",
+    "score": {
+      "red": 2,
+      "blue": 0
+    },
+    "last_ammo": [
+      [
+        "blue_1",
+        618.0,
+        "1.0"
+      ],
+      [
+        "blue_2",
+        275.0,
+        "2.0"
+      ]
+    ],
+    "actual_shots": 5
+  },
+  {
+    "id": 7779,
+    "opponent": "airprofly-v3.25",
+    "side": "blue",
+    "score": {
+      "red": 2,
+      "blue": 1
+    },
+    "last_ammo": [
+      [
+        "blue_1",
+        613.0,
+        "1.0"
+      ],
+      [
+        "blue_2",
+        721.0,
+        "0.0"
+      ]
+    ],
+    "actual_shots": 7
+  },
+  {
+    "id": 7784,
+    "opponent": "第一组-5.0.11",
+    "side": "red",
+    "score": {
+      "red": 0,
+      "blue": 1
+    },
+    "last_ammo": [
+      [
+        "red_1",
+        632.0,
+        "1.0"
+      ],
+      [
+        "red_2",
+        294.0,
+        "2.0"
+      ]
+    ],
+    "actual_shots": 5
+  },
+  {
+    "id": 7786,
+    "opponent": "v13-Player",
+    "side": "red",
+    "score": {
+      "red": 0,
+      "blue": 2
+    },
+    "last_ammo": [
+      [
+        "red_1",
+        440.0,
+        "3.0"
+      ],
+      [
+        "red_2",
+        275.0,
+        "2.0"
+      ]
+    ],
+    "actual_shots": 3
+  },
+  {
+    "id": 7787,
+    "opponent": "v11-Player",
+    "side": "red",
+    "score": {
+      "red": 1,
+      "blue": 2
+    },
+    "last_ammo": [
+      [
+        "red_1",
+        721.0,
+        "3.0"
+      ],
+      [
+        "red_2",
+        441.0,
+        "1.0"
+      ]
+    ],
+    "actual_shots": 4
+  },
+  {
+    "id": 7789,
+    "opponent": "v13-Player",
+    "side": "blue",
+    "score": {
+      "red": 2,
+      "blue": 0
+    },
+    "last_ammo": [
+      [
+        "blue_1",
+        452.0,
+        "2.0"
+      ],
+      [
+        "blue_2",
+        275.0,
+        "2.0"
+      ]
+    ],
+    "actual_shots": 4
+  },
+  {
+    "id": 7790,
+    "opponent": "v10-Player",
+    "side": "red",
+    "score": {
+      "red": 1,
+      "blue": 2
+    },
+    "last_ammo": [
+      [
+        "red_1",
+        388.0,
+        "3.0"
+      ],
+      [
+        "red_2",
+        721.0,
+        "3.0"
+      ]
+    ],
+    "actual_shots": 2
+  }
+]

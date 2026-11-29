@@ -1,0 +1,10 @@
+{
+  "comparison_key": "selective",
+  "global_ammo_gate": false,
+  "source_package": "selective81_core",
+  "labels": [
+    "cr81branch_selective",
+    "cr81branch_selective_holdout"
+  ],
+  "note": "Remove the global ammunition gate after it regressed Guardian/Entry54; preserve original CR8.1 hot first/follow windows and support budget."
+}

@@ -1,0 +1,109 @@
+{
+  "paired_cells": 40,
+  "changes": [
+    {
+      "opponent": "v9-Player",
+      "side": "red",
+      "before": "loss",
+      "after": "win",
+      "before_id": 7933,
+      "after_id": 8050
+    },
+    {
+      "opponent": "v11-Player",
+      "side": "red",
+      "before": "loss",
+      "after": "win",
+      "before_id": 7941,
+      "after_id": 8125
+    },
+    {
+      "opponent": "第一组-ver6.0.1",
+      "side": "blue",
+      "before": "draw",
+      "after": "win",
+      "before_id": 7980,
+      "after_id": 8211
+    },
+    {
+      "opponent": "v13-Player",
+      "side": "blue",
+      "before": "draw",
+      "after": "win",
+      "before_id": 7989,
+      "after_id": 8144
+    },
+    {
+      "opponent": "v13-Player",
+      "side": "red",
+      "before": "draw",
+      "after": "win",
+      "before_id": 7968,
+      "after_id": 8176
+    },
+    {
+      "opponent": "v8finetune",
+      "side": "blue",
+      "before": "win",
+      "after": "draw",
+      "before_id": 7977,
+      "after_id": 8051
+    },
+    {
+      "opponent": "v8finetune",
+      "side": "red",
+      "before": "win",
+      "after": "draw",
+      "before_id": 7925,
+      "after_id": 8066
+    },
+    {
+      "opponent": "v14-Player",
+      "side": "blue",
+      "before": "draw",
+      "after": "win",
+      "before_id": 7932,
+      "after_id": 8187
+    },
+    {
+      "opponent": "v15-Player",
+      "side": "blue",
+      "before": "draw",
+      "after": "win",
+      "before_id": 7893,
+      "after_id": 8196
+    },
+    {
+      "opponent": "v8.18",
+      "side": "blue",
+      "before": "win",
+      "after": "draw",
+      "before_id": 7915,
+      "after_id": 8166
+    },
+    {
+      "opponent": "v8.18",
+      "side": "red",
+      "before": "win",
+      "after": "draw",
+      "before_id": 7906,
+      "after_id": 8182
+    },
+    {
+      "opponent": "airprofly-v3.28",
+      "side": "blue",
+      "before": "win",
+      "after": "draw",
+      "before_id": 8244,
+      "after_id": 8242
+    },
+    {
+      "opponent": "airprofly-v3.28",
+      "side": "red",
+      "before": "win",
+      "after": "draw",
+      "before_id": 8216,
+      "after_id": 8223
+    }
+  ]
+}

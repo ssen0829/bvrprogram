@@ -7,17 +7,17 @@
 py -3.12 -m venv bvr-mission-20261126/.venv
 & ./bvr-mission-20261126/.venv/Scripts/python.exe -m pip install ./bvr_env-2.0.0-py3-none-any.whl
 docker pull registry.baiyangtimes.com/cloud/afsim_mission:v1.1.12
-& ./bvr-mission-20261126/.venv/Scripts/python.exe scripts/package.py --agent releases/SkateGuard_v3_3_0 --validate-only
-& ./bvr-mission-20261126/.venv/Scripts/python.exe scripts/evaluate.py --agent releases/SkateGuard_v3_3_0/player.py --opponents grind wall --repeats 1 --port 19925 --label teammate_baseline
+& ./bvr-mission-20261126/.venv/Scripts/python.exe scripts/package.py --agent releases/SkateGuard_v3_11_0 --validate-only
+& ./bvr-mission-20261126/.venv/Scripts/python.exe scripts/evaluate.py --agent releases/SkateGuard_v3_11_0/player.py --opponents grind wall --repeats 1 --port 19925 --label teammate_baseline
 ```
 
 若镜像仓库不可访问，请向队友索取官方 `afsim_mission_v1.1.12_amd64.tar.gz`，然后 `docker load -i <文件路径>`。
 官方场景已包含在 `bvr-mission-20261126/scenarios/air_to_air`。镜像归原提供方所有，仓库不包含镜像或 Tacview 安装包。
 评测结果、原始帧和 ACMI 生成到 `experiments/`，不纳入 Git。
 
-当前提交候选为 `releases/SkateGuard_v3_3_0/`，不是旧开发目录 `my_agent/`。
-线上 CR7.6 基线保留在 `releases/SkateGuard_v3_2_0/`，3.3 应以此作红蓝对照，结果见 `RELEASE_v3_3.md`。
-候选参数、结果和限制见 `RELEASE_v3_3.md`，平台回放发现见 `PLATFORM_FINDINGS_20261127.md`。
+当前 **CR8.5** 的源码为 `releases/SkateGuard_v3_11_0/`，提交包为 `dist/CR8.5.zip`。此前 3.10.0 未发布；源码目录和包内目录未改名。
+所有版本的源码、排行榜名称与提交包名对应见 [VERSION_MAP.md](VERSION_MAP.md)，机器可读映射为 `release_versions.json`。新机器 ZIP 不在 Git 中时，可运行 `scripts/package.py --agent releases/SkateGuard_v3_11_0`，会按映射生成 `dist/CR8.5.zip`。
+当前参数、实测对照和限制见 [评测报告](reports/CR86_RELEASE_REVIEW.md)，历史源码均保留用于对照。
 本地对战不需要 GPU。不要更改官方物理参数来提高成绩。
 
 ## 同步平台回放（可选）

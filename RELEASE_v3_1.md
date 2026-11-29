@@ -1,6 +1,6 @@
 # SkateGuard 3.1：防御连续性修复候选
 
-CR7.4 的实际上传文件经用户确认为 `SkateGuard_v3_0_0.zip`。本版由本轮 `balanced62` 候选原样复制，提交包为 `dist/SkateGuard_v3_1_0.zip`，入口为包内 `SkateGuard_v3_1_0/player.py`。
+CR7.4 的实际上传文件经用户确认为 `SkateGuard_v3_0_0.zip`。本版由本轮 `balanced62` 候选原样复制，提交包为 `dist/CR7.5.zip`，入口为包内 `SkateGuard_v3_1_0/player.py`。
 
 ## 改动
 

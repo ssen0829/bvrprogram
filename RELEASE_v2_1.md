@@ -1,7 +1,7 @@
 # SkateGuard 2.1.0 提交候选
 
 入口：`releases/SkateGuard_v2_1_0/player.py`。
-上传文件：`dist/SkateGuard_v2_1_0.zip`，33529 字节。
+上传文件：`dist/CR7.2_inferred.zip`，33529 字节。
 SHA256：`3fa4029f59080902c72be8e2194d7a8760e7d0624133fe96ea9efe3e56316808`。
 
 ## 改动

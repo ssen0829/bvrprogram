@@ -1,0 +1,4637 @@
+{
+  "baseline": "actual CR8.1 / SkateGuard 3.6.0",
+  "selection": {
+    "comparison_key": "selective",
+    "global_ammo_gate": false,
+    "source_package": "selective81_core",
+    "labels": [
+      "cr81branch_selective",
+      "cr81branch_selective_holdout"
+    ],
+    "note": "Remove the global ammunition gate after it regressed Guardian/Entry54; preserve original CR8.1 hot first/follow windows and support budget."
+  },
+  "comparisons": {
+    "economy": {
+      "before": {
+        "win": 9,
+        "draw": 10,
+        "loss": 5,
+        "error": 0
+      },
+      "after": {
+        "win": 8,
+        "draw": 11,
+        "loss": 5,
+        "error": 0
+      },
+      "transitions": {
+        "unchanged": 21,
+        "improved": 1,
+        "regressed": 2
+      },
+      "pairs": [
+        {
+          "condition": [
+            "releases/SkateGuard_v3_9_1/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 26.2,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175431.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\000_SkateGuard_v3_9_1_red",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 25.34,
+            "red_remaining": 1,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175431.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_economy\\000_SkateGuard_v3_9_1_red",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_9_1/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.92,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_175452.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\001_SkateGuard_v3_9_1_blue",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 18.94,
+            "red_remaining": 0,
+            "blue_remaining": 1,
+            "steps": 647,
+            "sim_time": 648.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_175451.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_economy\\001_SkateGuard_v3_9_1_blue",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_11_0/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 20.14,
+            "red_remaining": 1,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_175513.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\002_SkateGuard_v3_11_0_red",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 21.42,
+            "red_remaining": 1,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_175511.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_economy\\002_SkateGuard_v3_11_0_red",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_11_0/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 21.33,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_175534.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\003_SkateGuard_v3_11_0_blue",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 21.38,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_175532.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_economy\\003_SkateGuard_v3_11_0_blue",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_13_0/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 22.27,
+            "red_remaining": 1,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_175555.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\004_SkateGuard_v3_13_0_red",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 20.61,
+            "red_remaining": 1,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_175553.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_economy\\004_SkateGuard_v3_13_0_red",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_13_0/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 20.7,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_175617.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\005_SkateGuard_v3_13_0_blue",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 22.16,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_175615.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_economy\\005_SkateGuard_v3_13_0_blue",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/cr83/offset66proxy/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.88,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\006_offset66proxy_red\\replays\\2v2_replay_20261129_175637.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\006_offset66proxy_red",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "after": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.8,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\006_offset66proxy_red\\replays\\2v2_replay_20261129_175637.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_economy\\006_offset66proxy_red",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/cr83/offset66proxy/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 23.05,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_175658.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\007_offset66proxy_blue",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "after": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.84,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_175657.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_economy\\007_offset66proxy_blue",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_6_0/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.42,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\000_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_175730.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\000_SkateGuard_v3_6_0_red",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.31,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\000_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_175730.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\000_SkateGuard_v3_6_0_red",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_6_0/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.81,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\001_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_175750.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\001_SkateGuard_v3_6_0_blue",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.17,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\001_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_175750.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\001_SkateGuard_v3_6_0_blue",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/cr84/baitproxy84/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 23.45,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\002_baitproxy84_red\\replays\\2v2_replay_20261129_175813.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\002_baitproxy84_red",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "after": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.91,
+            "red_remaining": 1,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\002_baitproxy84_red\\replays\\2v2_replay_20261129_175814.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\002_baitproxy84_red",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/cr84/baitproxy84/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 15.88,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 498,
+            "sim_time": 499.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\003_baitproxy84_blue\\replays\\2v2_replay_20261129_175835.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\003_baitproxy84_blue",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "after": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 20.02,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\003_baitproxy84_blue\\replays\\2v2_replay_20261129_175834.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\003_baitproxy84_blue",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_guardian/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 21.64,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_175851.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\004_cr77_guardian_red",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.56,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_175854.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\004_cr77_guardian_red",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "change": "regressed"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_guardian/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.56,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_175914.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\005_cr77_guardian_blue",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 19.22,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_175915.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\005_cr77_guardian_blue",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "grind",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "grind",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.05,
+            "red_remaining": 1,
+            "blue_remaining": 0,
+            "steps": 269,
+            "sim_time": 270.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\006_grind_red\\replays\\2v2_replay_20261129_175933.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\006_grind_red",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "after": {
+            "opponent": "grind",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 10.91,
+            "red_remaining": 1,
+            "blue_remaining": 0,
+            "steps": 236,
+            "sim_time": 237.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\006_grind_red\\replays\\2v2_replay_20261129_175936.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\006_grind_red",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "grind",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "grind",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 12.38,
+            "red_remaining": 0,
+            "blue_remaining": 1,
+            "steps": 270,
+            "sim_time": 271.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_175945.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\007_grind_blue",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "after": {
+            "opponent": "grind",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.88,
+            "red_remaining": 0,
+            "blue_remaining": 1,
+            "steps": 235,
+            "sim_time": 236.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_175946.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\007_grind_blue",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_entry54/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 16.97,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 463,
+            "sim_time": 464.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_175957.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\008_cr77_entry54_red",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 24.38,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_175959.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\008_cr77_entry54_red",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "change": "regressed"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_entry54/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 16.73,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 466,
+            "sim_time": 467.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180014.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\009_cr77_entry54_blue",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 21.55,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 685,
+            "sim_time": 686.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180022.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\009_cr77_entry54_blue",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "wall",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "wall",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 14.61,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 327,
+            "sim_time": 328.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180032.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\010_wall_bt_red",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "after": {
+            "opponent": "wall",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 16.19,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 327,
+            "sim_time": 328.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180045.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\010_wall_bt_red",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "wall",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "wall",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 17.12,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 391,
+            "sim_time": 392.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180047.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\011_wall_bt_blue",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "after": {
+            "opponent": "wall",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 15.7,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 391,
+            "sim_time": 392.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180101.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\011_wall_bt_blue",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "demo",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "demo",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.03,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 237,
+            "sim_time": 238.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180102.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\012_bt_demo_red",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "after": {
+            "opponent": "demo",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.98,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 233,
+            "sim_time": 234.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180117.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\012_bt_demo_red",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "demo",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "demo",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.06,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 237,
+            "sim_time": 238.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180114.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\013_bt_demo_blue",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "after": {
+            "opponent": "demo",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.0,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 234,
+            "sim_time": 235.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180128.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\013_bt_demo_blue",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/reply88/long67support55/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 23.12,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180126.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\014_long67support55_red",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "after": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.88,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180140.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\014_long67support55_red",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/reply88/long67support55/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.8,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180148.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\015_long67support55_blue",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "after": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.52,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180203.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_economy_holdout\\015_long67support55_blue",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "change": "unchanged"
+        }
+      ]
+    },
+    "learning_economy": {
+      "before": {
+        "win": 9,
+        "draw": 10,
+        "loss": 5,
+        "error": 0
+      },
+      "after": {
+        "win": 9,
+        "draw": 14,
+        "loss": 1,
+        "error": 0
+      },
+      "transitions": {
+        "improved": 6,
+        "unchanged": 16,
+        "regressed": 2
+      },
+      "pairs": [
+        {
+          "condition": [
+            "releases/SkateGuard_v3_9_1/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 26.2,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175431.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\000_SkateGuard_v3_9_1_red",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 23.34,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175954.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning\\000_SkateGuard_v3_9_1_red",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_9_1/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.92,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_175452.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\001_SkateGuard_v3_9_1_blue",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.89,
+            "red_remaining": 1,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_180017.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning\\001_SkateGuard_v3_9_1_blue",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_11_0/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 20.14,
+            "red_remaining": 1,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_175513.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\002_SkateGuard_v3_11_0_red",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 24.59,
+            "red_remaining": 0,
+            "blue_remaining": 0,
+            "steps": 696,
+            "sim_time": 697.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_180039.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning\\002_SkateGuard_v3_11_0_red",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_11_0/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 21.33,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_175534.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\003_SkateGuard_v3_11_0_blue",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.42,
+            "red_remaining": 1,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_180103.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning\\003_SkateGuard_v3_11_0_blue",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_13_0/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 22.27,
+            "red_remaining": 1,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_175555.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\004_SkateGuard_v3_13_0_red",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 19.81,
+            "red_remaining": 0,
+            "blue_remaining": 0,
+            "steps": 696,
+            "sim_time": 697.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_180125.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning\\004_SkateGuard_v3_13_0_red",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_13_0/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 20.7,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_175617.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\005_SkateGuard_v3_13_0_blue",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.97,
+            "red_remaining": 1,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_180145.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning\\005_SkateGuard_v3_13_0_blue",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "experiments/cr83/offset66proxy/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.88,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\006_offset66proxy_red\\replays\\2v2_replay_20261129_175637.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\006_offset66proxy_red",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "after": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.17,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\006_offset66proxy_red\\replays\\2v2_replay_20261129_180207.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning\\006_offset66proxy_red",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/cr83/offset66proxy/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 23.05,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_175658.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\007_offset66proxy_blue",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "after": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 19.66,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_180228.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning\\007_offset66proxy_blue",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_6_0/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.42,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\000_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_175730.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\000_SkateGuard_v3_6_0_red",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 25.56,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\002_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_180033.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\002_SkateGuard_v3_6_0_red",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_6_0/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.81,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\001_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_175750.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\001_SkateGuard_v3_6_0_blue",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 24.2,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\003_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_180059.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\003_SkateGuard_v3_6_0_blue",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/cr84/baitproxy84/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 23.45,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\002_baitproxy84_red\\replays\\2v2_replay_20261129_175813.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\002_baitproxy84_red",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "after": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 16.02,
+            "red_remaining": 1,
+            "blue_remaining": 0,
+            "steps": 432,
+            "sim_time": 433.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\000_baitproxy84_red\\replays\\2v2_replay_20261129_175953.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\000_baitproxy84_red",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "experiments/cr84/baitproxy84/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 15.88,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 498,
+            "sim_time": 499.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\003_baitproxy84_blue\\replays\\2v2_replay_20261129_175835.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\003_baitproxy84_blue",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "after": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 23.38,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\001_baitproxy84_blue\\replays\\2v2_replay_20261129_180011.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\001_baitproxy84_blue",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_guardian/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 21.64,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_175851.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\004_cr77_guardian_red",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.53,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_180123.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\004_cr77_guardian_red",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "change": "regressed"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_guardian/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.56,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_175914.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\005_cr77_guardian_blue",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.42,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_180146.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\005_cr77_guardian_blue",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "grind",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "grind",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.05,
+            "red_remaining": 1,
+            "blue_remaining": 0,
+            "steps": 269,
+            "sim_time": 270.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\006_grind_red\\replays\\2v2_replay_20261129_175933.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\006_grind_red",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "after": {
+            "opponent": "grind",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 10.09,
+            "red_remaining": 1,
+            "blue_remaining": 0,
+            "steps": 236,
+            "sim_time": 237.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\006_grind_red\\replays\\2v2_replay_20261129_180207.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\006_grind_red",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "grind",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "grind",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 12.38,
+            "red_remaining": 0,
+            "blue_remaining": 1,
+            "steps": 270,
+            "sim_time": 271.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_175945.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\007_grind_blue",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "after": {
+            "opponent": "grind",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 10.14,
+            "red_remaining": 0,
+            "blue_remaining": 1,
+            "steps": 235,
+            "sim_time": 236.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_180217.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\007_grind_blue",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_entry54/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 16.97,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 463,
+            "sim_time": 464.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_175957.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\008_cr77_entry54_red",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 19.61,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_180228.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\008_cr77_entry54_red",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "change": "regressed"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_entry54/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 16.73,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 466,
+            "sim_time": 467.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180014.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\009_cr77_entry54_blue",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 16.56,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 685,
+            "sim_time": 686.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180247.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\009_cr77_entry54_blue",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "wall",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "wall",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 14.61,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 327,
+            "sim_time": 328.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180032.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\010_wall_bt_red",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "after": {
+            "opponent": "wall",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.48,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 327,
+            "sim_time": 328.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180304.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\010_wall_bt_red",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "wall",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "wall",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 17.12,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 391,
+            "sim_time": 392.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180047.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\011_wall_bt_blue",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "after": {
+            "opponent": "wall",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 13.59,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 391,
+            "sim_time": 392.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180316.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\011_wall_bt_blue",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "demo",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "demo",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.03,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 237,
+            "sim_time": 238.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180102.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\012_bt_demo_red",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "after": {
+            "opponent": "demo",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 9.91,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 233,
+            "sim_time": 234.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180329.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\012_bt_demo_red",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "demo",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "demo",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.06,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 237,
+            "sim_time": 238.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180114.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\013_bt_demo_blue",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "after": {
+            "opponent": "demo",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.09,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 234,
+            "sim_time": 235.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180340.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\013_bt_demo_blue",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/reply88/long67support55/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 23.12,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180126.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\014_long67support55_red",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "after": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.2,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180350.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\014_long67support55_red",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/reply88/long67support55/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.8,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180148.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\015_long67support55_blue",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "after": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.3,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180410.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175948_cr81branch_learning_holdout\\015_long67support55_blue",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "change": "unchanged"
+        }
+      ]
+    },
+    "selective": {
+      "before": {
+        "win": 9,
+        "draw": 10,
+        "loss": 5,
+        "error": 0
+      },
+      "after": {
+        "win": 10,
+        "draw": 13,
+        "loss": 1,
+        "error": 0
+      },
+      "transitions": {
+        "unchanged": 19,
+        "improved": 5
+      },
+      "pairs": [
+        {
+          "condition": [
+            "releases/SkateGuard_v3_9_1/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 26.2,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175431.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\000_SkateGuard_v3_9_1_red",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.69,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_180318.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective\\000_SkateGuard_v3_9_1_red",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_9_1/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.92,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_175452.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\001_SkateGuard_v3_9_1_blue",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_9_1/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.34,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_180340.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective\\001_SkateGuard_v3_9_1_blue",
+            "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_11_0/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 20.14,
+            "red_remaining": 1,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_175513.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\002_SkateGuard_v3_11_0_red",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.86,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_180401.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective\\002_SkateGuard_v3_11_0_red",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_11_0/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 21.33,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_175534.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\003_SkateGuard_v3_11_0_blue",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_11_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 19.97,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_180421.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective\\003_SkateGuard_v3_11_0_blue",
+            "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_13_0/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 22.27,
+            "red_remaining": 1,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_175555.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\004_SkateGuard_v3_13_0_red",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 19.05,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_180441.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective\\004_SkateGuard_v3_13_0_red",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_13_0/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 20.7,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_175617.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\005_SkateGuard_v3_13_0_blue",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_13_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 19.19,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_180500.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective\\005_SkateGuard_v3_13_0_blue",
+            "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "experiments/cr83/offset66proxy/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.88,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\006_offset66proxy_red\\replays\\2v2_replay_20261129_175637.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\006_offset66proxy_red",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "after": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 19.53,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\006_offset66proxy_red\\replays\\2v2_replay_20261129_180519.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective\\006_offset66proxy_red",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/cr83/offset66proxy/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 23.05,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_175658.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\007_offset66proxy_blue",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "after": {
+            "opponent": "experiments/cr83/offset66proxy/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.5,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_180540.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective\\007_offset66proxy_blue",
+            "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_6_0/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 22.42,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\000_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_175730.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\000_SkateGuard_v3_6_0_red",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.7,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\002_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_180355.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\002_SkateGuard_v3_6_0_red",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "releases/SkateGuard_v3_6_0/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.81,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\001_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_175750.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\001_SkateGuard_v3_6_0_blue",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "after": {
+            "opponent": "releases/SkateGuard_v3_6_0/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.36,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\003_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_180415.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\003_SkateGuard_v3_6_0_blue",
+            "opponent_sha256": "edb363b18b8d4c1956f0ada256346eea331fcf40274bb0b232f863fb6fb334dc"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/cr84/baitproxy84/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 23.45,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\002_baitproxy84_red\\replays\\2v2_replay_20261129_175813.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\002_baitproxy84_red",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "after": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 15.17,
+            "red_remaining": 1,
+            "blue_remaining": 0,
+            "steps": 432,
+            "sim_time": 433.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\000_baitproxy84_red\\replays\\2v2_replay_20261129_180318.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\000_baitproxy84_red",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "change": "improved"
+        },
+        {
+          "condition": [
+            "experiments/cr84/baitproxy84/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 15.88,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 498,
+            "sim_time": 499.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\003_baitproxy84_blue\\replays\\2v2_replay_20261129_175835.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\003_baitproxy84_blue",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "after": {
+            "opponent": "experiments/cr84/baitproxy84/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "loss",
+            "wall_seconds": 21.11,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\001_baitproxy84_blue\\replays\\2v2_replay_20261129_180334.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\001_baitproxy84_blue",
+            "opponent_sha256": "e679d89744f89cd8afb5077f348105361a6410b309d146189ffb5c480bb9f0af"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_guardian/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 21.64,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_175851.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\004_cr77_guardian_red",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 18.66,
+            "red_remaining": 2,
+            "blue_remaining": 1,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_180436.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\004_cr77_guardian_red",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_guardian/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.56,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_175914.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\005_cr77_guardian_blue",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_guardian/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 20.16,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_180455.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\005_cr77_guardian_blue",
+            "opponent_sha256": "85481e16516ec9ae9d5d1fcd27381c7d5ac8f1603efc66c13d1cc06090e66a97"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "grind",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "grind",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.05,
+            "red_remaining": 1,
+            "blue_remaining": 0,
+            "steps": 269,
+            "sim_time": 270.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\006_grind_red\\replays\\2v2_replay_20261129_175933.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\006_grind_red",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "after": {
+            "opponent": "grind",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 9.73,
+            "red_remaining": 1,
+            "blue_remaining": 0,
+            "steps": 236,
+            "sim_time": 237.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\006_grind_red\\replays\\2v2_replay_20261129_180514.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\006_grind_red",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "grind",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "grind",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 12.38,
+            "red_remaining": 0,
+            "blue_remaining": 1,
+            "steps": 270,
+            "sim_time": 271.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_175945.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\007_grind_blue",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "after": {
+            "opponent": "grind",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 9.5,
+            "red_remaining": 0,
+            "blue_remaining": 1,
+            "steps": 235,
+            "sim_time": 236.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_180524.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\007_grind_blue",
+            "opponent_sha256": "3351bfb4717275f6846315cd889c40773aec6159a9cccdf3d69252462544df00"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_entry54/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 16.97,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 463,
+            "sim_time": 464.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_175957.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\008_cr77_entry54_red",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 14.88,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 463,
+            "sim_time": 464.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_180535.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\008_cr77_entry54_red",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "benchmarks/cr77_entry54/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 16.73,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 466,
+            "sim_time": 467.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180014.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\009_cr77_entry54_blue",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "after": {
+            "opponent": "benchmarks/cr77_entry54/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 14.97,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 466,
+            "sim_time": 467.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180550.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\009_cr77_entry54_blue",
+            "opponent_sha256": "1dfa3be0c4e875b778677954b5d02ec20ae241f6d4abda2c8995a6bfbd508b23"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "wall",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "wall",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 14.61,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 327,
+            "sim_time": 328.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180032.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\010_wall_bt_red",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "after": {
+            "opponent": "wall",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.86,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 327,
+            "sim_time": 328.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180604.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\010_wall_bt_red",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "wall",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "wall",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 17.12,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 391,
+            "sim_time": 392.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180047.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\011_wall_bt_blue",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "after": {
+            "opponent": "wall",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.42,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 391,
+            "sim_time": 392.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180615.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\011_wall_bt_blue",
+            "opponent_sha256": "5de5693c9d075437930321eeaa22aa234daf1089987b6d3b71517945a23edb58"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "demo",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "demo",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.03,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 237,
+            "sim_time": 238.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180102.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\012_bt_demo_red",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "after": {
+            "opponent": "demo",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 8.72,
+            "red_remaining": 2,
+            "blue_remaining": 0,
+            "steps": 233,
+            "sim_time": 234.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180626.acmi",
+            "result": "red_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\012_bt_demo_red",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "demo",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "demo",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 11.06,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 237,
+            "sim_time": 238.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180114.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\013_bt_demo_blue",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "after": {
+            "opponent": "demo",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "win",
+            "wall_seconds": 9.88,
+            "red_remaining": 0,
+            "blue_remaining": 2,
+            "steps": 234,
+            "sim_time": 235.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180636.acmi",
+            "result": "blue_win",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\013_bt_demo_blue",
+            "opponent_sha256": "1edbc33e2922e3ab11196c1a89f642f7c9eace35dca7b3c4e1e2900578d27d41"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/reply88/long67support55/player.py",
+            "red",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 23.12,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180126.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\014_long67support55_red",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "after": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "red",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 18.36,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180645.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\014_long67support55_red",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "change": "unchanged"
+        },
+        {
+          "condition": [
+            "experiments/reply88/long67support55/player.py",
+            "blue",
+            0
+          ],
+          "before": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 21.8,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180148.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_175723_cr81branch_reference_holdout\\015_long67support55_blue",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "after": {
+            "opponent": "experiments/reply88/long67support55/player.py",
+            "side": "blue",
+            "repeat": 0,
+            "outcome": "draw",
+            "wall_seconds": 18.72,
+            "red_remaining": 2,
+            "blue_remaining": 2,
+            "steps": 720,
+            "sim_time": 721.0,
+            "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180704.acmi",
+            "result": "draw",
+            "local_match_id": "experiments\\20261129_180313_cr81branch_selective_holdout\\015_long67support55_blue",
+            "opponent_sha256": "5f9539191389cd2ebfc87f4edb15e5afa5bb25a4a4fef73b0ca77a0a07e4123b"
+          },
+          "change": "unchanged"
+        }
+      ]
+    }
+  },
+  "guard_only_8_conditions": {
+    "before": {
+      "win": 0,
+      "draw": 4,
+      "loss": 4,
+      "error": 0
+    },
+    "after": {
+      "win": 0,
+      "draw": 4,
+      "loss": 4,
+      "error": 0
+    },
+    "transitions": {
+      "unchanged": 8
+    },
+    "pairs": [
+      {
+        "condition": [
+          "releases/SkateGuard_v3_9_1/player.py",
+          "red",
+          0
+        ],
+        "before": {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 26.2,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175431.acmi",
+          "result": "draw",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\000_SkateGuard_v3_9_1_red",
+          "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 27.28,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175432.acmi",
+          "result": "draw",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_guard\\000_SkateGuard_v3_9_1_red",
+          "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+        },
+        "change": "unchanged"
+      },
+      {
+        "condition": [
+          "releases/SkateGuard_v3_9_1/player.py",
+          "blue",
+          0
+        ],
+        "before": {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.92,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_175452.acmi",
+          "result": "draw",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\001_SkateGuard_v3_9_1_blue",
+          "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.03,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_175454.acmi",
+          "result": "draw",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_guard\\001_SkateGuard_v3_9_1_blue",
+          "opponent_sha256": "d3f5ee57fd46b4e3f73d5eba390fb66ec005263a40626be8cd716c0ed17a21fd"
+        },
+        "change": "unchanged"
+      },
+      {
+        "condition": [
+          "releases/SkateGuard_v3_11_0/player.py",
+          "red",
+          0
+        ],
+        "before": {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 20.14,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_175513.acmi",
+          "result": "blue_win",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\002_SkateGuard_v3_11_0_red",
+          "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.23,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_175516.acmi",
+          "result": "blue_win",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_guard\\002_SkateGuard_v3_11_0_red",
+          "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+        },
+        "change": "unchanged"
+      },
+      {
+        "condition": [
+          "releases/SkateGuard_v3_11_0/player.py",
+          "blue",
+          0
+        ],
+        "before": {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.33,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_175534.acmi",
+          "result": "red_win",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\003_SkateGuard_v3_11_0_blue",
+          "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.7,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_175537.acmi",
+          "result": "red_win",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_guard\\003_SkateGuard_v3_11_0_blue",
+          "opponent_sha256": "c71e374b585a18122b63924edd8ca80dbfa6c7b6f84994db0ead8f5801129219"
+        },
+        "change": "unchanged"
+      },
+      {
+        "condition": [
+          "releases/SkateGuard_v3_13_0/player.py",
+          "red",
+          0
+        ],
+        "before": {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 22.27,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_175555.acmi",
+          "result": "blue_win",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\004_SkateGuard_v3_13_0_red",
+          "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.64,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_175558.acmi",
+          "result": "blue_win",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_guard\\004_SkateGuard_v3_13_0_red",
+          "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+        },
+        "change": "unchanged"
+      },
+      {
+        "condition": [
+          "releases/SkateGuard_v3_13_0/player.py",
+          "blue",
+          0
+        ],
+        "before": {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 20.7,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_175617.acmi",
+          "result": "red_win",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\005_SkateGuard_v3_13_0_blue",
+          "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 20.97,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_175620.acmi",
+          "result": "red_win",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_guard\\005_SkateGuard_v3_13_0_blue",
+          "opponent_sha256": "777d106d3a21e9b458a4735b896420883919503a176584220c729f7f24b67f6e"
+        },
+        "change": "unchanged"
+      },
+      {
+        "condition": [
+          "experiments/cr83/offset66proxy/player.py",
+          "red",
+          0
+        ],
+        "before": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.88,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\006_offset66proxy_red\\replays\\2v2_replay_20261129_175637.acmi",
+          "result": "draw",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\006_offset66proxy_red",
+          "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+        },
+        "after": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.3,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\006_offset66proxy_red\\replays\\2v2_replay_20261129_175640.acmi",
+          "result": "draw",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_guard\\006_offset66proxy_red",
+          "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+        },
+        "change": "unchanged"
+      },
+      {
+        "condition": [
+          "experiments/cr83/offset66proxy/player.py",
+          "blue",
+          0
+        ],
+        "before": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 23.05,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_175658.acmi",
+          "result": "draw",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_reference\\007_offset66proxy_blue",
+          "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+        },
+        "after": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 24.23,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_175703.acmi",
+          "result": "draw",
+          "local_match_id": "experiments\\20261129_175421_cr81branch_guard\\007_offset66proxy_blue",
+          "opponent_sha256": "45bcd21e91b8d6853a127d9379aae4c9997cc0b89dbdb810cf02fa34d97f38ec"
+        },
+        "change": "unchanged"
+      }
+    ]
+  },
+  "trials": [
+    {
+      "path": "experiments\\20261129_175421_cr81branch_economy",
+      "complete": true,
+      "counts": {
+        "win": 1,
+        "draw": 3,
+        "loss": 4,
+        "error": 0
+      },
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 25.34,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175431.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 18.94,
+          "red_remaining": 0,
+          "blue_remaining": 1,
+          "steps": 647,
+          "sim_time": 648.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_175451.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.42,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_175511.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.38,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_175532.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 20.61,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_175553.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 22.16,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_175615.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.8,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\006_offset66proxy_red\\replays\\2v2_replay_20261129_175637.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.84,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_economy\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_175657.acmi",
+          "result": "draw"
+        }
+      ]
+    },
+    {
+      "path": "experiments\\20261129_175421_cr81branch_guard",
+      "complete": true,
+      "counts": {
+        "win": 0,
+        "draw": 4,
+        "loss": 4,
+        "error": 0
+      },
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 27.28,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175432.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.03,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_175454.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.23,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_175516.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.7,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_175537.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.64,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_175558.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 20.97,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_175620.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.3,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\006_offset66proxy_red\\replays\\2v2_replay_20261129_175640.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 24.23,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_guard\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_175703.acmi",
+          "result": "draw"
+        }
+      ]
+    },
+    {
+      "path": "experiments\\20261129_175421_cr81branch_reference",
+      "complete": true,
+      "counts": {
+        "win": 0,
+        "draw": 4,
+        "loss": 4,
+        "error": 0
+      },
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 26.2,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175431.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.92,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_175452.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 20.14,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_175513.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.33,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_175534.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 22.27,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_175555.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 20.7,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_175617.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.88,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\006_offset66proxy_red\\replays\\2v2_replay_20261129_175637.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 23.05,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175421_cr81branch_reference\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_175658.acmi",
+          "result": "draw"
+        }
+      ]
+    },
+    {
+      "path": "experiments\\20261129_175723_cr81branch_economy_holdout",
+      "complete": true,
+      "counts": {
+        "win": 7,
+        "draw": 8,
+        "loss": 1,
+        "error": 0
+      },
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.31,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\000_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_175730.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.17,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\001_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_175750.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.91,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\002_baitproxy84_red\\replays\\2v2_replay_20261129_175814.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 20.02,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\003_baitproxy84_blue\\replays\\2v2_replay_20261129_175834.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.56,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_175854.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.22,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_175915.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 10.91,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 236,
+          "sim_time": 237.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\006_grind_red\\replays\\2v2_replay_20261129_175936.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.88,
+          "red_remaining": 0,
+          "blue_remaining": 1,
+          "steps": 235,
+          "sim_time": 236.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_175946.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 24.38,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_175959.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 21.55,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 685,
+          "sim_time": 686.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180022.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 16.19,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 327,
+          "sim_time": 328.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180045.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 15.7,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 391,
+          "sim_time": 392.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180101.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "demo",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.98,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 233,
+          "sim_time": 234.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180117.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "demo",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.0,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 234,
+          "sim_time": 235.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180128.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.88,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180140.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.52,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_economy_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180203.acmi",
+          "result": "draw"
+        }
+      ]
+    },
+    {
+      "path": "experiments\\20261129_175723_cr81branch_reference_holdout",
+      "complete": true,
+      "counts": {
+        "win": 9,
+        "draw": 6,
+        "loss": 1,
+        "error": 0
+      },
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.42,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\000_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_175730.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.81,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\001_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_175750.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 23.45,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\002_baitproxy84_red\\replays\\2v2_replay_20261129_175813.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 15.88,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 498,
+          "sim_time": 499.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\003_baitproxy84_blue\\replays\\2v2_replay_20261129_175835.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 21.64,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_175851.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.56,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_175914.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.05,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 269,
+          "sim_time": 270.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\006_grind_red\\replays\\2v2_replay_20261129_175933.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 12.38,
+          "red_remaining": 0,
+          "blue_remaining": 1,
+          "steps": 270,
+          "sim_time": 271.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_175945.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 16.97,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 463,
+          "sim_time": 464.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_175957.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 16.73,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 466,
+          "sim_time": 467.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180014.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 14.61,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 327,
+          "sim_time": 328.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180032.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 17.12,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 391,
+          "sim_time": 392.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180047.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "demo",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.03,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 237,
+          "sim_time": 238.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180102.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "demo",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.06,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 237,
+          "sim_time": 238.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180114.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 23.12,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180126.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.8,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175723_cr81branch_reference_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180148.acmi",
+          "result": "draw"
+        }
+      ]
+    },
+    {
+      "path": "experiments\\20261129_175948_cr81branch_learning",
+      "complete": true,
+      "counts": {
+        "win": 1,
+        "draw": 7,
+        "loss": 0,
+        "error": 0
+      },
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 23.34,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_175954.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.89,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_180017.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 24.59,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 696,
+          "sim_time": 697.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_180039.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.42,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_180103.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.81,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 696,
+          "sim_time": 697.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_180125.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.97,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_180145.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.17,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\006_offset66proxy_red\\replays\\2v2_replay_20261129_180207.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.66,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_180228.acmi",
+          "result": "draw"
+        }
+      ]
+    },
+    {
+      "path": "experiments\\20261129_175948_cr81branch_learning_holdout",
+      "complete": true,
+      "counts": {
+        "win": 8,
+        "draw": 7,
+        "loss": 1,
+        "error": 0
+      },
+      "matches": [
+        {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 16.02,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 432,
+          "sim_time": 433.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\000_baitproxy84_red\\replays\\2v2_replay_20261129_175953.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 23.38,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\001_baitproxy84_blue\\replays\\2v2_replay_20261129_180011.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 25.56,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\002_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_180033.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 24.2,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\003_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_180059.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.53,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_180123.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.42,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_180146.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 10.09,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 236,
+          "sim_time": 237.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\006_grind_red\\replays\\2v2_replay_20261129_180207.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 10.14,
+          "red_remaining": 0,
+          "blue_remaining": 1,
+          "steps": 235,
+          "sim_time": 236.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_180217.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.61,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_180228.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 16.56,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 685,
+          "sim_time": 686.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180247.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.48,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 327,
+          "sim_time": 328.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180304.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 13.59,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 391,
+          "sim_time": 392.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180316.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "demo",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 9.91,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 233,
+          "sim_time": 234.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180329.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "demo",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.09,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 234,
+          "sim_time": 235.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180340.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.2,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180350.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.3,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_175948_cr81branch_learning_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180410.acmi",
+          "result": "draw"
+        }
+      ]
+    },
+    {
+      "path": "experiments\\20261129_180313_cr81branch_selective",
+      "complete": true,
+      "counts": {
+        "win": 0,
+        "draw": 8,
+        "loss": 0,
+        "error": 0
+      },
+      "matches": [
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.69,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\000_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261129_180318.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.34,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\001_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261129_180340.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.86,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\002_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261129_180401.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.97,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\003_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261129_180421.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.05,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\004_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261129_180441.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.19,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\005_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261129_180500.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.53,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\006_offset66proxy_red\\replays\\2v2_replay_20261129_180519.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.5,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective\\007_offset66proxy_blue\\replays\\2v2_replay_20261129_180540.acmi",
+          "result": "draw"
+        }
+      ]
+    },
+    {
+      "path": "experiments\\20261129_180313_cr81branch_selective_holdout",
+      "complete": true,
+      "counts": {
+        "win": 10,
+        "draw": 5,
+        "loss": 1,
+        "error": 0
+      },
+      "matches": [
+        {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 15.17,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 432,
+          "sim_time": 433.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\000_baitproxy84_red\\replays\\2v2_replay_20261129_180318.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.11,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\001_baitproxy84_blue\\replays\\2v2_replay_20261129_180334.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.7,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\002_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261129_180355.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.36,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\003_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261129_180415.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 18.66,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\004_cr77_guardian_red\\replays\\2v2_replay_20261129_180436.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.16,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\005_cr77_guardian_blue\\replays\\2v2_replay_20261129_180455.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "grind",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 9.73,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 236,
+          "sim_time": 237.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\006_grind_red\\replays\\2v2_replay_20261129_180514.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "grind",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 9.5,
+          "red_remaining": 0,
+          "blue_remaining": 1,
+          "steps": 235,
+          "sim_time": 236.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\007_grind_blue\\replays\\2v2_replay_20261129_180524.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 14.88,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 463,
+          "sim_time": 464.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\008_cr77_entry54_red\\replays\\2v2_replay_20261129_180535.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 14.97,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 466,
+          "sim_time": 467.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\009_cr77_entry54_blue\\replays\\2v2_replay_20261129_180550.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "wall",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.86,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 327,
+          "sim_time": 328.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\010_wall_bt_red\\replays\\2v2_replay_20261129_180604.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "wall",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.42,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 391,
+          "sim_time": 392.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\011_wall_bt_blue\\replays\\2v2_replay_20261129_180615.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "demo",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 8.72,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 233,
+          "sim_time": 234.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\012_bt_demo_red\\replays\\2v2_replay_20261129_180626.acmi",
+          "result": "red_win"
+        },
+        {
+          "opponent": "demo",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 9.88,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 234,
+          "sim_time": 235.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\013_bt_demo_blue\\replays\\2v2_replay_20261129_180636.acmi",
+          "result": "blue_win"
+        },
+        {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 18.36,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\014_long67support55_red\\replays\\2v2_replay_20261129_180645.acmi",
+          "result": "draw"
+        },
+        {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 18.72,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261129_180313_cr81branch_selective_holdout\\015_long67support55_blue\\replays\\2v2_replay_20261129_180704.acmi",
+          "result": "draw"
+        }
+      ]
+    }
+  ],
+  "package": {
+    "path": "dist\\CR8.1_plus_candidate.zip",
+    "bytes": 41040,
+    "sha256": "672e0b37ffbd3093e290e86e36be675abe75d5c7b996cae77a597b349b5fb50e",
+    "crc_ok": true,
+    "python_source_bytes_match": true
+  },
+  "platform_elo": {
+    "baseline_snapshot": 2031.21,
+    "candidate": null
+  },
+  "platform_evidence": {
+    "counts": {
+      "self": 2,
+      "win": 63,
+      "draw": 46,
+      "loss": 25
+    },
+    "side_counts": {
+      "red": {
+        "win": 23,
+        "loss": 8,
+        "draw": 36
+      },
+      "blue": {
+        "win": 40,
+        "draw": 10,
+        "loss": 17
+      }
+    },
+    "downloaded": 136,
+    "independent_trajectories": 60
+  },
+  "limitations": [
+    "Same local scenario, source fingerprints and side; seeds not controlled.",
+    "Candidate selected on these local tests; not independent strength or platform ELO validation.",
+    "Actual CR8.5 and 3.13.0 source included, not reconstructed ranking opponents.",
+    "Platform failure causes cannot be confirmed from replay alone; no Player decision logs."
+  ]
+}

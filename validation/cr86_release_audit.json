@@ -1,0 +1,84 @@
+{
+  "tests": [
+    {
+      "command": "python scripts/test_tempo86.py",
+      "exit_code": 0,
+      "output": "...........................................\n----------------------------------------------------------------------\nRan 43 tests in 0.036s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_agent.py",
+      "exit_code": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.006s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_maneuver_contract.py",
+      "exit_code": 0,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_terminal_rules.py",
+      "exit_code": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_cr83.py CR83Checks.test_confirmation_does_not_double_count_reservation CR83Checks.test_defensive_launch_cannot_change_escape_reference CR83Checks.test_early_defensive_shot_keeps_same_reference CR83Checks.test_failed_request_releases_reservation_after_settlement CR83Checks.test_last_round_can_use_legal_46km_window CR83Checks.test_legal_near_target_not_blocked_by_nominal_lane CR83Checks.test_only_second_ship_offsets_during_opening CR83Checks.test_opening_cannot_override_incoming_defense CR83Checks.test_opening_offset_ends_at_35_seconds CR83Checks.test_own_radar_required_even_with_shared_track CR83Checks.test_pending_mate_request_counts_toward_coverage CR83Checks.test_pending_request_still_blocks_repeat CR83Checks.test_reset_clears_reservations CR83Checks.test_same_frame_two_requests_leave_no_room_for_third CR83Checks.test_short_interval_only_inside_close_envelope CR83Checks.test_single_airborne_missile_does_not_block_second CR83Checks.test_support_uses_actual_missile_target CR83Checks.test_two_confirmed_airborne_missiles_block_third CR83Checks.test_urgent_missile_blocks_defensive_launch",
+      "exit_code": 0,
+      "output": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.013s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_recovery.py RecoveryChecks.test_blocked_assignment_uses_other_valid_radar_target",
+      "exit_code": 0,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_recovery.py RecoveryChecks.test_support_stays_on_own_missile_target",
+      "exit_code": 0,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_recovery.py RecoveryChecks.test_unconfirmed_request_does_not_retarget",
+      "exit_code": 0,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_recovery.py RecoveryChecks.test_reacquired_defensive_reference_is_retained",
+      "exit_code": 0,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n"
+    }
+  ],
+  "executed_checks": 81,
+  "opening_policy_check": "Initial offset still checked; new test verifies release by 34 seconds on both sides",
+  "old_version_expected_tactical_differences": [
+    {
+      "case": "test_aged_support_releases_uncovered_radar_opportunity",
+      "old_version": "3.10.0",
+      "exit_code": 1,
+      "reason": "Intentional tactical behavior change, not proof of old engineering defect",
+      "output": "F\n======================================================================\nFAIL: test_aged_support_releases_uncovered_radar_opportunity (__main__.TempoChecks.test_aged_support_releases_uncovered_radar_opportunity)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_tempo86.py\", line 27, in test_aged_support_releases_uncovered_radar_opportunity\n    self.assertEqual(c.target,'blue_2')\nAssertionError: 'blue_1' != 'blue_2'\n- blue_1\n?      ^\n+ blue_2\n?      ^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "case": "test_opening_detour_releases_before_original_deadline",
+      "old_version": "3.10.0",
+      "exit_code": 1,
+      "reason": "Intentional tactical behavior change, not proof of old engineering defect",
+      "output": "FF\n======================================================================\nFAIL: test_opening_detour_releases_before_original_deadline (__main__.TempoChecks.test_opening_detour_releases_before_original_deadline) (side='red')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_tempo86.py\", line 53, in test_opening_detour_releases_before_original_deadline\n    self.assertEqual(int(f.plan_independent(pid).maneuver),1)\nAssertionError: 2 != 1\n\n======================================================================\nFAIL: test_opening_detour_releases_before_original_deadline (__main__.TempoChecks.test_opening_detour_releases_before_original_deadline) (side='blue')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_tempo86.py\", line 53, in test_opening_detour_releases_before_original_deadline\n    self.assertEqual(int(f.plan_independent(pid).maneuver),1)\nAssertionError: 2 != 1\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=2)\n"
+    }
+  ],
+  "verified_snapshots": [
+    "experiments\\20261129_125237_cr86_balanced\\agent_source",
+    "experiments\\20261129_125237_cr86_balanced_extra\\agent_source"
+  ],
+  "package": {
+    "path": "dist\\CR8.5.zip",
+    "bytes": 41477,
+    "sha256": "83a98596a98d10905b3d4fffb1d5c14f199dadae4b63ac6d0c108c3edab5d3c4",
+    "crc_ok": true,
+    "source_bytes_match": true
+  },
+  "profile": {
+    "steps": 1500,
+    "p99_ms": 0.4453000146895647,
+    "max_ms": 0.9314999915659428,
+    "note": "Synthetic observations, not a platform deadline guarantee"
+  }
+}

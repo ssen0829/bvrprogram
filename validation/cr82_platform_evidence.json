@@ -1,0 +1,5889 @@
+{
+  "records": [
+    {
+      "match_id": 8037,
+      "match_time": "2026-11-28T15:59:11.419254",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "both",
+      "self_play": true,
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": null,
+      "duration_s": 416.0,
+      "elo": {
+        "red_before": 1500.0,
+        "red_after": 1500.0,
+        "blue_before": 1500.0,
+        "blue_after": 1500.0,
+        "red_delta": 0.0,
+        "blue_delta": 0.0
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "13c46820ac65d47649747da7a6d320054975a4dd3a31ae2d5e2244500ff5e9fd",
+          "size": 596035,
+          "downloaded_at": "2026-11-29T00:29:08+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8037/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8037,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 0,
+        "blue_remaining": 0,
+        "red_elo_before": 1500.0,
+        "blue_elo_before": 1500.0,
+        "red_elo_after": 1500.0,
+        "blue_elo_after": 1500.0,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m0/2v2_replay_20261128_235900.acmi",
+        "duration": 416.0,
+        "seed": 1625539023,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T15:59:11.419254"
+      },
+      "retrieved_at": "2026-11-29T00:29:08+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "8caf0b316ee19972c8858a4e22abf3bbfd27e02edcf7a9ffd19406b2338879c8"
+    },
+    {
+      "match_id": 8038,
+      "match_time": "2026-11-28T15:59:17.002995",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "both",
+      "self_play": true,
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": null,
+      "duration_s": 416.0,
+      "elo": {
+        "red_before": 1500.0,
+        "red_after": 1500.0,
+        "blue_before": 1500.0,
+        "blue_after": 1500.0,
+        "red_delta": 0.0,
+        "blue_delta": 0.0
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "65c0f8cb0f1173be44545db52c85da4197410c2393def25605adc4b8386e4427",
+          "size": 596035,
+          "downloaded_at": "2026-11-29T00:29:07+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8038/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8038,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 0,
+        "blue_remaining": 0,
+        "red_elo_before": 1500.0,
+        "blue_elo_before": 1500.0,
+        "red_elo_after": 1500.0,
+        "blue_elo_after": 1500.0,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m1/2v2_replay_20261128_235907.acmi",
+        "duration": 416.0,
+        "seed": 1284166997,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T15:59:17.002995"
+      },
+      "retrieved_at": "2026-11-29T00:29:07+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "8caf0b316ee19972c8858a4e22abf3bbfd27e02edcf7a9ffd19406b2338879c8"
+    },
+    {
+      "match_id": 8039,
+      "match_time": "2026-11-28T15:59:28.628235",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 126,
+          "name": "第一组-ver5.0.6",
+          "team": "第一组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 497.0,
+      "elo": {
+        "red_before": 1500.0,
+        "red_after": 1520.68,
+        "blue_before": 1604.69,
+        "blue_after": 1584.01,
+        "red_delta": 20.68,
+        "blue_delta": -20.68
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "083c5f74865e1328212ddaf4d6f93e6344c529bf5ae624808c0215b849c04ed8",
+          "size": 614633,
+          "downloaded_at": "2026-11-29T00:29:06+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8039/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8039,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 126,
+        "blue_player_name": "第一组-ver5.0.6",
+        "blue_team_name": "第一组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 0,
+        "red_elo_before": 1500.0,
+        "blue_elo_before": 1604.69,
+        "red_elo_after": 1520.68,
+        "blue_elo_after": 1584.01,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m2/2v2_replay_20261128_235912.acmi",
+        "duration": 497.0,
+        "seed": 425047427,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T15:59:28.628235"
+      },
+      "retrieved_at": "2026-11-29T00:29:06+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "655298cf0ff45dff16ae79d3f6ed7aa325f9efc1906fca85550c7e02b1201f58"
+    },
+    {
+      "match_id": 8049,
+      "match_time": "2026-11-28T16:00:50.392473",
+      "players": {
+        "red": {
+          "id": 145,
+          "name": "v9-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "loss",
+      "duration_s": 522.0,
+      "elo": {
+        "red_before": 1366.07,
+        "red_after": 1400.1,
+        "blue_before": 1520.68,
+        "blue_after": 1486.65,
+        "red_delta": 34.03,
+        "blue_delta": -34.03
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "217d5bc26691a55205c4a90ff9cba56076f848183ddb619c78f449b762225b22",
+          "size": 713431,
+          "downloaded_at": "2026-11-29T00:29:06+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8049/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8049,
+        "evaluation_id": 2613,
+        "red_player_id": 145,
+        "red_player_name": "v9-Player",
+        "red_team_name": "第四组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1366.07,
+        "blue_elo_before": 1520.68,
+        "red_elo_after": 1400.1,
+        "blue_elo_after": 1486.65,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m3/2v2_replay_20261129_000036.acmi",
+        "duration": 522.0,
+        "seed": 150373130,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:00:50.392473"
+      },
+      "retrieved_at": "2026-11-29T00:29:06+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "2de86df17ea487f8744080083b6b105e7ddd7e97aed50a13db30efaed1798230"
+    },
+    {
+      "match_id": 8050,
+      "match_time": "2026-11-28T16:00:53.656894",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 145,
+          "name": "v9-Player",
+          "team": "第四组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 557.0,
+      "elo": {
+        "red_before": 1486.65,
+        "red_after": 1504.79,
+        "blue_before": 1400.1,
+        "blue_after": 1381.96,
+        "red_delta": 18.14,
+        "blue_delta": -18.14
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "5fba650faa2dcd1e5ce0c16a560a41e63b7c5c2168eb295564da01577897d116",
+          "size": 793099,
+          "downloaded_at": "2026-11-29T00:29:05+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8050/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8050,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 145,
+        "blue_player_name": "v9-Player",
+        "blue_team_name": "第四组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1486.65,
+        "blue_elo_before": 1400.1,
+        "red_elo_after": 1504.79,
+        "blue_elo_after": 1381.96,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m4/2v2_replay_20261129_000038.acmi",
+        "duration": 557.0,
+        "seed": 330621214,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:00:53.656894"
+      },
+      "retrieved_at": "2026-11-29T00:29:05+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "04ca0800cea0ffae382ad789fd09a42d8f821f2364810054dd347dda21945f8b"
+    },
+    {
+      "match_id": 8051,
+      "match_time": "2026-11-28T16:00:56.999921",
+      "players": {
+        "red": {
+          "id": 153,
+          "name": "v8finetune",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1481.14,
+        "red_after": 1481.68,
+        "blue_before": 1504.79,
+        "blue_after": 1504.25,
+        "red_delta": 0.54,
+        "blue_delta": -0.54
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "f6e60b569209e6f78a17c7584b2649b19872c7223b432e83fb173388c9e60f3a",
+          "size": 896704,
+          "downloaded_at": "2026-11-29T00:29:03+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8051/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8051,
+        "evaluation_id": 2613,
+        "red_player_id": 153,
+        "red_player_name": "v8finetune",
+        "red_team_name": "第六组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 1481.14,
+        "blue_elo_before": 1504.79,
+        "red_elo_after": 1481.68,
+        "blue_elo_after": 1504.25,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m5/2v2_replay_20261129_000040.acmi",
+        "duration": 721.0,
+        "seed": 2121679441,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:00:56.999921"
+      },
+      "retrieved_at": "2026-11-29T00:29:03+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "8e1172721412221119ab48b37f030c696045953fea815323a9dd136654158898"
+    },
+    {
+      "match_id": 8064,
+      "match_time": "2026-11-28T16:02:41.033755",
+      "players": {
+        "red": {
+          "id": 160,
+          "name": "v8.18.1",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 612.0,
+      "elo": {
+        "red_before": 1439.27,
+        "red_after": 1419.71,
+        "blue_before": 1504.25,
+        "blue_after": 1523.81,
+        "red_delta": -19.56,
+        "blue_delta": 19.56
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "20195040b02df54da37bbf94d7a03ccb40b28ca7999fd181a1a42ac6ae97c166",
+          "size": 834311,
+          "downloaded_at": "2026-11-29T00:29:02+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8064/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8064,
+        "evaluation_id": 2613,
+        "red_player_id": 160,
+        "red_player_name": "v8.18.1",
+        "red_team_name": "第六组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1439.27,
+        "blue_elo_before": 1504.25,
+        "red_elo_after": 1419.71,
+        "blue_elo_after": 1523.81,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m7/2v2_replay_20261129_000224.acmi",
+        "duration": 612.0,
+        "seed": 1643163645,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:02:41.033755"
+      },
+      "retrieved_at": "2026-11-29T00:29:02+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "dd6a281485c1b9ba366566b18519f7a8ff38f020691d92d3e4163f707546717f"
+    },
+    {
+      "match_id": 8065,
+      "match_time": "2026-11-28T16:02:42.603249",
+      "players": {
+        "red": {
+          "id": 126,
+          "name": "第一组-ver5.0.6",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 490.0,
+      "elo": {
+        "red_before": 1584.01,
+        "red_after": 1597.27,
+        "blue_before": 1523.81,
+        "blue_after": 1510.55,
+        "red_delta": 13.26,
+        "blue_delta": -13.26
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "37e995af148627f28f2b455b3972911aae222654bb0bf0a72cc7eb03608d3aca",
+          "size": 659602,
+          "downloaded_at": "2026-11-29T00:29:01+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8065/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8065,
+        "evaluation_id": 2613,
+        "red_player_id": 126,
+        "red_player_name": "第一组-ver5.0.6",
+        "red_team_name": "第一组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 0,
+        "red_elo_before": 1584.01,
+        "blue_elo_before": 1523.81,
+        "red_elo_after": 1597.27,
+        "blue_elo_after": 1510.55,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m6/2v2_replay_20261129_000225.acmi",
+        "duration": 490.0,
+        "seed": 1436296732,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:02:42.603249"
+      },
+      "retrieved_at": "2026-11-29T00:29:01+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "fd3031916b9f53396a2c7781d3a934fbec071cbd3fab7d393031531ea84c1d38"
+    },
+    {
+      "match_id": 8066,
+      "match_time": "2026-11-28T16:02:44.062830",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 153,
+          "name": "v8finetune",
+          "team": "第六组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1510.55,
+        "red_after": 1509.89,
+        "blue_before": 1481.68,
+        "blue_after": 1482.34,
+        "red_delta": -0.66,
+        "blue_delta": 0.66
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "cce1c915aea3cb9b527658cb53f620926b699b25a53708348e4cebfa78b1b076",
+          "size": 902245,
+          "downloaded_at": "2026-11-29T00:29:00+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8066/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8066,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 153,
+        "blue_player_name": "v8finetune",
+        "blue_team_name": "第六组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 1510.55,
+        "blue_elo_before": 1481.68,
+        "red_elo_after": 1509.89,
+        "blue_elo_after": 1482.34,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m8/2v2_replay_20261129_000225.acmi",
+        "duration": 721.0,
+        "seed": 1614710656,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:02:44.062830"
+      },
+      "retrieved_at": "2026-11-29T00:29:00+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "8517d9e1cc0f089daaf6fa5e49be2720607d6038e393a0f03fbd010acebe658d"
+    },
+    {
+      "match_id": 8079,
+      "match_time": "2026-11-28T16:04:19.533901",
+      "players": {
+        "red": {
+          "id": 148,
+          "name": "v11-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 570.0,
+      "elo": {
+        "red_before": 1584.62,
+        "red_after": 1555.54,
+        "blue_before": 1509.89,
+        "blue_after": 1538.97,
+        "red_delta": -29.08,
+        "blue_delta": 29.08
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "5c89ae365eb9f40c7f7f9c1c9710c0ce168b8cc6fccf1d5cc105cba4262846ae",
+          "size": 799547,
+          "downloaded_at": "2026-11-29T00:28:59+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8079/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8079,
+        "evaluation_id": 2613,
+        "red_player_id": 148,
+        "red_player_name": "v11-Player",
+        "red_team_name": "第四组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1584.62,
+        "blue_elo_before": 1509.89,
+        "red_elo_after": 1555.54,
+        "blue_elo_after": 1538.97,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m9/2v2_replay_20261129_000404.acmi",
+        "duration": 570.0,
+        "seed": 2070632923,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:04:19.533901"
+      },
+      "retrieved_at": "2026-11-29T00:28:59+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "a4f23d32359e5bb48cb7012729b7da3555694d3b5e9806f38f4436dd77452724"
+    },
+    {
+      "match_id": 8080,
+      "match_time": "2026-11-28T16:04:21.649928",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 149,
+          "name": "v12-Player",
+          "team": "第四组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1538.97,
+        "red_after": 1551.28,
+        "blue_before": 1457.47,
+        "blue_after": 1445.16,
+        "red_delta": 12.31,
+        "blue_delta": -12.31
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "cb93609e96ad3a7d75a5c2eaabc032930aabb4ff57dd56b4ca3c9bbec4aca88a",
+          "size": 1010143,
+          "downloaded_at": "2026-11-29T00:28:57+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8080/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8080,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 149,
+        "blue_player_name": "v12-Player",
+        "blue_team_name": "第四组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "red_elo_before": 1538.97,
+        "blue_elo_before": 1457.47,
+        "red_elo_after": 1551.28,
+        "blue_elo_after": 1445.16,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m10/2v2_replay_20261129_000402.acmi",
+        "duration": 721.0,
+        "seed": 628087855,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:04:21.649928"
+      },
+      "retrieved_at": "2026-11-29T00:28:57+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "f6382a04f3426990d34714b58c760fdd9baafce6fb462ec729778c8f2445f04a"
+    },
+    {
+      "match_id": 8081,
+      "match_time": "2026-11-28T16:04:28.542159",
+      "players": {
+        "red": {
+          "id": 165,
+          "name": "v14.1",
+          "team": "第七组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 646.0,
+      "elo": {
+        "red_before": 1302.94,
+        "red_after": 1293.67,
+        "blue_before": 1551.28,
+        "blue_after": 1560.55,
+        "red_delta": -9.27,
+        "blue_delta": 9.27
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "a71dd8b00c5a2f26ab20bfaa41ffab8b42892e5b670239f8b1b01b93ed9b2f34",
+          "size": 928282,
+          "downloaded_at": "2026-11-29T00:28:56+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8081/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8081,
+        "evaluation_id": 2613,
+        "red_player_id": 165,
+        "red_player_name": "v14.1",
+        "red_team_name": "第七组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1302.94,
+        "blue_elo_before": 1551.28,
+        "red_elo_after": 1293.67,
+        "blue_elo_after": 1560.55,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m11/2v2_replay_20261129_000410.acmi",
+        "duration": 646.0,
+        "seed": 1623036292,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:04:28.542159"
+      },
+      "retrieved_at": "2026-11-29T00:28:56+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "e7182a6b990a99e52574d24b5dabe7b4c5eeecb8eb0683c1e25ecba2d4ec151f"
+    },
+    {
+      "match_id": 8089,
+      "match_time": "2026-11-28T16:05:20.968077",
+      "players": {
+        "red": {
+          "id": 168,
+          "name": "v14.2",
+          "team": "第七组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 637.0,
+      "elo": {
+        "red_before": 1410.44,
+        "red_after": 1396.21,
+        "blue_before": 1560.55,
+        "blue_after": 1574.78,
+        "red_delta": -14.23,
+        "blue_delta": 14.23
+      },
+      "logs": {
+        "evaluation_id": 2614,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "da9275cb5dc92d927622a741ae845eb0607f182966bce372317036c138bbb41d",
+          "size": 878595,
+          "downloaded_at": "2026-11-29T00:28:55+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8089/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2614/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8089,
+        "evaluation_id": 2614,
+        "red_player_id": 168,
+        "red_player_name": "v14.2",
+        "red_team_name": "第七组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1410.44,
+        "blue_elo_before": 1560.55,
+        "red_elo_after": 1396.21,
+        "blue_elo_after": 1574.78,
+        "replay_path": "/opt/bvr_elo/data/replays/e2614-m11/2v2_replay_20261129_000501.acmi",
+        "duration": 637.0,
+        "seed": 1581966111,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:05:20.968077"
+      },
+      "retrieved_at": "2026-11-29T00:28:55+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "beaa68cac322c72be52e6ef8dc9ff6ac98d8b2491c6dc2c7cc889ec8536c85bd"
+    },
+    {
+      "match_id": 8094,
+      "match_time": "2026-11-28T16:06:00.592864",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 151,
+          "name": "airprofly-v3.26",
+          "team": "第三组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 693.0,
+      "elo": {
+        "red_before": 1574.78,
+        "red_after": 1599.69,
+        "blue_before": 1588.02,
+        "blue_after": 1563.11,
+        "red_delta": 24.91,
+        "blue_delta": -24.91
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "a222b7625368619e59a3b286dc9f4718abc0c34f43eb86d6f9b881ed02284590",
+          "size": 895814,
+          "downloaded_at": "2026-11-29T00:28:54+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8094/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8094,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 151,
+        "blue_player_name": "airprofly-v3.26",
+        "blue_team_name": "第三组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1574.78,
+        "blue_elo_before": 1588.02,
+        "red_elo_after": 1599.69,
+        "blue_elo_after": 1563.11,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m12/2v2_replay_20261129_000544.acmi",
+        "duration": 693.0,
+        "seed": 640675324,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:06:00.592864"
+      },
+      "retrieved_at": "2026-11-29T00:28:54+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "a54287c5a4d76782e91707796c113dcee64a315345dee052481ee9307b30e8bf"
+    },
+    {
+      "match_id": 8095,
+      "match_time": "2026-11-28T16:06:03.683337",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 157,
+          "name": "airprofly-v3.27",
+          "team": "第三组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1599.69,
+        "red_after": 1616.26,
+        "blue_before": 1612.17,
+        "blue_after": 1595.6,
+        "red_delta": 16.57,
+        "blue_delta": -16.57
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "9df7577e46ee960e2bfa82b848a9d5747a4123f2ae05505dbf1255fe266cb2b3",
+          "size": 936758,
+          "downloaded_at": "2026-11-29T00:28:53+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8095/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8095,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 157,
+        "blue_player_name": "airprofly-v3.27",
+        "blue_team_name": "第三组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "red_elo_before": 1599.69,
+        "blue_elo_before": 1612.17,
+        "red_elo_after": 1616.26,
+        "blue_elo_after": 1595.6,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m13/2v2_replay_20261129_000546.acmi",
+        "duration": 721.0,
+        "seed": 1054605523,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:06:03.683337"
+      },
+      "retrieved_at": "2026-11-29T00:28:53+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "1d907026ede72aac2dc0d55e27b872796dd9ac900f319f9bcf768993cfec9608"
+    },
+    {
+      "match_id": 8096,
+      "match_time": "2026-11-28T16:06:07.033769",
+      "players": {
+        "red": {
+          "id": 161,
+          "name": "v8.18.2",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 497.0,
+      "elo": {
+        "red_before": 1299.61,
+        "red_after": 1292.93,
+        "blue_before": 1616.26,
+        "blue_after": 1622.94,
+        "red_delta": -6.68,
+        "blue_delta": 6.68
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "90186188116411501b4b3479402c90f58b826bf61e6039e2e9a0f1ed14f58e7c",
+          "size": 687853,
+          "downloaded_at": "2026-11-29T00:28:51+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8096/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8096,
+        "evaluation_id": 2613,
+        "red_player_id": 161,
+        "red_player_name": "v8.18.2",
+        "red_team_name": "第六组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1299.61,
+        "blue_elo_before": 1616.26,
+        "red_elo_after": 1292.93,
+        "blue_elo_after": 1622.94,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m14/2v2_replay_20261129_000555.acmi",
+        "duration": 497.0,
+        "seed": 2063402632,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:06:07.033769"
+      },
+      "retrieved_at": "2026-11-29T00:28:51+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "d15f537cbb8d73f333c4439ee6963e990534b90c1c6ea12ced4408cea9d628cf"
+    },
+    {
+      "match_id": 8097,
+      "match_time": "2026-11-28T16:06:12.686584",
+      "players": {
+        "red": {
+          "id": 169,
+          "name": "v15-Player",
+          "team": "第七组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 325.0,
+      "elo": {
+        "red_before": 1441.26,
+        "red_after": 1428.78,
+        "blue_before": 1622.94,
+        "blue_after": 1635.42,
+        "red_delta": -12.48,
+        "blue_delta": 12.48
+      },
+      "logs": {
+        "evaluation_id": 2615,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "2ff2f746ccc1f22cae193e32acc7f7d62f7e609ec0c90db44cdc6cbdffc8202b",
+          "size": 420308,
+          "downloaded_at": "2026-11-29T00:28:50+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8097/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2615/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8097,
+        "evaluation_id": 2615,
+        "red_player_id": 169,
+        "red_player_name": "v15-Player",
+        "red_team_name": "第七组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1441.26,
+        "blue_elo_before": 1622.94,
+        "red_elo_after": 1428.78,
+        "blue_elo_after": 1635.42,
+        "replay_path": "/opt/bvr_elo/data/replays/e2615-m9/2v2_replay_20261129_000605.acmi",
+        "duration": 325.0,
+        "seed": 620754825,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:06:12.686584"
+      },
+      "retrieved_at": "2026-11-29T00:28:50+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "4ea5696834983ceebb33de59ac47fe7615caf53e3e015b5098c36beab50a4dc0"
+    },
+    {
+      "match_id": 8109,
+      "match_time": "2026-11-28T16:07:33.731572",
+      "players": {
+        "red": {
+          "id": 149,
+          "name": "v12-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1444.34,
+        "red_after": 1436.35,
+        "blue_before": 1635.42,
+        "blue_after": 1643.41,
+        "red_delta": -7.99,
+        "blue_delta": 7.99
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "29a6ad17a67f23c70aa36f3a12416ba4f2939901399bd8875dbd8eb730bb5418",
+          "size": 882823,
+          "downloaded_at": "2026-11-29T00:28:49+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8109/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8109,
+        "evaluation_id": 2613,
+        "red_player_id": 149,
+        "red_player_name": "v12-Player",
+        "red_team_name": "第四组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1444.34,
+        "blue_elo_before": 1635.42,
+        "red_elo_after": 1436.35,
+        "blue_elo_after": 1643.41,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m15/2v2_replay_20261129_000715.acmi",
+        "duration": 721.0,
+        "seed": 1154198471,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:07:33.731572"
+      },
+      "retrieved_at": "2026-11-29T00:28:49+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "86afb44ed6c255b17ed6cf92483e48a6f07bf0fdb7ce9e8473b0313cabe1d1e3"
+    },
+    {
+      "match_id": 8110,
+      "match_time": "2026-11-28T16:07:34.152302",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 156,
+          "name": "v15-Player",
+          "team": "第四组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 553.0,
+      "elo": {
+        "red_before": 1643.41,
+        "red_after": 1667.43,
+        "blue_before": 1643.72,
+        "blue_after": 1619.7,
+        "red_delta": 24.02,
+        "blue_delta": -24.02
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7c1dbb7ef8698b3de2b4707d5dbc5610d8e0fb2ddde14c1bd01d8e0baeae8d40",
+          "size": 761661,
+          "downloaded_at": "2026-11-29T00:28:48+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8110/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8110,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 156,
+        "blue_player_name": "v15-Player",
+        "blue_team_name": "第四组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1643.41,
+        "blue_elo_before": 1643.72,
+        "red_elo_after": 1667.43,
+        "blue_elo_after": 1619.7,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m16/2v2_replay_20261129_000720.acmi",
+        "duration": 553.0,
+        "seed": 1436975502,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:07:34.152302"
+      },
+      "retrieved_at": "2026-11-29T00:28:48+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "b275c24ccfc826e1595ac46009b94cffe032d9851a6f1406da3f49b740af9ff9"
+    },
+    {
+      "match_id": 8111,
+      "match_time": "2026-11-28T16:07:40.554216",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 160,
+          "name": "v8.18.1",
+          "team": "第六组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 371.0,
+      "elo": {
+        "red_before": 1667.43,
+        "red_after": 1675.78,
+        "blue_before": 1396.8,
+        "blue_after": 1388.45,
+        "red_delta": 8.35,
+        "blue_delta": -8.35
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "37df17e1a98791ee6f3cea3527874d76440a47d2c1d86e9674ca9ff507c40fd7",
+          "size": 555783,
+          "downloaded_at": "2026-11-29T00:28:47+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8111/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8111,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 160,
+        "blue_player_name": "v8.18.1",
+        "blue_team_name": "第六组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1667.43,
+        "blue_elo_before": 1396.8,
+        "red_elo_after": 1675.78,
+        "blue_elo_after": 1388.45,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m17/2v2_replay_20261129_000732.acmi",
+        "duration": 371.0,
+        "seed": 89612631,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:07:40.554216"
+      },
+      "retrieved_at": "2026-11-29T00:28:47+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "8f2134179044f689071d95c6e0d95b6912a5226354650a06c5d25c6c96716d16"
+    },
+    {
+      "match_id": 8124,
+      "match_time": "2026-11-28T16:09:04.130215",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 155,
+          "name": "v14-Player",
+          "team": "第四组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 0
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 459.0,
+      "elo": {
+        "red_before": 1675.78,
+        "red_after": 1670.88,
+        "blue_before": 1427.87,
+        "blue_after": 1432.77,
+        "red_delta": -4.9,
+        "blue_delta": 4.9
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "c519bbdb3676dfc0069f370bfa24dbb6369ca5da3231c0a35fc1041a4f8a48ee",
+          "size": 657995,
+          "downloaded_at": "2026-11-29T00:28:46+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8124/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8124,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 155,
+        "blue_player_name": "v14-Player",
+        "blue_team_name": "第四组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 0,
+        "blue_remaining": 0,
+        "red_elo_before": 1675.78,
+        "blue_elo_before": 1427.87,
+        "red_elo_after": 1670.88,
+        "blue_elo_after": 1432.77,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m18/2v2_replay_20261129_000850.acmi",
+        "duration": 459.0,
+        "seed": 1772619573,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:09:04.130215"
+      },
+      "retrieved_at": "2026-11-29T00:28:46+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "ffcda606448ed5462f3ddfdfef6708ad2b0f1bcf21635fdfc14d2a6398805598"
+    },
+    {
+      "match_id": 8125,
+      "match_time": "2026-11-28T16:09:05.099971",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 148,
+          "name": "v11-Player",
+          "team": "第四组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 498.0,
+      "elo": {
+        "red_before": 1670.88,
+        "red_after": 1681.76,
+        "blue_before": 1555.54,
+        "blue_after": 1544.66,
+        "red_delta": 10.88,
+        "blue_delta": -10.88
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "3f1407353f02e70d4ae47cc31f2469eba0ea971556a6ec8f75aaba8ff8cadf8c",
+          "size": 743226,
+          "downloaded_at": "2026-11-29T00:28:45+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8125/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8125,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 148,
+        "blue_player_name": "v11-Player",
+        "blue_team_name": "第四组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 0,
+        "red_elo_before": 1670.88,
+        "blue_elo_before": 1555.54,
+        "red_elo_after": 1681.76,
+        "blue_elo_after": 1544.66,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m19/2v2_replay_20261129_000851.acmi",
+        "duration": 498.0,
+        "seed": 794959707,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:09:05.099971"
+      },
+      "retrieved_at": "2026-11-29T00:28:45+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "cdee5c135ec1cf670abd32192666f5f6dd62e6bad1a2e7a9e73dfbd029e41e50"
+    },
+    {
+      "match_id": 8128,
+      "match_time": "2026-11-28T16:09:21.073616",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 150,
+          "name": "第一组-ver6.0.1",
+          "team": "第一组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1681.76,
+        "red_after": 1679.0,
+        "blue_before": 1556.89,
+        "blue_after": 1559.65,
+        "red_delta": -2.76,
+        "blue_delta": 2.76
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "a1c923b1152adc0e25e9bd47bd0d6bf63a24994cc74f4e71ca2dd08fd74096d5",
+          "size": 1083131,
+          "downloaded_at": "2026-11-29T00:28:44+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8128/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8128,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 150,
+        "blue_player_name": "第一组-ver6.0.1",
+        "blue_team_name": "第一组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1681.76,
+        "blue_elo_before": 1556.89,
+        "red_elo_after": 1679.0,
+        "blue_elo_after": 1559.65,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m20/2v2_replay_20261129_000904.acmi",
+        "duration": 721.0,
+        "seed": 1302733193,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:09:21.073616"
+      },
+      "retrieved_at": "2026-11-29T00:28:44+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "811e7241c71002509a4cacdf0abe5732f57a844dbbfc29d046bdd553deb73a28"
+    },
+    {
+      "match_id": 8139,
+      "match_time": "2026-11-28T16:10:38.542615",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 161,
+          "name": "v8.18.2",
+          "team": "第六组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 505.0,
+      "elo": {
+        "red_before": 1679.0,
+        "red_after": 1684.04,
+        "blue_before": 1306.69,
+        "blue_after": 1301.65,
+        "red_delta": 5.04,
+        "blue_delta": -5.04
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "52e75234f6eb2a01e8796a59b9a501d3c587f3a8094cfbe48eacac991140358e",
+          "size": 701483,
+          "downloaded_at": "2026-11-29T00:28:42+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8139/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8139,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 161,
+        "blue_player_name": "v8.18.2",
+        "blue_team_name": "第六组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1679.0,
+        "blue_elo_before": 1306.69,
+        "red_elo_after": 1684.04,
+        "blue_elo_after": 1301.65,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m21/2v2_replay_20261129_001025.acmi",
+        "duration": 505.0,
+        "seed": 243425169,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:10:38.542615"
+      },
+      "retrieved_at": "2026-11-29T00:28:42+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "fc0a72ff9d29c904be448ea392e7a1f4cf15b5d375440f9f0e74f0f5cccc5c6c"
+    },
+    {
+      "match_id": 8140,
+      "match_time": "2026-11-28T16:10:45.003849",
+      "players": {
+        "red": {
+          "id": 157,
+          "name": "airprofly-v3.27",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 620.0,
+      "elo": {
+        "red_before": 1623.37,
+        "red_after": 1603.52,
+        "blue_before": 1684.04,
+        "blue_after": 1703.89,
+        "red_delta": -19.85,
+        "blue_delta": 19.85
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "f855e01db60a6db479fcc7f82eb26182a65a4173fbbeee8f9700ca3997fc588a",
+          "size": 811571,
+          "downloaded_at": "2026-11-29T00:28:41+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8140/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8140,
+        "evaluation_id": 2613,
+        "red_player_id": 157,
+        "red_player_name": "airprofly-v3.27",
+        "red_team_name": "第三组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1623.37,
+        "blue_elo_before": 1684.04,
+        "red_elo_after": 1603.52,
+        "blue_elo_after": 1703.89,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m22/2v2_replay_20261129_001032.acmi",
+        "duration": 620.0,
+        "seed": 2008652065,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:10:45.003849"
+      },
+      "retrieved_at": "2026-11-29T00:28:41+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "5e4b1c6997fe20c91e683f6fe715e3e3b7a835795ed6a460696458daace94daf"
+    },
+    {
+      "match_id": 8144,
+      "match_time": "2026-11-28T16:11:03.617136",
+      "players": {
+        "red": {
+          "id": 152,
+          "name": "v13-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 554.0,
+      "elo": {
+        "red_before": 1521.16,
+        "red_after": 1512.88,
+        "blue_before": 1703.89,
+        "blue_after": 1712.17,
+        "red_delta": -8.28,
+        "blue_delta": 8.28
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "3f448237363189cd5dff7075134365ee74b73aaf68b949860c84e818126e7ed1",
+          "size": 840822,
+          "downloaded_at": "2026-11-29T00:28:40+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8144/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8144,
+        "evaluation_id": 2613,
+        "red_player_id": 152,
+        "red_player_name": "v13-Player",
+        "red_team_name": "第四组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 0,
+        "blue_remaining": 1,
+        "red_elo_before": 1521.16,
+        "blue_elo_before": 1703.89,
+        "red_elo_after": 1512.88,
+        "blue_elo_after": 1712.17,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m23/2v2_replay_20261129_001049.acmi",
+        "duration": 554.0,
+        "seed": 929269375,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:11:03.617136"
+      },
+      "retrieved_at": "2026-11-29T00:28:40+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "687fc6fc54fcb25e9587d14f9b9072b18e8f25a826fbc97011b8374889b018e1"
+    },
+    {
+      "match_id": 8153,
+      "match_time": "2026-11-28T16:12:26.085711",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 92,
+          "name": "v21-Player",
+          "team": "第三组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1712.17,
+        "red_after": 1710.52,
+        "blue_before": 1639.61,
+        "blue_after": 1641.26,
+        "red_delta": -1.65,
+        "blue_delta": 1.65
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "75773da0dae0a9fad0a54de60a298dd6fed8baf73369d4551bfb80c41a3ff1ac",
+          "size": 1095852,
+          "downloaded_at": "2026-11-29T00:28:39+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8153/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8153,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 92,
+        "blue_player_name": "v21-Player",
+        "blue_team_name": "第三组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1712.17,
+        "blue_elo_before": 1639.61,
+        "red_elo_after": 1710.52,
+        "blue_elo_after": 1641.26,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m24/2v2_replay_20261129_001205.acmi",
+        "duration": 721.0,
+        "seed": 572211861,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:12:26.085711"
+      },
+      "retrieved_at": "2026-11-29T00:28:39+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "acf39b802c160e66d189daf256bc130b8259db14f41866ad35b9378d6f678484"
+    },
+    {
+      "match_id": 8155,
+      "match_time": "2026-11-28T16:12:33.386793",
+      "players": {
+        "red": {
+          "id": 109,
+          "name": "第一组-ver4.3142.1",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1625.2,
+        "red_after": 1627.13,
+        "blue_before": 1710.52,
+        "blue_after": 1708.59,
+        "red_delta": 1.93,
+        "blue_delta": -1.93
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "22fb0ffe7acb17bd488875822e350373c179a58ff677925b0203f4ad64431189",
+          "size": 1077687,
+          "downloaded_at": "2026-11-29T00:28:37+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8155/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8155,
+        "evaluation_id": 2613,
+        "red_player_id": 109,
+        "red_player_name": "第一组-ver4.3142.1",
+        "red_team_name": "第一组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1625.2,
+        "blue_elo_before": 1710.52,
+        "red_elo_after": 1627.13,
+        "blue_elo_after": 1708.59,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m25/2v2_replay_20261129_001214.acmi",
+        "duration": 721.0,
+        "seed": 71149789,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:12:33.386793"
+      },
+      "retrieved_at": "2026-11-29T00:28:37+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "38f77eb528aecefbd0edb3d18675ac4cbdba8811525f1fb3d58ce8c32d3fbbc4"
+    },
+    {
+      "match_id": 8160,
+      "match_time": "2026-11-28T16:12:57.005382",
+      "players": {
+        "red": {
+          "id": 151,
+          "name": "airprofly-v3.26",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 620.0,
+      "elo": {
+        "red_before": 1581.07,
+        "red_after": 1565.5,
+        "blue_before": 1708.59,
+        "blue_after": 1724.16,
+        "red_delta": -15.57,
+        "blue_delta": 15.57
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "17e101aff565dd97c5433aaa81d62500cc6d8e9420ea0240602dd53fa526a15b",
+          "size": 811571,
+          "downloaded_at": "2026-11-29T00:28:35+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8160/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8160,
+        "evaluation_id": 2613,
+        "red_player_id": 151,
+        "red_player_name": "airprofly-v3.26",
+        "red_team_name": "第三组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1581.07,
+        "blue_elo_before": 1708.59,
+        "red_elo_after": 1565.5,
+        "blue_elo_after": 1724.16,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m26/2v2_replay_20261129_001242.acmi",
+        "duration": 620.0,
+        "seed": 843489047,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:12:57.005382"
+      },
+      "retrieved_at": "2026-11-29T00:28:36+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "5e4b1c6997fe20c91e683f6fe715e3e3b7a835795ed6a460696458daace94daf"
+    },
+    {
+      "match_id": 8166,
+      "match_time": "2026-11-28T16:13:43.073792",
+      "players": {
+        "red": {
+          "id": 158,
+          "name": "v8.18",
+          "team": "第六组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1415.21,
+        "red_after": 1420.9,
+        "blue_before": 1724.16,
+        "blue_after": 1718.47,
+        "red_delta": 5.69,
+        "blue_delta": -5.69
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "10015c260eb8e8545d0763912653791963d533e1f9de238399c368c2134fbb68",
+          "size": 959730,
+          "downloaded_at": "2026-11-29T00:28:34+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8166/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8166,
+        "evaluation_id": 2613,
+        "red_player_id": 158,
+        "red_player_name": "v8.18",
+        "red_team_name": "第六组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 1415.21,
+        "blue_elo_before": 1724.16,
+        "red_elo_after": 1420.9,
+        "blue_elo_after": 1718.47,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m27/2v2_replay_20261129_001323.acmi",
+        "duration": 721.0,
+        "seed": 893738482,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:13:43.073792"
+      },
+      "retrieved_at": "2026-11-29T00:28:34+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "cc1e2ebc50d4f01e4075433da2520e749aa04028f1df3ef2c1cbfa694d138925"
+    },
+    {
+      "match_id": 8170,
+      "match_time": "2026-11-28T16:14:02.550477",
+      "players": {
+        "red": {
+          "id": 166,
+          "name": "v16-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1555.15,
+        "red_after": 1546.16,
+        "blue_before": 1718.47,
+        "blue_after": 1727.46,
+        "red_delta": -8.99,
+        "blue_delta": 8.99
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "ce66af5d18f89763ff35b2bcc01df1423179fa571b51ef4ca0468a780fa81fb1",
+          "size": 972807,
+          "downloaded_at": "2026-11-29T00:28:33+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8170/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8170,
+        "evaluation_id": 2613,
+        "red_player_id": 166,
+        "red_player_name": "v16-Player",
+        "red_team_name": "第四组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1555.15,
+        "blue_elo_before": 1718.47,
+        "red_elo_after": 1546.16,
+        "blue_elo_after": 1727.46,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m28/2v2_replay_20261129_001344.acmi",
+        "duration": 721.0,
+        "seed": 1827744666,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:14:02.550477"
+      },
+      "retrieved_at": "2026-11-29T00:28:33+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "7a948f5596ff70a94adcc8bd9508293506ebb69db724f8c41db07fd3a3d94ac3"
+    },
+    {
+      "match_id": 8173,
+      "match_time": "2026-11-28T16:14:25.847917",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 147,
+          "name": "v10-Player",
+          "team": "第四组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1727.46,
+        "red_after": 1724.04,
+        "blue_before": 1568.91,
+        "blue_after": 1572.33,
+        "red_delta": -3.42,
+        "blue_delta": 3.42
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "efc6f13f70d75f923dc55086753af84b2168d5fabf7236dd4d428da6b4473c1d",
+          "size": 1080671,
+          "downloaded_at": "2026-11-29T00:28:31+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8173/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8173,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 147,
+        "blue_player_name": "v10-Player",
+        "blue_team_name": "第四组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1727.46,
+        "blue_elo_before": 1568.91,
+        "red_elo_after": 1724.04,
+        "blue_elo_after": 1572.33,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m29/2v2_replay_20261129_001405.acmi",
+        "duration": 721.0,
+        "seed": 1322082676,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:14:25.847917"
+      },
+      "retrieved_at": "2026-11-29T00:28:31+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "4796f3220cd5d34af885d7291ed867a7b0f6fb231eace8076e2eb715534c63b3"
+    },
+    {
+      "match_id": 8176,
+      "match_time": "2026-11-28T16:14:44.644399",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 152,
+          "name": "v13-Player",
+          "team": "第四组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 444.0,
+      "elo": {
+        "red_before": 1724.04,
+        "red_after": 1731.65,
+        "blue_before": 1521.63,
+        "blue_after": 1514.02,
+        "red_delta": 7.61,
+        "blue_delta": -7.61
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "974b6029e722daa1b93fa2b91cfa488544739e7a228b7ce5185ed8146133d225",
+          "size": 656398,
+          "downloaded_at": "2026-11-29T00:28:30+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8176/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8176,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 152,
+        "blue_player_name": "v13-Player",
+        "blue_team_name": "第四组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 0,
+        "red_elo_before": 1724.04,
+        "blue_elo_before": 1521.63,
+        "red_elo_after": 1731.65,
+        "blue_elo_after": 1514.02,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m30/2v2_replay_20261129_001430.acmi",
+        "duration": 444.0,
+        "seed": 411365124,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:14:44.644399"
+      },
+      "retrieved_at": "2026-11-29T00:28:30+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "a931303ea546659bf43a70dcef2aacbf8e9eecb3141dc057dc9fabb8f784c3d8"
+    },
+    {
+      "match_id": 8182,
+      "match_time": "2026-11-28T16:15:19.851428",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 158,
+          "name": "v8.18",
+          "team": "第六组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1731.65,
+        "red_after": 1725.94,
+        "blue_before": 1420.9,
+        "blue_after": 1426.61,
+        "red_delta": -5.71,
+        "blue_delta": 5.71
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "5798af86050d3080f2485c0095aeab7fb58b5ff09221a9a9706900b57b49459d",
+          "size": 1049133,
+          "downloaded_at": "2026-11-29T00:28:29+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8182/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8182,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 158,
+        "blue_player_name": "v8.18",
+        "blue_team_name": "第六组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 1731.65,
+        "blue_elo_before": 1420.9,
+        "red_elo_after": 1725.94,
+        "blue_elo_after": 1426.61,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m31/2v2_replay_20261129_001502.acmi",
+        "duration": 721.0,
+        "seed": 1111531993,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:15:19.851428"
+      },
+      "retrieved_at": "2026-11-29T00:28:29+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "8f3f48d17c8b2af5b28c4ccd3ebee24d227289d0a0d7f39903003c546ba7ec7b"
+    },
+    {
+      "match_id": 8184,
+      "match_time": "2026-11-28T16:15:32.086768",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 166,
+          "name": "v16-Player",
+          "team": "第四组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1725.94,
+        "red_after": 1734.71,
+        "blue_before": 1556.79,
+        "blue_after": 1548.02,
+        "red_delta": 8.77,
+        "blue_delta": -8.77
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "686b130544bd0e60634ab92d439e5d67d6e4a716d444b3f65b12ebcf34018577",
+          "size": 969125,
+          "downloaded_at": "2026-11-29T00:28:28+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8184/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8184,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 166,
+        "blue_player_name": "v16-Player",
+        "blue_team_name": "第四组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "red_elo_before": 1725.94,
+        "blue_elo_before": 1556.79,
+        "red_elo_after": 1734.71,
+        "blue_elo_after": 1548.02,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m32/2v2_replay_20261129_001512.acmi",
+        "duration": 721.0,
+        "seed": 587083534,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:15:32.086768"
+      },
+      "retrieved_at": "2026-11-29T00:28:28+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "e78c720ae771a457456f814b1eba74bd16df84ee821db7cc755f0ebbf75416c0"
+    },
+    {
+      "match_id": 8187,
+      "match_time": "2026-11-28T16:15:52.316141",
+      "players": {
+        "red": {
+          "id": 155,
+          "name": "v14-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 554.0,
+      "elo": {
+        "red_before": 1450.17,
+        "red_after": 1444.96,
+        "blue_before": 1734.71,
+        "blue_after": 1739.92,
+        "red_delta": -5.21,
+        "blue_delta": 5.21
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "d2f5dc0183cc1c592bf9f115861cf6e7aced16e4aed76a2a01b84a4881466735",
+          "size": 840822,
+          "downloaded_at": "2026-11-29T00:28:26+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8187/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8187,
+        "evaluation_id": 2613,
+        "red_player_id": 155,
+        "red_player_name": "v14-Player",
+        "red_team_name": "第四组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 0,
+        "blue_remaining": 1,
+        "red_elo_before": 1450.17,
+        "blue_elo_before": 1734.71,
+        "red_elo_after": 1444.96,
+        "blue_elo_after": 1739.92,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m33/2v2_replay_20261129_001536.acmi",
+        "duration": 554.0,
+        "seed": 1519712271,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:15:52.316141"
+      },
+      "retrieved_at": "2026-11-29T00:28:26+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "687fc6fc54fcb25e9587d14f9b9072b18e8f25a826fbc97011b8374889b018e1"
+    },
+    {
+      "match_id": 8191,
+      "match_time": "2026-11-28T16:16:19.494907",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 163,
+          "name": "v12-Player",
+          "team": "第七组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 627.0,
+      "elo": {
+        "red_before": 1739.92,
+        "red_after": 1742.23,
+        "blue_before": 1221.36,
+        "blue_after": 1219.05,
+        "red_delta": 2.31,
+        "blue_delta": -2.31
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "a66a80882d016a9ab5b4cffc311b5ed9153d468ed8356cde92fab5c1961c78de",
+          "size": 911690,
+          "downloaded_at": "2026-11-29T00:28:25+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8191/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8191,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 163,
+        "blue_player_name": "v12-Player",
+        "blue_team_name": "第七组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1739.92,
+        "blue_elo_before": 1221.36,
+        "red_elo_after": 1742.23,
+        "blue_elo_after": 1219.05,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m34/2v2_replay_20261129_001601.acmi",
+        "duration": 627.0,
+        "seed": 118603815,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:16:19.494907"
+      },
+      "retrieved_at": "2026-11-29T00:28:25+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "dde288fec089ff6193fbd2dce63b5a8a6784c54052c6df778c521c60f2d1841e"
+    },
+    {
+      "match_id": 8192,
+      "match_time": "2026-11-28T16:16:27.517095",
+      "players": {
+        "red": {
+          "id": 92,
+          "name": "v21-Player",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1641.26,
+        "red_after": 1629.78,
+        "blue_before": 1742.23,
+        "blue_after": 1753.71,
+        "red_delta": -11.48,
+        "blue_delta": 11.48
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "2deeef6269f05093b2c01d39821b79b939f4ab7ca6c3a0a0ee41e6108910c51c",
+          "size": 1035548,
+          "downloaded_at": "2026-11-29T00:28:24+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8192/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8192,
+        "evaluation_id": 2613,
+        "red_player_id": 92,
+        "red_player_name": "v21-Player",
+        "red_team_name": "第三组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1641.26,
+        "blue_elo_before": 1742.23,
+        "red_elo_after": 1629.78,
+        "blue_elo_after": 1753.71,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m35/2v2_replay_20261129_001607.acmi",
+        "duration": 721.0,
+        "seed": 574700013,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:16:27.517095"
+      },
+      "retrieved_at": "2026-11-29T00:28:24+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "b78be77664b33ae0b6814afaf59b2302ceb04c655874c02eaf0eb7cad8b5b848"
+    },
+    {
+      "match_id": 8196,
+      "match_time": "2026-11-28T16:16:47.358966",
+      "players": {
+        "red": {
+          "id": 156,
+          "name": "v15-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 429.0,
+      "elo": {
+        "red_before": 1639.76,
+        "red_after": 1623.36,
+        "blue_before": 1753.71,
+        "blue_after": 1770.11,
+        "red_delta": -16.4,
+        "blue_delta": 16.4
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7f342eaf5d6dded6b5c8866657cdd31e91190113bb17203173b9bce38721db51",
+          "size": 618446,
+          "downloaded_at": "2026-11-29T00:28:22+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8196/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8196,
+        "evaluation_id": 2613,
+        "red_player_id": 156,
+        "red_player_name": "v15-Player",
+        "red_team_name": "第四组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1639.76,
+        "blue_elo_before": 1753.71,
+        "red_elo_after": 1623.36,
+        "blue_elo_after": 1770.11,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m36/2v2_replay_20261129_001637.acmi",
+        "duration": 429.0,
+        "seed": 70813867,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:16:47.358966"
+      },
+      "retrieved_at": "2026-11-29T00:28:23+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "2ce941456dc90370b31680fb850f54ef450117091dd07bb9199c78d268a7ad08"
+    },
+    {
+      "match_id": 8201,
+      "match_time": "2026-11-28T16:17:22.184548",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 165,
+          "name": "v14.1",
+          "team": "第七组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 642.0,
+      "elo": {
+        "red_before": 1770.11,
+        "red_after": 1771.89,
+        "blue_before": 1204.08,
+        "blue_after": 1202.3,
+        "red_delta": 1.78,
+        "blue_delta": -1.78
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "737fc5aeb8f3c115ccd7d0f7865028e16e62154f86cfc8702a6c2c21bfd1563c",
+          "size": 864443,
+          "downloaded_at": "2026-11-29T00:28:22+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8201/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8201,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 165,
+        "blue_player_name": "v14.1",
+        "blue_team_name": "第七组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1770.11,
+        "blue_elo_before": 1204.08,
+        "red_elo_after": 1771.89,
+        "blue_elo_after": 1202.3,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m37/2v2_replay_20261129_001704.acmi",
+        "duration": 642.0,
+        "seed": 114624392,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:17:22.184548"
+      },
+      "retrieved_at": "2026-11-29T00:28:22+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "dfc91ea431bc33d16e27d991d91c85ec58a6cc432b071fbb5a1d2277f41bdd4f"
+    },
+    {
+      "match_id": 8202,
+      "match_time": "2026-11-28T16:17:25.462975",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 109,
+          "name": "第一组-ver4.3142.1",
+          "team": "第一组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 625.0,
+      "elo": {
+        "red_before": 1771.89,
+        "red_after": 1786.43,
+        "blue_before": 1627.13,
+        "blue_after": 1612.59,
+        "red_delta": 14.54,
+        "blue_delta": -14.54
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "54e9cbd7d9a695e5c2a89caf43b6c1db1f72b4edc4b9e68d4355349685ff70eb",
+          "size": 922121,
+          "downloaded_at": "2026-11-29T00:28:21+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8202/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8202,
+        "evaluation_id": 2613,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 109,
+        "blue_player_name": "第一组-ver4.3142.1",
+        "blue_team_name": "第一组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1771.89,
+        "blue_elo_before": 1627.13,
+        "red_elo_after": 1786.43,
+        "blue_elo_after": 1612.59,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m38/2v2_replay_20261129_001708.acmi",
+        "duration": 625.0,
+        "seed": 203781325,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:17:25.462975"
+      },
+      "retrieved_at": "2026-11-29T00:28:21+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "0fe000fff30357025be0eca690cf0aa3ab6ffed903f7fed351b3e781bcc47225"
+    },
+    {
+      "match_id": 8205,
+      "match_time": "2026-11-28T16:17:48.105324",
+      "players": {
+        "red": {
+          "id": 147,
+          "name": "v10-Player",
+          "team": "第四组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1572.92,
+        "red_after": 1565.68,
+        "blue_before": 1786.43,
+        "blue_after": 1793.67,
+        "red_delta": -7.24,
+        "blue_delta": 7.24
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "26a2aaf17618892dc6bf96edc26ec85822dcbe7a7dcf03b50fa71f18520600c2",
+          "size": 1060972,
+          "downloaded_at": "2026-11-29T00:28:19+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8205/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8205,
+        "evaluation_id": 2613,
+        "red_player_id": 147,
+        "red_player_name": "v10-Player",
+        "red_team_name": "第四组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1572.92,
+        "blue_elo_before": 1786.43,
+        "red_elo_after": 1565.68,
+        "blue_elo_after": 1793.67,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m39/2v2_replay_20261129_001728.acmi",
+        "duration": 721.0,
+        "seed": 1173841752,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:17:48.105324"
+      },
+      "retrieved_at": "2026-11-29T00:28:19+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "36e0de52ce3f9f70f241962d16d3cb4fa9763e4c578561aabf12e8cfad366247"
+    },
+    {
+      "match_id": 8209,
+      "match_time": "2026-11-28T16:18:10.702663",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 168,
+          "name": "v14.2",
+          "team": "第七组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 642.0,
+      "elo": {
+        "red_before": 1793.67,
+        "red_after": 1795.28,
+        "blue_before": 1210.37,
+        "blue_after": 1208.76,
+        "red_delta": 1.61,
+        "blue_delta": -1.61
+      },
+      "logs": {
+        "evaluation_id": 2614,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "b76a252c9f9db4375cdb16571359176e88818918bb7c3e35df736bdbbb6efd79",
+          "size": 864662,
+          "downloaded_at": "2026-11-29T00:28:17+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8209/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2614/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8209,
+        "evaluation_id": 2614,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 168,
+        "blue_player_name": "v14.2",
+        "blue_team_name": "第七组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1793.67,
+        "blue_elo_before": 1210.37,
+        "red_elo_after": 1795.28,
+        "blue_elo_after": 1208.76,
+        "replay_path": "/opt/bvr_elo/data/replays/e2614-m38/2v2_replay_20261129_001752.acmi",
+        "duration": 642.0,
+        "seed": 50606052,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:18:10.702663"
+      },
+      "retrieved_at": "2026-11-29T00:28:18+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "07bd81aac8c20bb2534833fa3ed565249093261de45b73a4bb6617e745d9e0a0"
+    },
+    {
+      "match_id": 8210,
+      "match_time": "2026-11-28T16:18:14.107265",
+      "players": {
+        "red": {
+          "id": 163,
+          "name": "v12-Player",
+          "team": "第七组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 341.0,
+      "elo": {
+        "red_before": 1219.05,
+        "red_after": 1217.37,
+        "blue_before": 1795.28,
+        "blue_after": 1796.96,
+        "red_delta": -1.68,
+        "blue_delta": 1.68
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "be73110a5f22b37f468a44cf98ab5db12375103b440edd83c0860265935d96cc",
+          "size": 572104,
+          "downloaded_at": "2026-11-29T00:28:16+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8210/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8210,
+        "evaluation_id": 2613,
+        "red_player_id": 163,
+        "red_player_name": "v12-Player",
+        "red_team_name": "第七组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1219.05,
+        "blue_elo_before": 1795.28,
+        "red_elo_after": 1217.37,
+        "blue_elo_after": 1796.96,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m40/2v2_replay_20261129_001802.acmi",
+        "duration": 341.0,
+        "seed": 532522013,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:18:14.107265"
+      },
+      "retrieved_at": "2026-11-29T00:28:16+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "a7c85982b9d31fe2eb0d7fff9eb32d6bce5f70b4d3bcd57a6ee9bd67124cefb2"
+    },
+    {
+      "match_id": 8211,
+      "match_time": "2026-11-28T16:18:25.051912",
+      "players": {
+        "red": {
+          "id": 150,
+          "name": "第一组-ver6.0.1",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1566.6,
+        "red_after": 1559.89,
+        "blue_before": 1796.96,
+        "blue_after": 1803.67,
+        "red_delta": -6.71,
+        "blue_delta": 6.71
+      },
+      "logs": {
+        "evaluation_id": 2613,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_2613",
+        "files": {
+          "backend.log": {
+            "sha256": "eaa8b4a624e3eea311c3d46b9d8be94171567f5f8c48f0da2d95b2cc6cddbf1b",
+            "size": 287,
+            "type": "text"
+          }
+        }
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "885de33c44b0ea172fa47fa1d5b820de780b2c242b0fafc6da9173bf33c2ce54",
+          "size": 1163063,
+          "downloaded_at": "2026-11-29T00:28:14+08:00"
+        }
+      },
+      "status": "ok",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8211/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2613/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8211,
+        "evaluation_id": 2613,
+        "red_player_id": 150,
+        "red_player_name": "第一组-ver6.0.1",
+        "red_team_name": "第一组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1566.6,
+        "blue_elo_before": 1796.96,
+        "red_elo_after": 1559.89,
+        "blue_elo_after": 1803.67,
+        "replay_path": "/opt/bvr_elo/data/replays/e2613-m41/2v2_replay_20261129_001805.acmi",
+        "duration": 721.0,
+        "seed": 2008438033,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:18:25.051912"
+      },
+      "retrieved_at": "2026-11-29T00:28:15+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "c61e96f4e40bd3a83888ea8a4d2b15960d6be987a95fa0238eb88b3ee94083d3"
+    },
+    {
+      "match_id": 8214,
+      "match_time": "2026-11-28T16:18:36.973747",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 169,
+          "name": "v15-Player",
+          "team": "第七组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 326.0,
+      "elo": {
+        "red_before": 1803.67,
+        "red_after": 1805.41,
+        "blue_before": 1234.17,
+        "blue_after": 1232.43,
+        "red_delta": 1.74,
+        "blue_delta": -1.74
+      },
+      "logs": {
+        "evaluation_id": 2615,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "cf231e2d440b9d4577da646075a1c7d1379679c83dc5a51e730a3f07e335dd0f",
+          "size": 421919,
+          "downloaded_at": "2026-11-29T00:28:12+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8214/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2615/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8214,
+        "evaluation_id": 2615,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 169,
+        "blue_player_name": "v15-Player",
+        "blue_team_name": "第七组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1803.67,
+        "blue_elo_before": 1234.17,
+        "red_elo_after": 1805.41,
+        "blue_elo_after": 1232.43,
+        "replay_path": "/opt/bvr_elo/data/replays/e2615-m39/2v2_replay_20261129_001829.acmi",
+        "duration": 326.0,
+        "seed": 2059515600,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:18:36.973747"
+      },
+      "retrieved_at": "2026-11-29T00:28:13+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "80b6adf5f4c3b9fafa3b2bd4f1ac6ef7e7c2b3c63c3f7f524c7c6ea97a5dddc9"
+    },
+    {
+      "match_id": 8219,
+      "match_time": "2026-11-28T16:19:17.006545",
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 2038.28,
+        "red_after": 2033.6,
+        "blue_before": 1805.41,
+        "blue_after": 1810.09,
+        "red_delta": -4.68,
+        "blue_delta": 4.68
+      },
+      "logs": {
+        "evaluation_id": 2617,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "1d04e80144f7030c7259081a89ef6ef2b356787a6838f14ed2b72de2b7242aee",
+          "size": 961035,
+          "downloaded_at": "2026-11-29T00:28:11+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8219/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2617/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8219,
+        "evaluation_id": 2617,
+        "red_player_id": 94,
+        "red_player_name": "第四次提交v2",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 2038.28,
+        "blue_elo_before": 1805.41,
+        "red_elo_after": 2033.6,
+        "blue_elo_after": 1810.09,
+        "replay_path": "/opt/bvr_elo/data/replays/e2617-m0/2v2_replay_20261129_001858.acmi",
+        "duration": 721.0,
+        "seed": 390817426,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:19:17.006545"
+      },
+      "retrieved_at": "2026-11-29T00:28:11+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "61ce05c10602e5f88938cecf10564d06b17b037639ce4eb561701f0e9f0778f2"
+    },
+    {
+      "match_id": 8223,
+      "match_time": "2026-11-28T16:19:39.999436",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 170,
+          "name": "airprofly-v3.28",
+          "team": "第三组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1810.09,
+        "red_after": 1804.43,
+        "blue_before": 1503.23,
+        "blue_after": 1508.89,
+        "red_delta": -5.66,
+        "blue_delta": 5.66
+      },
+      "logs": {
+        "evaluation_id": 2616,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "68bae7e65aff16c047491ffbbdfb3e730147990cd618ee21e985f8732e6639f7",
+          "size": 1124120,
+          "downloaded_at": "2026-11-29T00:28:09+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8223/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2616/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8223,
+        "evaluation_id": 2616,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 170,
+        "blue_player_name": "airprofly-v3.28",
+        "blue_team_name": "第三组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1810.09,
+        "blue_elo_before": 1503.23,
+        "red_elo_after": 1804.43,
+        "blue_elo_after": 1508.89,
+        "replay_path": "/opt/bvr_elo/data/replays/e2616-m5/2v2_replay_20261129_001921.acmi",
+        "duration": 721.0,
+        "seed": 988282767,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:19:39.999436"
+      },
+      "retrieved_at": "2026-11-29T00:28:09+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "45d21cee847a249d3bd25621f94b7d60485fa4dbf48399ece4f7e213682e6c9d"
+    },
+    {
+      "match_id": 8224,
+      "match_time": "2026-11-28T16:19:49.662974",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1804.43,
+        "red_after": 1797.68,
+        "blue_before": 2033.6,
+        "blue_after": 2040.35,
+        "red_delta": -6.75,
+        "blue_delta": 6.75
+      },
+      "logs": {
+        "evaluation_id": 2618,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "a0053ef1537044652246df065d82c7274df47533e5daf82155aaa860ea21ee82",
+          "size": 1084851,
+          "downloaded_at": "2026-11-29T00:28:08+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8224/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2618/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8224,
+        "evaluation_id": 2618,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 94,
+        "blue_player_name": "第四次提交v2",
+        "blue_team_name": "第五组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1804.43,
+        "blue_elo_before": 2033.6,
+        "red_elo_after": 1797.68,
+        "blue_elo_after": 2040.35,
+        "replay_path": "/opt/bvr_elo/data/replays/e2618-m0/2v2_replay_20261129_001931.acmi",
+        "duration": 721.0,
+        "seed": 1635628402,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:19:49.662974"
+      },
+      "retrieved_at": "2026-11-29T00:28:08+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "d1e87c0c819a56fc9c50a75e21719f2e53f9d878ac7c9919fab2764c0e2f5be2"
+    },
+    {
+      "match_id": 8229,
+      "match_time": "2026-11-28T16:20:17.078990",
+      "players": {
+        "red": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1936.49,
+        "red_after": 1946.42,
+        "blue_before": 1797.68,
+        "blue_after": 1787.75,
+        "red_delta": 9.93,
+        "blue_delta": -9.93
+      },
+      "logs": {
+        "evaluation_id": 2619,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "def5a535049fe6368bc8ec1d29d81a1b144c9c7bfe84e8277ab17fa2e3e033c6",
+          "size": 894870,
+          "downloaded_at": "2026-11-29T00:28:05+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8229/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2619/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8229,
+        "evaluation_id": 2619,
+        "red_player_id": 93,
+        "red_player_name": "第四次提交",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "red_elo_before": 1936.49,
+        "blue_elo_before": 1797.68,
+        "red_elo_after": 1946.42,
+        "blue_elo_after": 1787.75,
+        "replay_path": "/opt/bvr_elo/data/replays/e2619-m0/2v2_replay_20261129_002001.acmi",
+        "duration": 721.0,
+        "seed": 2133878064,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:20:17.078990"
+      },
+      "retrieved_at": "2026-11-29T00:28:06+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "e37d8af7c1ebf2cdb6f85e247577155cafcf93d18c9cc9b0c3c8171bbf2a18c8"
+    },
+    {
+      "match_id": 8233,
+      "match_time": "2026-11-28T16:20:49.920313",
+      "players": {
+        "red": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 571.0,
+      "elo": {
+        "red_before": 1933.74,
+        "red_after": 1911.39,
+        "blue_before": 1787.75,
+        "blue_after": 1810.1,
+        "red_delta": -22.35,
+        "blue_delta": 22.35
+      },
+      "logs": {
+        "evaluation_id": 2620,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "bd17c28d548233eb372882acb93a497b7d2adde0ccdd7166c1f748877016613e",
+          "size": 826630,
+          "downloaded_at": "2026-11-29T00:28:03+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8233/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2620/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8233,
+        "evaluation_id": 2620,
+        "red_player_id": 41,
+        "red_player_name": "第二次提交V2测试复测",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 0,
+        "blue_remaining": 1,
+        "red_elo_before": 1933.74,
+        "blue_elo_before": 1787.75,
+        "red_elo_after": 1911.39,
+        "blue_elo_after": 1810.1,
+        "replay_path": "/opt/bvr_elo/data/replays/e2620-m0/2v2_replay_20261129_002036.acmi",
+        "duration": 571.0,
+        "seed": 1545822697,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:20:49.920313"
+      },
+      "retrieved_at": "2026-11-29T00:28:04+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "1e52dfe3db3c53c5fcd1f7132c8ea397789acd2c87793d716cddc696c6b1fd47"
+    },
+    {
+      "match_id": 8237,
+      "match_time": "2026-11-28T16:21:18.111915",
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 2040.35,
+        "red_after": 2035.71,
+        "blue_before": 1810.1,
+        "blue_after": 1814.74,
+        "red_delta": -4.64,
+        "blue_delta": 4.64
+      },
+      "logs": {
+        "evaluation_id": 2621,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "f2e78e445883f6f573948f0bcaa646ea1221519805672c9f67dc4392a4cb951f",
+          "size": 961035,
+          "downloaded_at": "2026-11-29T00:28:01+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8237/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2621/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8237,
+        "evaluation_id": 2621,
+        "red_player_id": 94,
+        "red_player_name": "第四次提交v2",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 2040.35,
+        "blue_elo_before": 1810.1,
+        "red_elo_after": 2035.71,
+        "blue_elo_after": 1814.74,
+        "replay_path": "/opt/bvr_elo/data/replays/e2621-m0/2v2_replay_20261129_002100.acmi",
+        "duration": 721.0,
+        "seed": 1750059511,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:21:18.111915"
+      },
+      "retrieved_at": "2026-11-29T00:28:02+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "61ce05c10602e5f88938cecf10564d06b17b037639ce4eb561701f0e9f0778f2"
+    },
+    {
+      "match_id": 8241,
+      "match_time": "2026-11-28T16:21:45.159703",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1814.74,
+        "red_after": 1807.73,
+        "blue_before": 2035.71,
+        "blue_after": 2042.72,
+        "red_delta": -7.01,
+        "blue_delta": 7.01
+      },
+      "logs": {
+        "evaluation_id": 2622,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "b184144458355ac2b44cfcdf6928ee3448353edc9d60a8cfeb267df3adfca363",
+          "size": 1084851,
+          "downloaded_at": "2026-11-29T00:27:59+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8241/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2622/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8241,
+        "evaluation_id": 2622,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 94,
+        "blue_player_name": "第四次提交v2",
+        "blue_team_name": "第五组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1814.74,
+        "blue_elo_before": 2035.71,
+        "red_elo_after": 1807.73,
+        "blue_elo_after": 2042.72,
+        "replay_path": "/opt/bvr_elo/data/replays/e2622-m0/2v2_replay_20261129_002127.acmi",
+        "duration": 721.0,
+        "seed": 102523581,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:21:45.159703"
+      },
+      "retrieved_at": "2026-11-29T00:28:00+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "d1e87c0c819a56fc9c50a75e21719f2e53f9d878ac7c9919fab2764c0e2f5be2"
+    },
+    {
+      "match_id": 8242,
+      "match_time": "2026-11-28T16:21:54.715089",
+      "players": {
+        "red": {
+          "id": 170,
+          "name": "airprofly-v3.28",
+          "team": "第三组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 2
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1569.31,
+        "red_after": 1574.07,
+        "blue_before": 1807.73,
+        "blue_after": 1802.97,
+        "red_delta": 4.76,
+        "blue_delta": -4.76
+      },
+      "logs": {
+        "evaluation_id": 2616,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "366c72fcd1b724591daa83f4a3e005d15c78081b3c03ce7f1757a777e90ea291",
+          "size": 1135988,
+          "downloaded_at": "2026-11-29T00:27:57+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8242/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2616/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8242,
+        "evaluation_id": 2616,
+        "red_player_id": 170,
+        "red_player_name": "airprofly-v3.28",
+        "red_team_name": "第三组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1569.31,
+        "blue_elo_before": 1807.73,
+        "red_elo_after": 1574.07,
+        "blue_elo_after": 1802.97,
+        "replay_path": "/opt/bvr_elo/data/replays/e2616-m20/2v2_replay_20261129_002135.acmi",
+        "duration": 721.0,
+        "seed": 2055437535,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:21:54.715089"
+      },
+      "retrieved_at": "2026-11-29T00:27:58+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "e115baca5acd184120633927eb795232446ecc93a2b909b64e31c99bdbb442c2"
+    },
+    {
+      "match_id": 8245,
+      "match_time": "2026-11-28T16:22:14.900445",
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 2042.72,
+        "red_after": 2037.94,
+        "blue_before": 1802.97,
+        "blue_after": 1807.75,
+        "red_delta": -4.78,
+        "blue_delta": 4.78
+      },
+      "logs": {
+        "evaluation_id": 2623,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "acd7e306b1137db39c65e149e0d02d7ba88060978f0666f892c22ecc8323c06d",
+          "size": 961035,
+          "downloaded_at": "2026-11-29T00:27:55+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8245/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2623/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8245,
+        "evaluation_id": 2623,
+        "red_player_id": 94,
+        "red_player_name": "第四次提交v2",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 2042.72,
+        "blue_elo_before": 1802.97,
+        "red_elo_after": 2037.94,
+        "blue_elo_after": 1807.75,
+        "replay_path": "/opt/bvr_elo/data/replays/e2623-m0/2v2_replay_20261129_002158.acmi",
+        "duration": 721.0,
+        "seed": 910673,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:22:14.900445"
+      },
+      "retrieved_at": "2026-11-29T00:27:56+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "61ce05c10602e5f88938cecf10564d06b17b037639ce4eb561701f0e9f0778f2"
+    },
+    {
+      "match_id": 8249,
+      "match_time": "2026-11-28T16:22:40.334522",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1807.75,
+        "red_after": 1801.03,
+        "blue_before": 2037.94,
+        "blue_after": 2044.66,
+        "red_delta": -6.72,
+        "blue_delta": 6.72
+      },
+      "logs": {
+        "evaluation_id": 2624,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "161bae12276f90d7597bd59feb61a7e41a5208333646516b6d2b377241f10d34",
+          "size": 1084851,
+          "downloaded_at": "2026-11-29T00:27:53+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8249/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2624/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8249,
+        "evaluation_id": 2624,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 94,
+        "blue_player_name": "第四次提交v2",
+        "blue_team_name": "第五组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1807.75,
+        "blue_elo_before": 2037.94,
+        "red_elo_after": 1801.03,
+        "blue_elo_after": 2044.66,
+        "replay_path": "/opt/bvr_elo/data/replays/e2624-m0/2v2_replay_20261129_002221.acmi",
+        "duration": 721.0,
+        "seed": 563212724,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:22:40.334522"
+      },
+      "retrieved_at": "2026-11-29T00:27:54+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "d1e87c0c819a56fc9c50a75e21719f2e53f9d878ac7c9919fab2764c0e2f5be2"
+    },
+    {
+      "match_id": 8253,
+      "match_time": "2026-11-28T16:23:08.649491",
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 2044.66,
+        "red_after": 2039.82,
+        "blue_before": 1801.03,
+        "blue_after": 1805.87,
+        "red_delta": -4.84,
+        "blue_delta": 4.84
+      },
+      "logs": {
+        "evaluation_id": 2625,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "ce8ccdd550f312c00d7a2f54eaa756a2757726aedcdcb32c016c62ad1f0cbda8",
+          "size": 961035,
+          "downloaded_at": "2026-11-29T00:27:51+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8253/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2625/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8253,
+        "evaluation_id": 2625,
+        "red_player_id": 94,
+        "red_player_name": "第四次提交v2",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 2044.66,
+        "blue_elo_before": 1801.03,
+        "red_elo_after": 2039.82,
+        "blue_elo_after": 1805.87,
+        "replay_path": "/opt/bvr_elo/data/replays/e2625-m0/2v2_replay_20261129_002252.acmi",
+        "duration": 721.0,
+        "seed": 891715049,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:23:08.649491"
+      },
+      "retrieved_at": "2026-11-29T00:27:52+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "61ce05c10602e5f88938cecf10564d06b17b037639ce4eb561701f0e9f0778f2"
+    },
+    {
+      "match_id": 8258,
+      "match_time": "2026-11-28T16:23:41.827027",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1805.87,
+        "red_after": 1799.26,
+        "blue_before": 2039.82,
+        "blue_after": 2046.43,
+        "red_delta": -6.61,
+        "blue_delta": 6.61
+      },
+      "logs": {
+        "evaluation_id": 2626,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "36dbedeb9cc16c2f26dd1b10e558d51be29057cbf3a8fda6d594f4955dd4a795",
+          "size": 1084851,
+          "downloaded_at": "2026-11-29T00:27:49+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8258/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2626/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8258,
+        "evaluation_id": 2626,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 94,
+        "blue_player_name": "第四次提交v2",
+        "blue_team_name": "第五组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1805.87,
+        "blue_elo_before": 2039.82,
+        "red_elo_after": 1799.26,
+        "blue_elo_after": 2046.43,
+        "replay_path": "/opt/bvr_elo/data/replays/e2626-m0/2v2_replay_20261129_002324.acmi",
+        "duration": 721.0,
+        "seed": 1302717260,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:23:41.827027"
+      },
+      "retrieved_at": "2026-11-29T00:27:50+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "d1e87c0c819a56fc9c50a75e21719f2e53f9d878ac7c9919fab2764c0e2f5be2"
+    },
+    {
+      "match_id": 8262,
+      "match_time": "2026-11-28T16:24:14.863494",
+      "players": {
+        "red": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 2046.43,
+        "red_after": 2041.54,
+        "blue_before": 1799.26,
+        "blue_after": 1804.15,
+        "red_delta": -4.89,
+        "blue_delta": 4.89
+      },
+      "logs": {
+        "evaluation_id": 2627,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "10cdc7e4e983d1bffab550a0cd1a0c928014cd0e1b0f410661bba13ec719fdbe",
+          "size": 961035,
+          "downloaded_at": "2026-11-29T00:27:47+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8262/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2627/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8262,
+        "evaluation_id": 2627,
+        "red_player_id": 94,
+        "red_player_name": "第四次提交v2",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 2046.43,
+        "blue_elo_before": 1799.26,
+        "red_elo_after": 2041.54,
+        "blue_elo_after": 1804.15,
+        "replay_path": "/opt/bvr_elo/data/replays/e2627-m0/2v2_replay_20261129_002357.acmi",
+        "duration": 721.0,
+        "seed": 524896519,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:24:14.863494"
+      },
+      "retrieved_at": "2026-11-29T00:27:48+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "61ce05c10602e5f88938cecf10564d06b17b037639ce4eb561701f0e9f0778f2"
+    },
+    {
+      "match_id": 8266,
+      "match_time": "2026-11-28T16:24:42.860894",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 94,
+          "name": "第四次提交v2",
+          "team": "第五组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 2
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1804.15,
+        "red_after": 1797.65,
+        "blue_before": 2041.54,
+        "blue_after": 2048.04,
+        "red_delta": -6.5,
+        "blue_delta": 6.5
+      },
+      "logs": {
+        "evaluation_id": 2628,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "775b7febe572391cb6cea7b3f605a0ae624eba80c4c34ebfc71dcb7089c4ef19",
+          "size": 1084851,
+          "downloaded_at": "2026-11-29T00:27:45+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8266/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2628/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8266,
+        "evaluation_id": 2628,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 94,
+        "blue_player_name": "第四次提交v2",
+        "blue_team_name": "第五组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1804.15,
+        "blue_elo_before": 2041.54,
+        "red_elo_after": 1797.65,
+        "blue_elo_after": 2048.04,
+        "replay_path": "/opt/bvr_elo/data/replays/e2628-m0/2v2_replay_20261129_002423.acmi",
+        "duration": 721.0,
+        "seed": 1420305479,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:24:42.860894"
+      },
+      "retrieved_at": "2026-11-29T00:27:46+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "d1e87c0c819a56fc9c50a75e21719f2e53f9d878ac7c9919fab2764c0e2f5be2"
+    },
+    {
+      "match_id": 8270,
+      "match_time": "2026-11-28T16:25:01.701152",
+      "players": {
+        "red": {
+          "id": 33,
+          "name": "第二次提交V2测试",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 0,
+        "blue": 1
+      },
+      "result_platform": "blue_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 571.0,
+      "elo": {
+        "red_before": 1923.69,
+        "red_after": 1902.13,
+        "blue_before": 1797.65,
+        "blue_after": 1819.21,
+        "red_delta": -21.56,
+        "blue_delta": 21.56
+      },
+      "logs": {
+        "evaluation_id": 2629,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "ff17a67d84d22313e304e8eb3955c2f7de99e7811abce8ebe84cdc64812417a0",
+          "size": 826630,
+          "downloaded_at": "2026-11-29T00:27:43+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8270/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2629/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8270,
+        "evaluation_id": 2629,
+        "red_player_id": 33,
+        "red_player_name": "第二次提交V2测试",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 0,
+        "blue_remaining": 1,
+        "red_elo_before": 1923.69,
+        "blue_elo_before": 1797.65,
+        "red_elo_after": 1902.13,
+        "blue_elo_after": 1819.21,
+        "replay_path": "/opt/bvr_elo/data/replays/e2629-m0/2v2_replay_20261129_002448.acmi",
+        "duration": 571.0,
+        "seed": 486570924,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:25:01.701152"
+      },
+      "retrieved_at": "2026-11-29T00:27:44+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "1e52dfe3db3c53c5fcd1f7132c8ea397789acd2c87793d716cddc696c6b1fd47"
+    },
+    {
+      "match_id": 8272,
+      "match_time": "2026-11-28T16:25:18.428530",
+      "players": {
+        "red": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1826.26,
+        "red_after": 1841.94,
+        "blue_before": 1819.21,
+        "blue_after": 1803.53,
+        "red_delta": 15.68,
+        "blue_delta": -15.68
+      },
+      "logs": {
+        "evaluation_id": 2630,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "824074a532d616fd4e532cc5bd0a16104e60f3377f047f318a2b12f8cd6af2f6",
+          "size": 925405,
+          "downloaded_at": "2026-11-29T00:27:41+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8272/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2630/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8272,
+        "evaluation_id": 2630,
+        "red_player_id": 28,
+        "red_player_name": "第二次提交",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "red_elo_before": 1826.26,
+        "blue_elo_before": 1819.21,
+        "red_elo_after": 1841.94,
+        "blue_elo_after": 1803.53,
+        "replay_path": "/opt/bvr_elo/data/replays/e2630-m0/2v2_replay_20261129_002507.acmi",
+        "duration": 721.0,
+        "seed": 1581311326,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:25:18.428530"
+      },
+      "retrieved_at": "2026-11-29T00:27:42+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "3207c31474181010e98b7c8814e7bc55b4238bb5243f36893bebe303f2315ea9"
+    },
+    {
+      "match_id": 8273,
+      "match_time": "2026-11-28T16:25:32.646461",
+      "players": {
+        "red": {
+          "id": 73,
+          "name": "第一组-ver4.3142",
+          "team": "第一组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1806.63,
+        "red_after": 1822.49,
+        "blue_before": 1803.53,
+        "blue_after": 1787.67,
+        "red_delta": 15.86,
+        "blue_delta": -15.86
+      },
+      "logs": {
+        "evaluation_id": 2631,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "a352e8b7e5f6740e68ecaf82cb3b08b01ba75d8c3bcc61e2f761e2685d486641",
+          "size": 1073251,
+          "downloaded_at": "2026-11-29T00:27:39+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8273/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2631/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8273,
+        "evaluation_id": 2631,
+        "red_player_id": 73,
+        "red_player_name": "第一组-ver4.3142",
+        "red_team_name": "第一组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "red_elo_before": 1806.63,
+        "blue_elo_before": 1803.53,
+        "red_elo_after": 1822.49,
+        "blue_elo_after": 1787.67,
+        "replay_path": "/opt/bvr_elo/data/replays/e2631-m0/2v2_replay_20261129_002522.acmi",
+        "duration": 721.0,
+        "seed": 2126301444,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:25:32.646461"
+      },
+      "retrieved_at": "2026-11-29T00:27:40+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "15ffc4c2f971a57a15363b15a676f706600e0619020f78025d6c9b6d20adc85b"
+    },
+    {
+      "match_id": 8274,
+      "match_time": "2026-11-28T16:25:46.018610",
+      "players": {
+        "red": {
+          "id": 36,
+          "name": "第二次提交V2-测试2",
+          "team": "第五组"
+        },
+        "blue": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "blue",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 1
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "loss",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1850.15,
+        "red_after": 1863.3,
+        "blue_before": 1787.67,
+        "blue_after": 1774.52,
+        "red_delta": 13.15,
+        "blue_delta": -13.15
+      },
+      "logs": {
+        "evaluation_id": 2632,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "7f48a6fadc18aaa8e4ae0c74b36e104bca2d3621fe1b874d03bec961b1fd18b9",
+          "size": 925405,
+          "downloaded_at": "2026-11-29T00:27:37+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8274/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2632/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8274,
+        "evaluation_id": 2632,
+        "red_player_id": 36,
+        "red_player_name": "第二次提交V2-测试2",
+        "red_team_name": "第五组",
+        "blue_player_id": 167,
+        "blue_player_name": "CR8.2",
+        "blue_team_name": "第二组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "red_elo_before": 1850.15,
+        "blue_elo_before": 1787.67,
+        "red_elo_after": 1863.3,
+        "blue_elo_after": 1774.52,
+        "replay_path": "/opt/bvr_elo/data/replays/e2632-m0/2v2_replay_20261129_002536.acmi",
+        "duration": 721.0,
+        "seed": 1465512290,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:25:46.018610"
+      },
+      "retrieved_at": "2026-11-29T00:27:38+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "3207c31474181010e98b7c8814e7bc55b4238bb5243f36893bebe303f2315ea9"
+    },
+    {
+      "match_id": 8275,
+      "match_time": "2026-11-28T16:25:58.839844",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 93,
+          "name": "第四次提交",
+          "team": "第五组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 1
+      },
+      "result_platform": "draw",
+      "outcome": "draw",
+      "our_result": "draw",
+      "duration_s": 721.0,
+      "elo": {
+        "red_before": 1774.52,
+        "red_after": 1778.18,
+        "blue_before": 1946.42,
+        "blue_after": 1942.76,
+        "red_delta": 3.66,
+        "blue_delta": -3.66
+      },
+      "logs": {
+        "evaluation_id": 2633,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "8978dfc4901b9f9e711ff4a10c5c2b697853c4946502b29da93caa238ea8665c",
+          "size": 828148,
+          "downloaded_at": "2026-11-29T00:27:35+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8275/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2633/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8275,
+        "evaluation_id": 2633,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 93,
+        "blue_player_name": "第四次提交",
+        "blue_team_name": "第五组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 1774.52,
+        "blue_elo_before": 1946.42,
+        "red_elo_after": 1778.18,
+        "blue_elo_after": 1942.76,
+        "replay_path": "/opt/bvr_elo/data/replays/e2633-m0/2v2_replay_20261129_002550.acmi",
+        "duration": 721.0,
+        "seed": 867511514,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:25:58.839844"
+      },
+      "retrieved_at": "2026-11-29T00:27:36+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "d51fb7bdca5c98448283a768f9d8e905e0116326361ae024f3f5c18108c2ba41"
+    },
+    {
+      "match_id": 8276,
+      "match_time": "2026-11-28T16:26:11.791745",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 41,
+          "name": "第二次提交V2测试复测",
+          "team": "第五组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 627.0,
+      "elo": {
+        "red_before": 1778.18,
+        "red_after": 1810.96,
+        "blue_before": 1911.39,
+        "blue_after": 1878.61,
+        "red_delta": 32.78,
+        "blue_delta": -32.78
+      },
+      "logs": {
+        "evaluation_id": 2634,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "ea3e4811b5a0564c17f424f37a9770d023356fae95fb89f037e12efafaa70eae",
+          "size": 914352,
+          "downloaded_at": "2026-11-29T00:27:33+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8276/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2634/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8276,
+        "evaluation_id": 2634,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 41,
+        "blue_player_name": "第二次提交V2测试复测",
+        "blue_team_name": "第五组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1778.18,
+        "blue_elo_before": 1911.39,
+        "red_elo_after": 1810.96,
+        "blue_elo_after": 1878.61,
+        "replay_path": "/opt/bvr_elo/data/replays/e2634-m0/2v2_replay_20261129_002603.acmi",
+        "duration": 627.0,
+        "seed": 1055300766,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:26:11.791745"
+      },
+      "retrieved_at": "2026-11-29T00:27:34+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "53361076885ef95b47877bc8f7fa81d91d4519daffccc8d87c53597fd988c65d"
+    },
+    {
+      "match_id": 8277,
+      "match_time": "2026-11-28T16:26:25.744194",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 33,
+          "name": "第二次提交V2测试",
+          "team": "第五组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 2,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "decisive",
+      "our_result": "win",
+      "duration_s": 627.0,
+      "elo": {
+        "red_before": 1810.96,
+        "red_after": 1841.12,
+        "blue_before": 1902.13,
+        "blue_after": 1871.97,
+        "red_delta": 30.16,
+        "blue_delta": -30.16
+      },
+      "logs": {
+        "evaluation_id": 2635,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "851b55229bc99b8b1d62238ce8a50746cba52238473f5c9f01c53fa8235aa430",
+          "size": 914352,
+          "downloaded_at": "2026-11-29T00:27:31+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8277/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2635/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8277,
+        "evaluation_id": 2635,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 33,
+        "blue_player_name": "第二次提交V2测试",
+        "blue_team_name": "第五组",
+        "result": "red_win",
+        "outcome": "decisive",
+        "red_remaining": 2,
+        "blue_remaining": 0,
+        "red_elo_before": 1810.96,
+        "blue_elo_before": 1902.13,
+        "red_elo_after": 1841.12,
+        "blue_elo_after": 1871.97,
+        "replay_path": "/opt/bvr_elo/data/replays/e2635-m0/2v2_replay_20261129_002617.acmi",
+        "duration": 627.0,
+        "seed": 1659539063,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:26:25.744194"
+      },
+      "retrieved_at": "2026-11-29T00:27:32+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "53361076885ef95b47877bc8f7fa81d91d4519daffccc8d87c53597fd988c65d"
+    },
+    {
+      "match_id": 8278,
+      "match_time": "2026-11-28T16:26:38.433234",
+      "players": {
+        "red": {
+          "id": 167,
+          "name": "CR8.2",
+          "team": "第二组"
+        },
+        "blue": {
+          "id": 28,
+          "name": "第二次提交",
+          "team": "第五组"
+        }
+      },
+      "our_team": "第二组",
+      "our_side": "red",
+      "self_play": false,
+      "score": {
+        "red": 1,
+        "blue": 0
+      },
+      "result_platform": "red_win",
+      "outcome": "narrow",
+      "our_result": "win",
+      "duration_s": 484.0,
+      "elo": {
+        "red_before": 1841.12,
+        "red_after": 1857.16,
+        "blue_before": 1841.94,
+        "blue_after": 1825.9,
+        "red_delta": 16.04,
+        "blue_delta": -16.04
+      },
+      "logs": {
+        "evaluation_id": 2636,
+        "status": "unavailable",
+        "reason": "日志接口不可用：HTTP 403 无权限"
+      },
+      "files": {
+        "replay.acmi": {
+          "sha256": "6e7a9fb09f1b040df43ded573f81b3a6859a25bfae7e92bfaa87fef7f1bc2edd",
+          "size": 756485,
+          "downloaded_at": "2026-11-29T00:27:29+08:00"
+        }
+      },
+      "status": "partial",
+      "source": {
+        "platform": "https://race.we-taos.com",
+        "match_list_api": "/api/matches/",
+        "replay_api": "/api/matches/8278/replay?format=acmi",
+        "evaluation_debug_api": "/api/evaluation/2636/k8s-debug"
+      },
+      "platform_row": {
+        "id": 8278,
+        "evaluation_id": 2636,
+        "red_player_id": 167,
+        "red_player_name": "CR8.2",
+        "red_team_name": "第二组",
+        "blue_player_id": 28,
+        "blue_player_name": "第二次提交",
+        "blue_team_name": "第五组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 0,
+        "red_elo_before": 1841.12,
+        "blue_elo_before": 1841.94,
+        "red_elo_after": 1857.16,
+        "blue_elo_after": 1825.9,
+        "replay_path": "/opt/bvr_elo/data/replays/e2636-m0/2v2_replay_20261129_002631.acmi",
+        "duration": 484.0,
+        "seed": 1390549332,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-28T16:26:38.433234"
+      },
+      "retrieved_at": "2026-11-29T00:27:30+08:00",
+      "tool": "platform_sync 1.0",
+      "trajectory_sha256": "156e99ea79b7c7406bb36046221d157b8514335668b8369f6c7421e3b34748ac"
+    }
+  ],
+  "duplicate_groups": [
+    [
+      8037,
+      8038
+    ],
+    [
+      8140,
+      8160
+    ],
+    [
+      8144,
+      8187
+    ],
+    [
+      8219,
+      8237,
+      8245,
+      8253,
+      8262
+    ],
+    [
+      8224,
+      8241,
+      8249,
+      8258,
+      8266
+    ],
+    [
+      8233,
+      8270
+    ],
+    [
+      8272,
+      8274
+    ],
+    [
+      8276,
+      8277
+    ]
+  ],
+  "effective_independent_trajectories": 54
+}

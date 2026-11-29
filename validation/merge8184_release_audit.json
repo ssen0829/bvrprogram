@@ -1,0 +1,49 @@
+{
+  "tests": [
+    {
+      "command": "python scripts/test_8184_nearest.py",
+      "exit_code": 0,
+      "output": "..........................................\n----------------------------------------------------------------------\nRan 42 tests in 0.036s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_cr83.py",
+      "exit_code": 0,
+      "output": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 0.017s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_agent.py",
+      "exit_code": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.005s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_maneuver_contract.py",
+      "exit_code": 0,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_terminal_rules.py",
+      "exit_code": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nOK\n"
+    }
+  ],
+  "executed_checks": 84,
+  "baseline_strategy_differences_detected": {
+    "command": "python scripts/test_8184_nearest.py NearestMergeChecks.test_nearest_eligible_target_keeps_geometry_even_when_covered_once NearestMergeChecks.test_first_follow_windows_preserve_cr81",
+    "exit_code": 1,
+    "output": "FF\n======================================================================\nFAIL: test_nearest_eligible_target_keeps_geometry_even_when_covered_once (__main__.NearestMergeChecks.test_nearest_eligible_target_keeps_geometry_even_when_covered_once)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_8184_nearest.py\", line 18, in test_nearest_eligible_target_keeps_geometry_even_when_covered_once\n    f._choose_attack_target('red_1');self.assertEqual(f.sort['red_1'],'blue_1')\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'blue_2' != 'blue_1'\n- blue_2\n?      ^\n+ blue_1\n?      ^\n\n\n======================================================================\nFAIL: test_first_follow_windows_preserve_cr81 (__main__.NearestMergeChecks.test_first_follow_windows_preserve_cr81)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_8184_nearest.py\", line 27, in test_first_follow_windows_preserve_cr81\n    self.assertTrue(f.shot_window('red_1')[0])\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 2 tests in 0.005s\n\nFAILED (failures=2)\n"
+  },
+  "original_cr84_archive_source_verified": true,
+  "baseline_namespace_copy_verified": true,
+  "verified_snapshots": [
+    "experiments\\20261129_190018_merge8184_nearest8184",
+    "experiments\\20261129_190349_merge8184_nearest_holdout"
+  ],
+  "all_indexed_archive_hashes_verified": true,
+  "package": {
+    "path": "dist\\CR8.7_candidate.zip",
+    "bytes": 41553,
+    "sha256": "83933918684c81dd366ad8eb98e01fea3d79cf54bf527b57a1429eb32d3d063f",
+    "crc_ok": true,
+    "source_bytes_match": true
+  }
+}

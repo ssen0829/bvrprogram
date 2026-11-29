@@ -1,6 +1,6 @@
 ﻿# SkateGuard 1.0.0：首个 ELO 提交候选
 
-候选为当前 `my_agent`，包为 `dist/my_agent.zip`，入口 `my_agent/player.py`。
+候选为当前 `my_agent`，包为 `dist/DEV_my_agent.zip`，入口 `my_agent/player.py`。
 标准库实现，ZIP 约 33 KB，包含代码、配置和来源说明；不包含仿真环境、Docker、日志或回放。
 上传平台时建议名称 `SkateGuard`、版本 `1.0.0`。
 

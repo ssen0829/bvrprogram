@@ -1,0 +1,93 @@
+{
+  "tests": [
+    {
+      "command": "python scripts/test_learning84.py",
+      "exit_code": 0,
+      "output": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.021s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_cr83.py",
+      "exit_code": 0,
+      "output": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 0.018s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_agent.py",
+      "exit_code": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.005s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_maneuver_contract.py",
+      "exit_code": 0,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_terminal_rules.py",
+      "exit_code": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_recovery.py RecoveryChecks.test_blocked_assignment_uses_other_valid_radar_target",
+      "exit_code": 0,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_recovery.py RecoveryChecks.test_support_stays_on_own_missile_target",
+      "exit_code": 0,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_recovery.py RecoveryChecks.test_unconfirmed_request_does_not_retarget",
+      "exit_code": 0,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_recovery.py RecoveryChecks.test_reacquired_defensive_reference_is_retained",
+      "exit_code": 0,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n"
+    }
+  ],
+  "executed_checks": 71,
+  "old_version_expected_behavioral_failures": [
+    {
+      "case": "test_pending_mate_request_counts_toward_coverage",
+      "exit_code": 1,
+      "output": "F\n======================================================================\nFAIL: test_pending_mate_request_counts_toward_coverage (__main__.CR83Checks.test_pending_mate_request_counts_toward_coverage)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_cr83.py\", line 16, in test_pending_mate_request_counts_toward_coverage\n    self.assertEqual(f.in_air_on('blue_1'),2)\nAssertionError: 1 != 2\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "case": "test_early_defensive_shot_keeps_same_reference",
+      "exit_code": 1,
+      "output": "F\n======================================================================\nFAIL: test_early_defensive_shot_keeps_same_reference (__main__.CR83Checks.test_early_defensive_shot_keeps_same_reference)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_cr83.py\", line 50, in test_early_defensive_shot_keeps_same_reference\n    self.assertTrue(f.shot_window('red_1')[0])\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "case": "test_only_second_ship_offsets_during_opening",
+      "exit_code": 1,
+      "output": "F\n======================================================================\nFAIL: test_only_second_ship_offsets_during_opening (__main__.CR83Checks.test_only_second_ship_offsets_during_opening)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_cr83.py\", line 66, in test_only_second_ship_offsets_during_opening\n    self.assertEqual(int(f.plan_independent('red_2').maneuver),2)\nAssertionError: 1 != 2\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "case": "test_learned_target_requires_closer_followup",
+      "exit_code": 1,
+      "output": "F\n======================================================================\nFAIL: test_learned_target_requires_closer_followup (__main__.LearningChecks.test_learned_target_requires_closer_followup)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_learning84.py\", line 70, in test_learned_target_requires_closer_followup\n    self.assertFalse(f.shot_window('red_1')[0])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "case": "test_non_headon_target_is_not_learned_as_confirmed_evasion",
+      "old_version": "rejected passive84 draft",
+      "exit_code": 1,
+      "output": "F\n======================================================================\nFAIL: test_non_headon_target_is_not_learned_as_confirmed_evasion (__main__.LearningChecks.test_non_headon_target_is_not_learned_as_confirmed_evasion)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_learning84.py\", line 48, in test_non_headon_target_is_not_learned_as_confirmed_evasion\n    self.assertEqual(f.evasive_targets,set())\nAssertionError: Items in the first set but not the second:\n'blue_1'\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+    }
+  ],
+  "package": {
+    "path": "dist\\CR8.4.zip",
+    "bytes": 41218,
+    "sha256": "fdbc131a4bff6ba81f31fb98899648b8e11290ce6ff94d94c97de4d8b9350caa",
+    "crc_ok": true,
+    "source_bytes_match": true,
+    "tested_frozen_snapshots_match_after_package_rename": true
+  },
+  "profile": {
+    "steps": 1500,
+    "median_ms": 0.22469996474683285,
+    "p99_ms": 0.6939000450074673,
+    "max_ms": 0.9367999155074358,
+    "note": "Synthetic observations; no platform deadline guarantee."
+  }
+}

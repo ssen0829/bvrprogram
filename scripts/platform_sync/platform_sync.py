@@ -264,10 +264,10 @@ class Client:
                 last_err = e
                 if attempt < retries:
                     delay = min(60, 5 * (2 ** attempt))
-                    print(f"  ! 网络错误，{delay}s 后重试：{str(e)[:160]}")
+                    print(f"  ! 网络错误，{delay}s 后重试：{type(e).__name__} (request details withheld)")
                     time.sleep(delay)
                     continue
-                raise ApiError(f"网络错误：{e}")
+                raise ApiError(f"网络错误：{type(e).__name__} (request details withheld)") from None
 
             status = resp.status
             if status == 401:
@@ -295,7 +295,7 @@ class Client:
                 snippet = resp.body()[:200].decode("utf-8", "replace")
                 raise ApiError(f"预期 JSON，实际 {ctype or '未知类型'}：{snippet[:120]}")
             return resp.json()
-        raise ApiError(str(last_err) if last_err else "未知请求错误")
+        raise ApiError(type(last_err).__name__ if last_err else "未知请求错误") from None
 
 
 def ensure_auth(client: Client) -> dict:
