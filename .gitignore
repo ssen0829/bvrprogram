@@ -25,3 +25,4 @@ Thumbs.db
 scripts/platform_sync/browser_profile/
 scripts/platform_sync/state/
 handoff/
+dashboard/raw_matches.json
