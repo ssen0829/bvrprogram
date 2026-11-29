@@ -23,6 +23,8 @@ sys.path.insert(0, str(ROOT / "releases" / "candidates" / "counter"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "endgame"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "endgame_v2"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "vetokiller3"))
+sys.path.insert(0, str(ROOT / "releases" / "candidates" / "cq_v6"))
+sys.path.insert(0, str(ROOT / "releases" / "candidates" / "cq_v7"))
 
 import v33_core as base_core  # noqa: E402
 import v33_core.picture  # noqa: E402,F401
@@ -48,12 +50,18 @@ import endgame_v2_core.settings  # noqa: E402,F401
 import vetokiller3_core  # noqa: E402,F401
 import vetokiller3_core.picture  # noqa: E402,F401
 import vetokiller3_core.settings  # noqa: E402,F401
+import cq_v6_core  # noqa: E402,F401
+import cq_v6_core.picture  # noqa: E402,F401
+import cq_v6_core.settings  # noqa: E402,F401
+import cq_v7_core  # noqa: E402,F401
+import cq_v7_core.picture  # noqa: E402,F401
+import cq_v7_core.settings  # noqa: E402,F401
 
 BASE_PKG = base_core
 # 战斗再投入修复(OUT 超时 -> 战斗再投入); 再投入期内的 inside 中止仍保留
 FIX_PKGS = (fix_core, shoot_core)
-# fight2/counter/endgame/vetokiller3: 在 FIX_PKGS 基础上, 再投入期内的 inside 中止只对无弹飞机生效
-FIGHT2_PKGS = (fight2_core, counter_core, endgame_core, endgame_v2_core, vetokiller3_core)
+# fight2/counter/endgame/vetokiller3/cq_v6/cq_v7: 在 FIX_PKGS 基础上, 再投入期内的 inside 中止只对无弹飞机生效
+FIGHT2_PKGS = (fight2_core, counter_core, endgame_core, endgame_v2_core, vetokiller3_core, cq_v6_core, cq_v7_core)
 
 CHECKS = []
 
