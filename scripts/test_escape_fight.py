@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "releases" / "candidates" / "fight2"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "counter"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "endgame"))
 sys.path.insert(0, str(ROOT / "releases" / "candidates" / "endgame_v2"))
+sys.path.insert(0, str(ROOT / "releases" / "candidates" / "vetokiller3"))
 
 import v33_core as base_core  # noqa: E402
 import v33_core.picture  # noqa: E402,F401
@@ -44,12 +45,15 @@ import endgame_core.settings  # noqa: E402,F401
 import endgame_v2_core  # noqa: E402,F401
 import endgame_v2_core.picture  # noqa: E402,F401
 import endgame_v2_core.settings  # noqa: E402,F401
+import vetokiller3_core  # noqa: E402,F401
+import vetokiller3_core.picture  # noqa: E402,F401
+import vetokiller3_core.settings  # noqa: E402,F401
 
 BASE_PKG = base_core
 # 战斗再投入修复(OUT 超时 -> 战斗再投入); 再投入期内的 inside 中止仍保留
 FIX_PKGS = (fix_core, shoot_core)
-# fight2/counter/endgame: 在 FIX_PKGS 基础上, 再投入期内的 inside 中止只对无弹飞机生效
-FIGHT2_PKGS = (fight2_core, counter_core, endgame_core, endgame_v2_core)
+# fight2/counter/endgame/vetokiller3: 在 FIX_PKGS 基础上, 再投入期内的 inside 中止只对无弹飞机生效
+FIGHT2_PKGS = (fight2_core, counter_core, endgame_core, endgame_v2_core, vetokiller3_core)
 
 CHECKS = []
 
@@ -273,6 +277,26 @@ def test_endgame_cold_limit():
     assert ok, (ok, why)
 
 
+def test_counter_target():
+    """制裁 counter-fire: 防御中、射手在 counter_range 内、机头可指向 -> 返回射手名; 否则 None。"""
+    f = build_flight(vetokiller3_core)
+    f.defending["red_1"] = (f.time + 8.0, {"shooter": "blue_1", "range_m": 45000.0})
+    place_track(f, 42.0)                      # 42 km < counter_range 48 km
+    assert f.counter_target("red_1") == "blue_1"
+    place_track(f, 52.0)                      # 超出 counter_range
+    assert f.counter_target("red_1") is None
+    place_track(f, 42.0)
+    f.jets["red_1"].missiles_left = 0         # winchester 不反打
+    assert f.counter_target("red_1") is None
+    f.jets["red_1"].missiles_left = 6
+    f.defending.pop("red_1")                  # 不在防御中
+    assert f.counter_target("red_1") is None
+    f.defending["red_1"] = (f.time + 8.0, {"shooter": "blue_1", "range_m": 45000.0})
+    f.kills = {"blue_1"}                      # 射手已确认击落
+    assert f.counter_target("red_1") is None
+
+
+check("counter target", test_counter_target)
 check("endgame cold limit", test_endgame_cold_limit)
 check("endgame press flag", test_endgame_press_flag)
 check("endgame press gates OUT", test_endgame_press_gates_out)
