@@ -13,11 +13,14 @@
 
 成电 BVR 空战 Agent 挑战赛 · 第二组 · 2026
 
-[策略设计](docs/STRATEGY.md) · [版本迭代](docs/ITERATIONS.md) · [成绩与 Elo](docs/RESULTS.md) · [运行指南](docs/USAGE.md)
+[在线可视化](https://battlereport3.pages.dev/) · [策略设计](docs/STRATEGY.md) · [版本迭代](docs/ITERATIONS.md) · [成绩与 Elo](docs/RESULTS.md) · [运行指南](docs/USAGE.md)
 
 </div>
 
 ![CR8.7、CR8.4、CR8.1 项目封面](docs/assets/cover.png)
+
+**[打开对战可视化展示 →](https://battlereport3.pages.dev/)**  
+此前制作的项目可视化网站，可配合下方策略与成绩图表浏览；其中展示内容以网站自身标注的版本和数据范围为准。
 
 ## 项目概览
 
