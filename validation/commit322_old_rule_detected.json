@@ -1,5 +1,0 @@
-{
-  "source": "experiments/reply321/range/player.py",
-  "exit_code": 1,
-  "output": "F\n======================================================================\nFAIL: test_new_profile_keeps_parent_gate_on_both_sides (__main__.CommitChecks.test_new_profile_keeps_parent_gate_on_both_sides)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_commit322.py\", line 22, in test_new_profile_keeps_parent_gate_on_both_sides\n    self.assertFalse(f.shot_window(pid)[0])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 1 test in 0.028s\n\nFAILED (failures=1)\n"
-}

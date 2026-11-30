@@ -1,9 +1,0 @@
-{
-  "entry": "releases/SkateGuard_v3_4_0/player.py",
-  "fingerprint": "3567108a1ebeccba1cb389990237d9d225df7b5573ee81afd1ec5fafa5aadd2b",
-  "calls": 1500,
-  "median_ms": 0.29795,
-  "p99_ms": 0.8984,
-  "max_ms": 3.2165,
-  "note": "Synthetic two-aircraft observation on this computer; not platform timeout proof."
-}

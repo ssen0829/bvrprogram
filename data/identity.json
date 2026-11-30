@@ -1,0 +1,23 @@
+{
+  "platform_name": "CR8.7",
+  "player_id": 225,
+  "internal_version": "3.15.0",
+  "local_archive_sha256": "83933918684c81dd366ad8eb98e01fea3d79cf54bf527b57a1429eb32d3d063f",
+  "mapping_basis": "Contemporaneous delivery records and platform name; platform upload hash unavailable",
+  "source_python_sha256": {
+    "player.py": "dd4a87f1ccb2c7f54edb8866c99d112ef51392a4a3699416018a68394034b8fe",
+    "merge315_core/adaptive.py": "9609c835f9fa8b8726e2e0ca6e1f9668a2bcbcdae5c262e2fdc55336cef3e699",
+    "merge315_core/config.py": "45af5e8f2cd0c8f6e0d342718fe26e0ddd32694925249291fac78c2f10319bdd",
+    "merge315_core/enhanced.py": "6c63a5c60685111a0b6ed5a806b0c137244fdbb32c14db964420d14d605344d4",
+    "merge315_core/flight.py": "f74adb07cbb9b02155a4fa0b6eb2e97d01b2c5302775e4b7e531a9cf26829866",
+    "merge315_core/focus.py": "ba29075cf3982cde838eb13bed7833410ff987d7f401f638c012dda49a06b897",
+    "merge315_core/geo.py": "1da78171616b380912bc792a46a05058191c80e0dd8ceb37873d9f98c360dd58",
+    "merge315_core/learned.py": "630b34031761d04133e6cce002b1d9c67deb7269efee26633964641d2ef22132",
+    "merge315_core/picture.py": "6164272d549b78f8b9e1c58db39905bfe68a898780489178620bac74cb5aefb3",
+    "merge315_core/pressure.py": "39adc4923780782e5f778cdd0131a0f6a550249060fbc946114921a75bc6d3a6",
+    "merge315_core/revision.py": "154d1c28e08e83bfa77c412b8ca969c4cb8faa5ebdcf465d1f8d4378e08572bf",
+    "merge315_core/settings.py": "5be559394b5f8ea8a0d78e499fa98fa6742f6268ed1719bc5f155d1c6bb161b6",
+    "merge315_core/tree.py": "d965f29f7276d21464c7c0f1136c18885468056e812ac6abc914c7f258d782eb",
+    "merge315_core/__init__.py": "9da65d0380d3dae6dc672c6e5c9f649cecf19be1334634c42744228fc2290ac3"
+  }
+}

@@ -1,139 +1,80 @@
-# BVR 2v2 策略开发
+<div align="center">
 
-**比赛已结束，最终选定版本：CR8.4 / Player172 / 内部3.9.1。** 源码入口为 `releases/SkateGuard_v3_9_1/player.py`。最终线上主榜第4，Elo1889.12；统一模拟榜第63，两个口径不能混用。后续候选不替代最终选定版本。
+# CR8.7 · BVR Air Combat Agent
 
-结题请先读 **[项目总结](reports/FINAL_PROJECT_SUMMARY.md)**、[比赛网站离线归档](archive/final_20261130/README.md)，或下载仓库后打开 `archive/final_20261130/index.html`。归档包含完整主榜289条、模拟/对比榜153个版本、交互模拟看板和平台指南。最终提交ZIP及新增原始证据收录于 `archive/final_evidence` 分卷；历史证据仍在 `handoff/presentation_materials/evidence`。
+**双机协同 · 行为树决策 · 局内反应识别 · 证据驱动迭代**
 
-以下为开发期间历史记录，其中“最新”“未上传”等描述仅适用于当时快照，以结题总结和版本对应表为准。
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Runtime](https://img.shields.io/badge/Agent-standard_library-16324F)
+![Tests](https://img.shields.io/badge/regression_tests-33_passed-218C74)
+![Simulation](https://img.shields.io/badge/simulation_rank-5_%2F_153-D99A24)
 
-最新 8.4 分支试评包：**[CR8.4_recovery_candidate.zip](dist/CR8.4_recovery_candidate.zip) /3.18.0**。仅取消二号机开局35秒侧向偏置；24个同组本地条件从12胜10平2负→12胜12平0负，包含Grind两场胜转平。63项检查通过，平台效果未测，不能承诺击败实际v6；[完整对照](reports/CR84_RECOVERY_REVIEW.md)。
+成电 BVR 空战 Agent 挑战赛 · 第二组 · 2026
 
-最新原版 8.1 小改候选：**[CR8.1_refined_candidate.zip](dist/CR8.1_refined_candidate.zip) / 3.17.0**。只将本机导弹支援预算由 35 秒缩短至 25 秒。与原版 8.1 同组 24 局：9 胜 14 平 1 负 → 10 胜 14 平 0 负；两场平转胜、一场负转平、一场胜转平。29 项检查通过。平台效果未验证，建议名称 CR8.1-refined；见 [完整对照](reports/CR81_REFINED_REVIEW.md)。
+[策略设计](docs/STRATEGY.md) · [版本迭代](docs/ITERATIONS.md) · [成绩与 Elo](docs/RESULTS.md) · [运行指南](docs/USAGE.md)
 
-最新待平台试评包：**[CR8.8_candidate.zip](dist/CR8.8_candidate.zip) / 3.16.0**。保持 CR8.7 的防御与支持，只放宽迎头目标跟进窗口。相同 28 条本地条件：11 胜 17 平 0 负 → 12 胜 16 平 0 负；4 场平转胜、3 场胜转平，69 项测试执行通过。收益小，平台强度尚未验证；见 [完整复盘](reports/CR88_RELEASE_REVIEW.md)。
+</div>
 
-队友制作结题汇报，请先读 **[汇报资料与三人分工入口](handoff/presentation_materials/README.md)**。仓库附原始对局与本地实验的压缩资料，按说明校验并解压，无需平台登录即可分析。
+![成绩总览](docs/assets/results.png)
 
-另有直接基于榜首原版 8.1 的独立支线：[CR8.1_plus_candidate.zip](dist/CR8.1_plus_candidate.zip)，内部版本 3.14.0。保留 8.1 的 62/54 km 节奏与 35 秒支持，增加待确认覆盖计数和目标反应识别。未上传平台，结论与局限见 [8.1 支线复盘](reports/CR81_BRANCH_REVIEW.md)。
+## 项目概览
 
-平台已出现 **CR8.7（Player 225）**：本轮外战 **17 胜 6 负 17 平，ELO 1583.86**，未体现此前本地测试的收益。与 CR8.6 共有 40 个相同对手 ID 加阵营条件，CR8.6 为 18 胜 16 平 6 负，CR8.7 为 17 胜 17 平 6 负；种子未受控。两场对手进程退出获胜单列。详见 [CR8.7 实战复盘](reports/CR87_PLATFORM_REVIEW.md)。
+CR8.7 是用于 2v2 超视距空战仿真的规则型智能体。两架飞机分别执行行为树，共享雷达航迹、导弹覆盖与局内目标反应记录，在进攻、导弹支援、规避和重入交战之间切换。
 
-此前交付的 **[CR8.7_candidate.zip](dist/CR8.7_candidate.zip) / SkateGuard 3.15.0** 源码为 `releases/SkateGuard_v3_15_0/`。其本地 24 局 11 胜 13 平 0 负仅代表该测试集；完整基线缺失与验证限制见 [合并候选复盘](reports/MERGE8184_RELEASE_REVIEW.md)。平台 API 没有提供上传 ZIP 哈希，当前无法从 API 验证上传包的字节身份。请勿将该候选继续描述成已证实线上升级。
+本仓库保留赛后统一模拟榜中本队成绩最好的 **CR8.7**，对应平台 **Player225**、内部 **3.15.0**。它是可解释的策略程序，没有训练神经网络，也不依赖外部模型、在线推理服务或网络请求。
 
-用户已确认线上 CR8.6 上传的是 **[CR8.6_candidate.zip](dist/CR8.6_candidate.zip) / 3.13.0**。其本地收益未转化为已验证的线上提升，线上问题见 [平台复盘](reports/MERGE8184_PLATFORM_REVIEW.md)。
+| 赛后统一模拟榜 | Elo | 红方得分率 | 蓝方得分率 |
+|:---:|:---:|:---:|:---:|
+| **5 / 153** | **1703.46** | **67.1%** | **65.4%** |
 
-当前版本为 **CR8.5 / [dist/CR8.5.zip](dist/CR8.5.zip)**，源码在 `releases/SkateGuard_v3_11_0/`，详见 [当前评测报告](reports/CR86_RELEASE_REVIEW.md)。同组本地 22 场从未发布的 3.10.0 的 11 胜 10 平 1 负，变为 14 胜 8 平 0 负；新版平台表现仍待验证。
+上述得分率为“胜计 1、平计 0.5”。平台从相同初始分出发进行 **2,048 轮模拟，每轮总计 97,920 局**；CR8.7 每轮平均参与约 **1,252.9 局**。这是平台模拟统计，不等于我们重新运行了这些真实仿真。
 
-提交包已按排行榜名称整理，见 [版本对应表](VERSION_MAP.md)。ZIP 字节与内部目录保持原样；源码目录沿用原名，打包和审计脚本通过 `release_versions.json` 查找当前包名。此前 3.10.0 未发布；`CR7.2_inferred.zip`、`CR7.3_inferred.zip` 为按时间推定，未确认版本带 `UNCONFIRMED` 标记。
+CR8.7 在线上累计榜为第 **110**、Elo **1574.76**。本队线上最佳 CR8.4 为第 **4**，但统一模拟为第 **63**。两种评测口径不同，本仓库选择 CR8.7 是基于统一模拟结果，并不宣称它在所有对手、阵营和赛程下都最优。详见[成绩解读](docs/RESULTS.md)。
 
-历史 CR7.7 基线为 `releases/SkateGuard_v3_3_0/player.py`，详见 [RELEASE_v3_3.md](RELEASE_v3_3.md)。早期实验见 [复盘](reports/CR77_HANDOFF_REVIEW.md) 与 [对照](reports/CR77_EXPERIMENT_RESULTS.md)。本地对手快照位于 `benchmarks/`。
-历史 CR7.6 基线为 `releases/SkateGuard_v3_2_0/`，各版本均保留用于对照。
-新机器先读 [TEAM_SETUP.md](TEAM_SETUP.md)。`my_agent` 是早期开发版本，不能代表最新候选。
+## 关键设计
 
-当前项目已在 Windows Docker Desktop（Linux/WSL2）和 Python 3.12 上跑通。
-Docker 数据目录为 D 盘；策略、虚拟环境、实验和回放也放在本项目内。
+- **双机共享态势**：共享航迹和武器状态，每架飞机独立选择当前可执行的机动。
+- **机会目标优先**：在合法目标中优先考虑几何距离，同时保留导弹覆盖和待确认发射约束。
+- **分层射击窗口**：迎头首射 62 km、后续 54 km；冷目标与已识别早期规避目标采用更近的门限。
+- **有限时间支援**：优先支援本机实际发射、尚未自主锁定的导弹，沿用 35 秒支援预算。
+- **局内识别与修订**：只在确认发射和新鲜雷达观测成立时记录目标规避；出现敌方实际发射等矛盾证据后撤销被动标签。
+- **接口与状态防护**：每帧重解目标索引，处理观测缺失、发射未确认、来弹防御和跨局 reset。
 
-## 文件
+策略门限不是无条件开火指令，雷达可见性、防御状态、弹药与覆盖约束仍会阻止发射。[查看策略架构与代码映射 →](docs/STRATEGY.md)
 
-- `releases/SkateGuard_v3_11_0/player.py`：当前 CR8.5 提交入口，标准库实现，支持红蓝两侧。
-- `my_agent/player.py`：早期开发入口，保留用于历史对照。
-- `my_agent/settings.json`：战术配置，无需修改核心代码即可调参数。
-- `my_agent/skateguard_core/`：Wall 参考实现及扩展。来源见 `my_agent/PROVENANCE.md`。
-- `scripts/evaluate.py`：固定对手、红蓝轮换、独立容器评估。
-- `scripts/report.py`：从已完成实验生成 Markdown 报告。
-- `scripts/sweep.py`：每次扫描一个参数。
-- `scripts/package.py`：导入、依赖、动作契约与压缩包解压检查。
-- `scripts/test_agent.py`：针对导弹接近率、目标排序、失踪平台、重置、规避和发射确认的检查。
-- `experiments/`：每组实验的配置、源码快照、结果、日志和 ACMI。
-- `dist/`：需要提交时手动生成 ZIP；优化阶段不生成提交包。
+## 快速开始
 
-## 运行
+Python 3.10+ 即可运行保留的单元测试和打包工具，无需安装第三方库：
 
-从项目根目录打开 PowerShell，先启动 Docker Desktop，等 Engine running。
-
-```powershell
-$python = '.\bvr-mission-20261126\.venv\Scripts\python.exe'
-
-# 对 Grind、Wall，红蓝各三局，共十二局
-& $python scripts/evaluate.py --repeats 3 --label candidate
-
-# 快速检查：每个对手红蓝各一局，共四局
-& $python scripts/evaluate.py --repeats 1 --label quick
-
-# 对上一版或队友的入口评估
-& $python scripts/evaluate.py --opponents ./previous_agent/player.py --repeats 3 --label previous
-
-# 参数搜索：只改变导弹威胁的 TTC 阈值，其余参数不变
-& $python scripts/sweep.py --section agent --parameter threat_ttc_s --values 35 45 55 --repeats 1
-
-# 优化阶段只运行行为检查
-& $python scripts/test_agent.py
+```bash
+git clone https://github.com/ssen0829/bvrprogram.git
+cd bvrprogram
+python -m unittest discover -s tests -v
+python tools/build_submission.py
 ```
 
-`run_match.ps1` 是红蓝交换的两局快捷入口，例：
+提交包输出到 `dist/CR8.7.zip`，校验文件为 `dist/CR8.7.zip.sha256`。构建工具校验冻结 Python 源码、红蓝接口、ZIP 完整性及解包后的独立导入。新包目录与说明经过整理，**不与历史上传 ZIP 字节相同**。
 
-```powershell
-.\scripts\run_match.ps1 -Opponent grind
+真实对战需要主办方比赛环境、场景和运行器；这些依赖不包含在本仓库。上述测试验证工程与策略约束，不代表完整比赛复现。[接入 Player 接口 →](docs/USAGE.md)
+
+## 迭代留下的经验
+
+从 CR7 系列的动作稳定性和导弹诊断，到 CR8.1 的目标几何、CR8.4 的反应识别，再到 CR8.7 的策略组合，我们逐步把“能运行”变成“能解释、能比较”。后期多次实验也说明：**本地多赢几局，不足以证明线上更强**。
+
+因此，最终整理保留成绩口径、失败尝试与证据限制；历史版本只保留迭代说明，不再将多套源码、回放分卷或开发日志混在公开目录。[阅读迭代记录 →](docs/ITERATIONS.md)
+
+## 仓库结构
+
+```text
+agent/       CR8.7 唯一保留的策略源码与来源说明
+data/        本队版本成绩摘录、版本身份和源码校验值
+docs/        策略、迭代、评分、运行与公开范围说明
+tests/       33 个无仿真引擎依赖的回归检查
+tools/       打包、Elo 计算与图表生成工具
 ```
 
-评估使用 `19921`，不会占用手动启动的 `bvr-mission` 的 `19920`。
-每局创建唯一容器，结束后只删除自己创建的容器。
-同时评估时传入不同的 `--port`，例如 `19922`。
-强制终止进程可能留下评估容器，按容器名检查后再清理，勿批量删除其他容器。
+成绩来源为比赛平台赛后快照，截止说明为北京时间 **2026-11-30 10:00**，原始字段与抓取时间保存在 [data/results.json](data/results.json)。公开版仅保留必要的本队成绩，不包含账号、会话、私有配置或个人登录信息。[数据与来源说明](docs/PUBLICATION.md)。
 
-## 策略
+## 来源与使用范围
 
-沿用 Wall 的横队、目标分配、Skate/Banzai、射后支援和重投阶段。
-当前优化版设置 `out_policy: "skate"`，数量占优后也不自动切换到 Banzai，避免收近发射和脱离距离。
-上一版源码保存在 `experiments/candidates/v1_frozen/`，本轮分析见 `OPTIMIZATION.md`。
-扩展从 raw 读取敌方在飞导弹，按目标身份、三维距离、相对速度和径向 TTC 判断威胁。
-最新 3.1 候选提前规避来袭导弹，雷达丢失后利用官方防御机动保留的历史目标继续 EXTEND；无弹后优先撤离。具体有效参数及结果见最新发布说明。
-raw 导弹不是可直接填入 `target_select` 的目标。
-
-每步把目标名称映射到本机当帧的排序列表。发射请求经过等待窗口后确认，未确认则退避后允许重试。
-沿用每目标空中导弹上限及同机同目标发射间隔，避免每步重复排队。
-
-`dynamic_launch` 是默认关闭的实验开关：根据目标朝向、高差、速度和接近趋势收缩发射窗口。
-它是启发式门槛，不是导弹运动学模型；已有小样本未显示额外收益。
-当前没有进行神经网络训练，也不需要 GPU。
-
-## 读结果
-
-实验目录包含：
-
-- `manifest.json`：源码 SHA256、对手及运行参数。
-- `agent_source/`：冻结的策略源码，后续修改不会改变新工具启动的实验。
-- `matches.json` / `matches.csv`、`summary.json`、`REPORT.md`：逐局结果与汇总。
-- 每局 `red.jsonl`、`blue.jsonl`：动作、阶段、事件、来弹和己方导弹。
-- 每局 `console.log`、`mission.log` 与 `replays/*.acmi`。
-- 新评估另存 `frames.jsonl`（含最后一步）、`missile_outcomes.json`，及带真实命中/近失事件文字的 `_diagnostic.acmi`。诊断回放保留原始采样轨迹，不代表提高了采样频率。
-
-用 Tacview 打开 ACMI。未实际打开 Tacview 检查的回放，仅保证文件已生成。
-不要仅以 `active_track_count` 判断命中；TTC 是径向估计，也不保证拦截时间。
-场景存在确定性，多次相同结果不代表测试覆盖了不同初始态势。seed 不保证传入 mission。
-线上对手和规则可能变化，以平台评估为准。
-
-## 队友协作
-
-建议将源码加入团队私有 Git 仓库，`experiments/`、虚拟环境和镜像不进仓库。
-不自动连接或创建远程仓库，避免误传主办方提供的镜像和资料。
-
-每人一个分支。一个人负责 `adaptive.py` 的规避，一个人负责攻击窗口和配置，另一个人负责评估与复盘。
-合并前记录“问题、改动、预期”，通过行为检查并至少完成红蓝交换对局。
-同一轮评估期间不要覆盖队友的源码；当前工具会复制候选源码，但对手文件仍应使用固定版本。
-主办方更新 wheel、镜像、场景时，重新建立基线，避免跨版本比较。
-
-## 新机器准备
-
-需要 Docker、本项目配套 mission 镜像和场景，以及 Python 3.10–3.12。
-按 `bvr-mission-20261126/README.md` 创建虚拟环境并安装 wheel。
-先解压配套场景到 `bvr-mission-20261126/scenarios`，再导入镜像；评估脚本会自动启动 mission。
-Linux 上 Python 路径改为 `.venv/bin/python`，其余 Python 工具可直接使用。
-服务器 Docker 权限未解决前，继续在本机评估即可。
-
-## 提交
-
-评估和参数扫描不会自动打包。现有提交包名称见 [版本对应表](VERSION_MAP.md)。
-确定提交版本后，再手动运行 `scripts/package.py --agent releases/SkateGuard_v3_11_0` 生成 `dist/CR8.5.zip`，入口仍为包内的 `SkateGuard_v3_11_0/player.py`。文件名映射不改变内部入口。
-名称本队唯一，每次上传记录源码 SHA256 和对应实验目录。
-本地测试不替代平台校验；脚本不会自动上传、使用账号或消耗提交额度。
+行为树、编队与基础几何实现沿用比赛提供的 Wall 参考 Player，并加入本项目策略扩展。保留其来源说明，不将参考实现重新声明为原创，也不擅自授予第三方代码新的开源许可。复用前请核对主办方条款，详见 [NOTICE.md](NOTICE.md)。

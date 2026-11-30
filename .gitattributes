@@ -1,4 +1,4 @@
-# Preserve evidence and frozen source bytes for checksum verification.
-archive/** -text
-releases/** -text
-handoff/presentation_materials/evidence/** -text
+* text=auto eol=lf
+agent/** -text
+*.png binary
+*.zip binary
