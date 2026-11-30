@@ -1,10 +1,24 @@
 # BVR 2v2 策略开发
 
+**比赛已结束，最终选定版本：CR8.4 / Player172 / 内部3.9.1。** 源码入口为 `releases/SkateGuard_v3_9_1/player.py`。最终线上主榜第4，Elo1889.12；统一模拟榜第63，两个口径不能混用。后续候选不替代最终选定版本。
+
+结题请先读 **[项目总结](reports/FINAL_PROJECT_SUMMARY.md)**、[比赛网站离线归档](archive/final_20261130/README.md)，或下载仓库后打开 `archive/final_20261130/index.html`。归档包含完整主榜289条、模拟/对比榜153个版本、交互模拟看板和平台指南。最终提交ZIP及新增原始证据收录于 `archive/final_evidence` 分卷；历史证据仍在 `handoff/presentation_materials/evidence`。
+
+以下为开发期间历史记录，其中“最新”“未上传”等描述仅适用于当时快照，以结题总结和版本对应表为准。
+
+最新 8.4 分支试评包：**[CR8.4_recovery_candidate.zip](dist/CR8.4_recovery_candidate.zip) /3.18.0**。仅取消二号机开局35秒侧向偏置；24个同组本地条件从12胜10平2负→12胜12平0负，包含Grind两场胜转平。63项检查通过，平台效果未测，不能承诺击败实际v6；[完整对照](reports/CR84_RECOVERY_REVIEW.md)。
+
+最新原版 8.1 小改候选：**[CR8.1_refined_candidate.zip](dist/CR8.1_refined_candidate.zip) / 3.17.0**。只将本机导弹支援预算由 35 秒缩短至 25 秒。与原版 8.1 同组 24 局：9 胜 14 平 1 负 → 10 胜 14 平 0 负；两场平转胜、一场负转平、一场胜转平。29 项检查通过。平台效果未验证，建议名称 CR8.1-refined；见 [完整对照](reports/CR81_REFINED_REVIEW.md)。
+
+最新待平台试评包：**[CR8.8_candidate.zip](dist/CR8.8_candidate.zip) / 3.16.0**。保持 CR8.7 的防御与支持，只放宽迎头目标跟进窗口。相同 28 条本地条件：11 胜 17 平 0 负 → 12 胜 16 平 0 负；4 场平转胜、3 场胜转平，69 项测试执行通过。收益小，平台强度尚未验证；见 [完整复盘](reports/CR88_RELEASE_REVIEW.md)。
+
 队友制作结题汇报，请先读 **[汇报资料与三人分工入口](handoff/presentation_materials/README.md)**。仓库附原始对局与本地实验的压缩资料，按说明校验并解压，无需平台登录即可分析。
 
 另有直接基于榜首原版 8.1 的独立支线：[CR8.1_plus_candidate.zip](dist/CR8.1_plus_candidate.zip)，内部版本 3.14.0。保留 8.1 的 62/54 km 节奏与 35 秒支持，增加待确认覆盖计数和目标反应识别。未上传平台，结论与局限见 [8.1 支线复盘](reports/CR81_BRANCH_REVIEW.md)。
 
-最新待平台验证候选为 **[CR8.7_candidate.zip](dist/CR8.7_candidate.zip) / SkateGuard 3.15.0**，源码 `releases/SkateGuard_v3_15_0/`。直接合并实际 8.1 与 8.4；15 个已完成同组条件从原版 8.4 的 4 胜 9 平 2 负变为 6 胜 9 平 0 负，候选全部 24 局为 11 胜 13 平 0 负。原版另 9 次因 Docker 磁盘空间故障未完成，不能视为完整 24 局升级验证；84 项测试执行通过。详见 [合并候选复盘](reports/MERGE8184_RELEASE_REVIEW.md)。
+平台已出现 **CR8.7（Player 225）**：本轮外战 **17 胜 6 负 17 平，ELO 1583.86**，未体现此前本地测试的收益。与 CR8.6 共有 40 个相同对手 ID 加阵营条件，CR8.6 为 18 胜 16 平 6 负，CR8.7 为 17 胜 17 平 6 负；种子未受控。两场对手进程退出获胜单列。详见 [CR8.7 实战复盘](reports/CR87_PLATFORM_REVIEW.md)。
+
+此前交付的 **[CR8.7_candidate.zip](dist/CR8.7_candidate.zip) / SkateGuard 3.15.0** 源码为 `releases/SkateGuard_v3_15_0/`。其本地 24 局 11 胜 13 平 0 负仅代表该测试集；完整基线缺失与验证限制见 [合并候选复盘](reports/MERGE8184_RELEASE_REVIEW.md)。平台 API 没有提供上传 ZIP 哈希，当前无法从 API 验证上传包的字节身份。请勿将该候选继续描述成已证实线上升级。
 
 用户已确认线上 CR8.6 上传的是 **[CR8.6_candidate.zip](dist/CR8.6_candidate.zip) / 3.13.0**。其本地收益未转化为已验证的线上提升，线上问题见 [平台复盘](reports/MERGE8184_PLATFORM_REVIEW.md)。
 

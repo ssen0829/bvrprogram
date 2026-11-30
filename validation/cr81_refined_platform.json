@@ -1,0 +1,3483 @@
+{
+  "snapshot": "incoming\\latest_platform_20261129_223904",
+  "player_name": "我已出舱感觉良好",
+  "player_id": 235,
+  "upload_hash_verified": false,
+  "counts": {
+    "win": 7,
+    "draw": 4,
+    "loss": 3
+  },
+  "side_counts": {
+    "red": {
+      "win": 2,
+      "loss": 3,
+      "draw": 2
+    },
+    "blue": {
+      "draw": 2,
+      "win": 5
+    }
+  },
+  "elo": 1573.52,
+  "evaluation_completed": 16,
+  "evaluation_total": 42,
+  "duplicate_groups": [
+    [
+      11263,
+      11259
+    ],
+    [
+      11244,
+      11242
+    ]
+  ],
+  "independent_trajectories": 14,
+  "observations": [
+    {
+      "match_id": 11274,
+      "side": "red",
+      "opponent": "airprofly-v3.34",
+      "opponent_id": 215,
+      "result": "win",
+      "our_score": 2,
+      "opponent_score": 1,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 156.0,
+          "range_km": 59.36,
+          "last_seen_s": 229.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:788"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 176.0,
+          "range_km": 47.42,
+          "last_seen_s": 238.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:911"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 183.0,
+          "range_km": 59.95,
+          "last_seen_s": 255.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:956"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 234.0,
+          "range_km": 51.08,
+          "last_seen_s": 304.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:1362"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 240.0,
+          "range_km": 47.19,
+          "last_seen_s": 305.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:1413"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 328.0,
+          "range_km": 44.34,
+          "last_seen_s": 380.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:2000"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 328.0,
+          "range_km": 44.36,
+          "last_seen_s": 382.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:2002"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 331.0,
+          "range_km": 47.62,
+          "last_seen_s": 388.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:2025"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 391.0,
+          "range_km": 51.99,
+          "last_seen_s": 453.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:2483"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 399.0,
+          "range_km": 47.55,
+          "last_seen_s": 471.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:2534"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 414.0,
+          "range_km": 46.99,
+          "last_seen_s": 470.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:2641"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 462.0,
+          "range_km": 49.38,
+          "last_seen_s": 523.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:3014"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 477.0,
+          "range_km": 43.65,
+          "last_seen_s": 558.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:3128"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 480.0,
+          "range_km": 42.33,
+          "last_seen_s": 524.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:3147"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 480.0,
+          "range_km": 44.1,
+          "last_seen_s": 530.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:3149"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 623.0,
+          "range_km": 51.72,
+          "last_seen_s": 695.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11274\\replay.acmi:3985"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 623.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 398,
+            "CRANK_SUPPORT": 62,
+            "EXTEND": 209,
+            "ZONE_RESET": 48
+          }
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 480.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 278,
+            "CRANK_SUPPORT": 35,
+            "EXTEND": 359,
+            "ZONE_RESET": 45
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 480.0,
+          "maneuvers": {
+            "NONE": 1,
+            "ZONE_RESET": 121,
+            "FAST_APPROACH": 241,
+            "DIRECT_APPROACH": 4,
+            "EXTEND": 323,
+            "CLIMB_POSITION": 30,
+            "CRANK_SUPPORT": 1
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 523.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 477.0,
+          "maneuvers": {
+            "NONE": 1,
+            "ZONE_RESET": 116,
+            "FAST_APPROACH": 207,
+            "DIRECT_APPROACH": 4,
+            "EXTEND": 170,
+            "CRANK_SUPPORT": 25
+          }
+        }
+      },
+      "trajectory_sha256": "d3bfac8992f0f66d2c68c03b8fcc8de84f2144954ef0529cf2dcd5f550a9d9e8",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11274,
+        "evaluation_id": 3007,
+        "red_player_id": 235,
+        "red_player_name": "我已出舱感觉良好",
+        "red_team_name": "第二组",
+        "blue_player_id": 215,
+        "blue_player_name": "airprofly-v3.34",
+        "blue_team_name": "第三组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "red_elo_before": 1556.78,
+        "blue_elo_before": 1572.86,
+        "red_elo_after": 1573.52,
+        "blue_elo_after": 1556.12,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m13/2v2_replay_20261129_223836.acmi",
+        "duration": 721.0,
+        "seed": 681675895,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:38:56.095802"
+      }
+    },
+    {
+      "match_id": 11272,
+      "side": "red",
+      "opponent": "u2.3",
+      "opponent_id": 232,
+      "result": "win",
+      "our_score": 2,
+      "opponent_score": 1,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 156.0,
+          "range_km": 59.56,
+          "last_seen_s": 234.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11272\\replay.acmi:788"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 205.0,
+          "range_km": 50.93,
+          "last_seen_s": 277.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11272\\replay.acmi:1083"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 221.0,
+          "range_km": 59.54,
+          "last_seen_s": 293.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11272\\replay.acmi:1193"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 223.0,
+          "range_km": 40.76,
+          "last_seen_s": 291.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11272\\replay.acmi:1213"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 261.0,
+          "range_km": 50.44,
+          "last_seen_s": 330.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11272\\replay.acmi:1530"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 325.0,
+          "range_km": 52.23,
+          "last_seen_s": 380.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11272\\replay.acmi:1994"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 343.0,
+          "range_km": 42.27,
+          "last_seen_s": 382.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11272\\replay.acmi:2110"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 371.0,
+          "range_km": 51.17,
+          "last_seen_s": 435.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11272\\replay.acmi:2307"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 371.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 301,
+            "CRANK_SUPPORT": 90,
+            "EXTEND": 326
+          }
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 261.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 191,
+            "CRANK_SUPPORT": 90,
+            "EXTEND": 436
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 380.0,
+          "last_ammo": "4.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 180,
+            "CRANK_SUPPORT": 47,
+            "EXTEND": 127,
+            "ZONE_RESET": 22
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "4.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 375,
+            "OFFSET_APPROACH": 30,
+            "CRANK_SUPPORT": 72,
+            "EXTEND": 169,
+            "ZONE_RESET": 71
+          }
+        }
+      },
+      "trajectory_sha256": "b98ae821eb41cac02716efa299d0fbfaa5e244b4d0086027ed8612df9430b4f0",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11272,
+        "evaluation_id": 3007,
+        "red_player_id": 235,
+        "red_player_name": "我已出舱感觉良好",
+        "red_team_name": "第二组",
+        "blue_player_id": 232,
+        "blue_player_name": "u2.3",
+        "blue_team_name": "第七组",
+        "result": "red_win",
+        "outcome": "narrow",
+        "red_remaining": 2,
+        "blue_remaining": 1,
+        "red_elo_before": 1547.68,
+        "blue_elo_before": 1387.35,
+        "red_elo_after": 1556.78,
+        "blue_elo_after": 1378.25,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m15/2v2_replay_20261129_223815.acmi",
+        "duration": 721.0,
+        "seed": 201845717,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:38:40.774352"
+      }
+    },
+    {
+      "match_id": 11270,
+      "side": "blue",
+      "opponent": "g3",
+      "opponent_id": 199,
+      "result": "draw",
+      "our_score": 2,
+      "opponent_score": 2,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 159.0,
+          "range_km": 59.3,
+          "last_seen_s": 233.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:805"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 191.0,
+          "range_km": 57.15,
+          "last_seen_s": 266.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:994"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 219.0,
+          "range_km": 59.72,
+          "last_seen_s": 294.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:1193"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 294.0,
+          "range_km": 52.09,
+          "last_seen_s": 347.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:1708"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 298.0,
+          "range_km": 49.75,
+          "last_seen_s": 361.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:1732"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 391.0,
+          "range_km": 51.25,
+          "last_seen_s": 452.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:2314"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 402.0,
+          "range_km": 51.21,
+          "last_seen_s": 465.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:2382"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 432.0,
+          "range_km": 51.43,
+          "last_seen_s": 491.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:2593"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 450.0,
+          "range_km": 42.09,
+          "last_seen_s": 510.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:2738"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 511.0,
+          "range_km": 35.12,
+          "last_seen_s": 573.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:3164"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 569.0,
+          "range_km": 46.01,
+          "last_seen_s": 628.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11270\\replay.acmi:3512"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "3.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 331,
+            "DIRECT_APPROACH": 20,
+            "CRANK_SUPPORT": 9,
+            "EXTEND": 223,
+            "BEAM_DEFEND": 72,
+            "ZONE_RESET": 62
+          }
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "2.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 306,
+            "EXTEND": 225,
+            "BEAM_DEFEND": 82,
+            "ZONE_RESET": 68,
+            "DIRECT_APPROACH": 27,
+            "CRANK_SUPPORT": 9
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 511.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 383,
+            "CRANK_SUPPORT": 76,
+            "EXTEND": 238,
+            "ZONE_RESET": 20
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 450.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 274,
+            "CRANK_SUPPORT": 90,
+            "EXTEND": 332,
+            "ZONE_RESET": 21
+          }
+        }
+      },
+      "trajectory_sha256": "55a47b1fda8bf01e02b5a59f67d15f4b70c7750643026539b24db2dd0f4086fc",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11270,
+        "evaluation_id": 3007,
+        "red_player_id": 199,
+        "red_player_name": "g3",
+        "red_team_name": "第六组",
+        "blue_player_id": 235,
+        "blue_player_name": "我已出舱感觉良好",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1336.68,
+        "blue_elo_before": 1552.09,
+        "red_elo_after": 1341.09,
+        "blue_elo_after": 1547.68,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m14/2v2_replay_20261129_223812.acmi",
+        "duration": 721.0,
+        "seed": 1209343830,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:38:31.805346"
+      }
+    },
+    {
+      "match_id": 11266,
+      "side": "red",
+      "opponent": "u2.2",
+      "opponent_id": 220,
+      "result": "loss",
+      "our_score": 1,
+      "opponent_score": 2,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 158.0,
+          "range_km": 58.82,
+          "last_seen_s": 233.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11266\\replay.acmi:798"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 199.0,
+          "range_km": 51.23,
+          "last_seen_s": 271.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11266\\replay.acmi:1045"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 214.0,
+          "range_km": 59.52,
+          "last_seen_s": 287.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11266\\replay.acmi:1148"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 217.0,
+          "range_km": 40.95,
+          "last_seen_s": 285.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11266\\replay.acmi:1176"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 260.0,
+          "range_km": 47.85,
+          "last_seen_s": 323.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11266\\replay.acmi:1538"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 269.0,
+          "range_km": 51.89,
+          "last_seen_s": 341.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11266\\replay.acmi:1616"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 326.0,
+          "range_km": 52.22,
+          "last_seen_s": 386.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11266\\replay.acmi:2056"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 375.0,
+          "range_km": 45.02,
+          "last_seen_s": 433.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11266\\replay.acmi:2367"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 585.0,
+          "range_km": 41.83,
+          "last_seen_s": 636.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11266\\replay.acmi:3491"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 636.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 375.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 299,
+            "CRANK_SUPPORT": 96,
+            "EXTEND": 237
+          }
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 260.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 190,
+            "CRANK_SUPPORT": 90,
+            "EXTEND": 437
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "3.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 511,
+            "EXTEND": 137,
+            "ZONE_RESET": 46,
+            "CRANK_SUPPORT": 23
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "4.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 425,
+            "EXTEND": 201,
+            "ZONE_RESET": 71,
+            "CRANK_SUPPORT": 20
+          }
+        }
+      },
+      "trajectory_sha256": "271dc1dbe02b7542411d267b56aeb1e6a3ce0b7a5f009b0a958a1bd0c0ab909e",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11266,
+        "evaluation_id": 3007,
+        "red_player_id": 235,
+        "red_player_name": "我已出舱感觉良好",
+        "red_team_name": "第二组",
+        "blue_player_id": 220,
+        "blue_player_name": "u2.2",
+        "blue_team_name": "第七组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1572.46,
+        "blue_elo_before": 1475.1,
+        "red_elo_after": 1552.09,
+        "blue_elo_after": 1495.47,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m10/2v2_replay_20261129_223717.acmi",
+        "duration": 721.0,
+        "seed": 1478352480,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:37:48.106783"
+      }
+    },
+    {
+      "match_id": 11264,
+      "side": "red",
+      "opponent": "v6-hold48-veto",
+      "opponent_id": 219,
+      "result": "loss",
+      "our_score": 1,
+      "opponent_score": 2,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 159.0,
+          "range_km": 60.7,
+          "last_seen_s": 223.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:805"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 161.0,
+          "range_km": 59.38,
+          "last_seen_s": 226.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:815"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 220.0,
+          "range_km": 59.33,
+          "last_seen_s": 285.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:1227"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 221.0,
+          "range_km": 58.71,
+          "last_seen_s": 284.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:1239"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 301.0,
+          "range_km": 51.33,
+          "last_seen_s": 369.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:1778"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 306.0,
+          "range_km": 47.07,
+          "last_seen_s": 351.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:1807"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 310.0,
+          "range_km": 44.67,
+          "last_seen_s": 364.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:1840"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 332.0,
+          "range_km": 51.17,
+          "last_seen_s": 405.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:2014"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 350.0,
+          "range_km": 41.7,
+          "last_seen_s": 417.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:2177"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 394.0,
+          "range_km": 49.39,
+          "last_seen_s": 462.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:2521"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 412.0,
+          "range_km": 42.44,
+          "last_seen_s": 495.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:2661"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 598.0,
+          "range_km": 49.49,
+          "last_seen_s": 664.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:3737"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 616.0,
+          "range_km": 40.53,
+          "last_seen_s": 684.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:3846"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 684.0,
+          "range_km": 25.93,
+          "last_seen_s": 709.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:4302"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 702.0,
+          "range_km": 22.19,
+          "last_seen_s": 711.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:4413"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 720.0,
+          "range_km": 43.53,
+          "last_seen_s": 721.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11264\\replay.acmi:4512"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 709.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 412.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 259,
+            "CRANK_SUPPORT": 47,
+            "EXTEND": 373,
+            "ZONE_RESET": 26
+          }
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 350.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 215,
+            "EXTEND": 412,
+            "ZONE_RESET": 24,
+            "CRANK_SUPPORT": 66
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 720.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "OFFSET_APPROACH": 31,
+            "FAST_APPROACH": 506,
+            "EXTEND": 136,
+            "ZONE_RESET": 44
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 616.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "OFFSET_APPROACH": 31,
+            "FAST_APPROACH": 334,
+            "CRANK_SUPPORT": 2,
+            "EXTEND": 275,
+            "ZONE_RESET": 75
+          }
+        }
+      },
+      "trajectory_sha256": "30273963ff733634a44b3ec1926f18a78a629969192a6e213544bd217dfcb181",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11264,
+        "evaluation_id": 3007,
+        "red_player_id": 235,
+        "red_player_name": "我已出舱感觉良好",
+        "red_team_name": "第二组",
+        "blue_player_id": 219,
+        "blue_player_name": "v6-hold48-veto",
+        "blue_team_name": "第五组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1578.94,
+        "blue_elo_before": 1816.99,
+        "red_elo_after": 1572.46,
+        "blue_elo_after": 1823.47,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m12/2v2_replay_20261129_223721.acmi",
+        "duration": 721.0,
+        "seed": 40143358,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:37:45.137926"
+      }
+    },
+    {
+      "match_id": 11263,
+      "side": "blue",
+      "opponent": "v9.48-Player",
+      "opponent_id": 224,
+      "result": "win",
+      "our_score": 2,
+      "opponent_score": 0,
+      "new": true,
+      "end_s": 601.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 156.0,
+          "range_km": 59.38,
+          "last_seen_s": 216.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:790"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 163.0,
+          "range_km": 54.82,
+          "last_seen_s": 228.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:830"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 201.0,
+          "range_km": 55.52,
+          "last_seen_s": 264.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:1098"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 256.0,
+          "range_km": 43.65,
+          "last_seen_s": 307.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:1474"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 260.0,
+          "range_km": 41.48,
+          "last_seen_s": 329.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:1499"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 331.0,
+          "range_km": 51.14,
+          "last_seen_s": 391.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:1983"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 334.0,
+          "range_km": 49.17,
+          "last_seen_s": 405.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:1999"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 436.0,
+          "range_km": 51.51,
+          "last_seen_s": 486.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:2598"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 443.0,
+          "range_km": 46.93,
+          "last_seen_s": 503.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:2632"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 480.0,
+          "range_km": 51.46,
+          "last_seen_s": 546.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:2858"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 498.0,
+          "range_km": 42.47,
+          "last_seen_s": 578.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:2974"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 558.0,
+          "range_km": 45.3,
+          "last_seen_s": 600.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11263\\replay.acmi:3328"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 600.0,
+          "last_ammo": "2.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 41,
+            "FAST_APPROACH": 252,
+            "REJOIN": 47,
+            "DIRECT_APPROACH": 2,
+            "DESCEND_ACCELERATE": 56,
+            "EXTEND": 65,
+            "BEAM_DEFEND": 52,
+            "ZONE_RESET": 84
+          }
+        },
+        "red_2": {
+          "last_seen_s": 391.0,
+          "last_ammo": "2.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 13,
+            "FAST_APPROACH": 177,
+            "DIRECT_APPROACH": 2,
+            "DESCEND_ACCELERATE": 41,
+            "EXTEND": 56,
+            "BEAM_DEFEND": 28,
+            "ZONE_RESET": 46,
+            "REJOIN": 27
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 601.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 558.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 331,
+            "CRANK_SUPPORT": 59,
+            "EXTEND": 150,
+            "ZONE_RESET": 57
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 601.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 498.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 282,
+            "CRANK_SUPPORT": 52,
+            "EXTEND": 218,
+            "ZONE_RESET": 45
+          }
+        }
+      },
+      "trajectory_sha256": "4e92b97ec2cfc95b44ff33ff5f3cc18359eb01b4ca42828d5d658414ffecbaeb",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11263,
+        "evaluation_id": 3007,
+        "red_player_id": 224,
+        "red_player_name": "v9.48-Player",
+        "red_team_name": "第六组",
+        "blue_player_id": 235,
+        "blue_player_name": "我已出舱感觉良好",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1458.36,
+        "blue_elo_before": 1561.89,
+        "red_elo_after": 1441.31,
+        "blue_elo_after": 1578.94,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m11/2v2_replay_20261129_223702.acmi",
+        "duration": 601.0,
+        "seed": 392295642,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:37:17.699853"
+      }
+    },
+    {
+      "match_id": 11259,
+      "side": "blue",
+      "opponent": "v9.97-Player",
+      "opponent_id": 234,
+      "result": "win",
+      "our_score": 2,
+      "opponent_score": 0,
+      "new": true,
+      "end_s": 601.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 156.0,
+          "range_km": 59.38,
+          "last_seen_s": 216.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:790"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 163.0,
+          "range_km": 54.82,
+          "last_seen_s": 228.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:830"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 201.0,
+          "range_km": 55.52,
+          "last_seen_s": 264.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:1098"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 256.0,
+          "range_km": 43.65,
+          "last_seen_s": 307.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:1474"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 260.0,
+          "range_km": 41.48,
+          "last_seen_s": 329.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:1499"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 331.0,
+          "range_km": 51.14,
+          "last_seen_s": 391.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:1983"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 334.0,
+          "range_km": 49.17,
+          "last_seen_s": 405.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:1999"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 436.0,
+          "range_km": 51.51,
+          "last_seen_s": 486.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:2598"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 443.0,
+          "range_km": 46.93,
+          "last_seen_s": 503.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:2632"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 480.0,
+          "range_km": 51.46,
+          "last_seen_s": 546.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:2858"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 498.0,
+          "range_km": 42.47,
+          "last_seen_s": 578.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:2974"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 558.0,
+          "range_km": 45.3,
+          "last_seen_s": 600.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11259\\replay.acmi:3328"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 600.0,
+          "last_ammo": "2.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 41,
+            "FAST_APPROACH": 252,
+            "REJOIN": 47,
+            "DIRECT_APPROACH": 2,
+            "DESCEND_ACCELERATE": 56,
+            "EXTEND": 65,
+            "BEAM_DEFEND": 52,
+            "ZONE_RESET": 84
+          }
+        },
+        "red_2": {
+          "last_seen_s": 391.0,
+          "last_ammo": "2.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 13,
+            "FAST_APPROACH": 177,
+            "DIRECT_APPROACH": 2,
+            "DESCEND_ACCELERATE": 41,
+            "EXTEND": 56,
+            "BEAM_DEFEND": 28,
+            "ZONE_RESET": 46,
+            "REJOIN": 27
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 601.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 558.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 331,
+            "CRANK_SUPPORT": 59,
+            "EXTEND": 150,
+            "ZONE_RESET": 57
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 601.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 498.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 282,
+            "CRANK_SUPPORT": 52,
+            "EXTEND": 218,
+            "ZONE_RESET": 45
+          }
+        }
+      },
+      "trajectory_sha256": "4e92b97ec2cfc95b44ff33ff5f3cc18359eb01b4ca42828d5d658414ffecbaeb",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11259,
+        "evaluation_id": 3007,
+        "red_player_id": 234,
+        "red_player_name": "v9.97-Player",
+        "red_team_name": "第六组",
+        "blue_player_id": 235,
+        "blue_player_name": "我已出舱感觉良好",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1512.75,
+        "blue_elo_before": 1539.75,
+        "red_elo_after": 1490.61,
+        "blue_elo_after": 1561.89,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m9/2v2_replay_20261129_223640.acmi",
+        "duration": 601.0,
+        "seed": 811481475,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:36:56.596563"
+      }
+    },
+    {
+      "match_id": 11258,
+      "side": "red",
+      "opponent": "第四次提交v5",
+      "opponent_id": 231,
+      "result": "loss",
+      "our_score": 1,
+      "opponent_score": 2,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 161.0,
+          "range_km": 59.38,
+          "last_seen_s": 236.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:813"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 202.0,
+          "range_km": 51.08,
+          "last_seen_s": 259.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:1060"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 208.0,
+          "range_km": 47.25,
+          "last_seen_s": 270.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:1104"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 262.0,
+          "range_km": 56.96,
+          "last_seen_s": 332.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:1507"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 299.0,
+          "range_km": 42.52,
+          "last_seen_s": 349.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:1740"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 303.0,
+          "range_km": 40.24,
+          "last_seen_s": 362.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:1771"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 311.0,
+          "range_km": 51.08,
+          "last_seen_s": 376.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:1834"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 390.0,
+          "range_km": 51.58,
+          "last_seen_s": 450.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:2410"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 398.0,
+          "range_km": 51.02,
+          "last_seen_s": 454.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:2457"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 403.0,
+          "range_km": 47.72,
+          "last_seen_s": 457.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:2497"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 416.0,
+          "range_km": 32.72,
+          "last_seen_s": 451.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:2600"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 490.0,
+          "range_km": 51.81,
+          "last_seen_s": 556.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:3085"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 598.0,
+          "range_km": 50.96,
+          "last_seen_s": 668.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:3587"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 616.0,
+          "range_km": 50.18,
+          "last_seen_s": 681.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:3678"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 634.0,
+          "range_km": 49.52,
+          "last_seen_s": 696.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11258\\replay.acmi:3787"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 490.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 298,
+            "CRANK_SUPPORT": 57,
+            "EXTEND": 319,
+            "ZONE_RESET": 43
+          }
+        },
+        "red_2": {
+          "last_seen_s": 451.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 390.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 259,
+            "CRANK_SUPPORT": 78,
+            "EXTEND": 90,
+            "ZONE_RESET": 20
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "1.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "OFFSET_APPROACH": 31,
+            "FAST_APPROACH": 369,
+            "EXTEND": 185,
+            "ZONE_RESET": 67,
+            "BEAM_DEFEND": 7,
+            "CRANK_SUPPORT": 16,
+            "DESCEND_ACCELERATE": 42
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 634.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "OFFSET_APPROACH": 31,
+            "FAST_APPROACH": 382,
+            "EXTEND": 246,
+            "ZONE_RESET": 58
+          }
+        }
+      },
+      "trajectory_sha256": "69a0a2c4a406e70bfafbfd83b5952e41bbac105b3cd50ce211f80f487038a0e8",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11258,
+        "evaluation_id": 3007,
+        "red_player_id": 235,
+        "red_player_name": "我已出舱感觉良好",
+        "red_team_name": "第二组",
+        "blue_player_id": 231,
+        "blue_player_name": "第四次提交v5",
+        "blue_team_name": "第五组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 1,
+        "blue_remaining": 2,
+        "red_elo_before": 1548.25,
+        "blue_elo_before": 1724.97,
+        "red_elo_after": 1539.75,
+        "blue_elo_after": 1733.47,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m7/2v2_replay_20261129_223635.acmi",
+        "duration": 721.0,
+        "seed": 1443865976,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:36:52.205824"
+      }
+    },
+    {
+      "match_id": 11257,
+      "side": "blue",
+      "opponent": "u2.2",
+      "opponent_id": 220,
+      "result": "win",
+      "our_score": 1,
+      "opponent_score": 0,
+      "new": true,
+      "end_s": 337.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 156.0,
+          "range_km": 59.4,
+          "last_seen_s": 232.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11257\\replay.acmi:790"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 186.0,
+          "range_km": 43.77,
+          "last_seen_s": 254.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11257\\replay.acmi:971"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 214.0,
+          "range_km": 41.49,
+          "last_seen_s": 267.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11257\\replay.acmi:1163"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 214.0,
+          "range_km": 59.45,
+          "last_seen_s": 269.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11257\\replay.acmi:1166"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 214.0,
+          "range_km": 41.49,
+          "last_seen_s": 267.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11257\\replay.acmi:1170"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 282.0,
+          "range_km": 51.9,
+          "last_seen_s": 336.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11257\\replay.acmi:1707"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 300.0,
+          "range_km": 41.35,
+          "last_seen_s": 337.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11257\\replay.acmi:1780"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 267.0,
+          "last_ammo": "3.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 207,
+            "CRANK_SUPPORT": 3,
+            "EXTEND": 53
+          }
+        },
+        "red_2": {
+          "last_seen_s": 336.0,
+          "last_ammo": "4.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "CRANK_SUPPORT": 1,
+            "FAST_APPROACH": 182,
+            "EXTEND": 129,
+            "ZONE_RESET": 20
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 337.0,
+          "last_ammo": "1.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 267,
+            "CRANK_SUPPORT": 66
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 267.0,
+          "last_ammo": "1.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 162,
+            "CRANK_SUPPORT": 48,
+            "EXTEND": 53
+          }
+        }
+      },
+      "trajectory_sha256": "d17e7813c7ce90b2d9474c524d8930c73107731cfe451fbda89c6a3552b6a432",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11257,
+        "evaluation_id": 3007,
+        "red_player_id": 220,
+        "red_player_name": "u2.2",
+        "red_team_name": "第七组",
+        "blue_player_id": 235,
+        "blue_player_name": "我已出舱感觉良好",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "narrow",
+        "red_remaining": 0,
+        "blue_remaining": 1,
+        "red_elo_before": 1489.03,
+        "blue_elo_before": 1534.32,
+        "red_elo_after": 1475.1,
+        "blue_elo_after": 1548.25,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m6/2v2_replay_20261129_223622.acmi",
+        "duration": 337.0,
+        "seed": 1944995369,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:36:35.830105"
+      }
+    },
+    {
+      "match_id": 11256,
+      "side": "blue",
+      "opponent": "a43",
+      "opponent_id": 227,
+      "result": "win",
+      "our_score": 2,
+      "opponent_score": 0,
+      "new": true,
+      "end_s": 341.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 156.0,
+          "range_km": 59.38,
+          "last_seen_s": 215.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11256\\replay.acmi:790"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 160.0,
+          "range_km": 56.72,
+          "last_seen_s": 224.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11256\\replay.acmi:812"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 257.0,
+          "range_km": 45.21,
+          "last_seen_s": 313.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11256\\replay.acmi:1421"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 275.0,
+          "range_km": 42.34,
+          "last_seen_s": 315.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11256\\replay.acmi:1530"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 288.0,
+          "range_km": 44.82,
+          "last_seen_s": 341.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11256\\replay.acmi:1623"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 315.0,
+          "range_km": 30.97,
+          "last_seen_s": 340.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11256\\replay.acmi:1836"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 340.0,
+          "last_ammo": "4.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "OFFSET_APPROACH": 37,
+            "FAST_APPROACH": 250,
+            "DIRECT_APPROACH": 3,
+            "EXTEND": 18,
+            "DESCEND_ACCELERATE": 21,
+            "BEAM_DEFEND": 7
+          }
+        },
+        "red_2": {
+          "last_seen_s": 313.0,
+          "last_ammo": "3.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 55,
+            "FAST_APPROACH": 152,
+            "DIRECT_APPROACH": 1,
+            "DESCEND_ACCELERATE": 42,
+            "EXTEND": 57,
+            "BEAM_DEFEND": 5
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 341.0,
+          "last_ammo": "1.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 278,
+            "CRANK_SUPPORT": 59
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 341.0,
+          "last_ammo": "2.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 229,
+            "CRANK_SUPPORT": 28,
+            "EXTEND": 60,
+            "ZONE_RESET": 20
+          }
+        }
+      },
+      "trajectory_sha256": "e95c018c76e1501c9176d2a3e3108ac552d78c68ea48cdb35c47bc8a9b86b4ec",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11256,
+        "evaluation_id": 3007,
+        "red_player_id": 227,
+        "red_player_name": "a43",
+        "red_team_name": "第六组",
+        "blue_player_id": 235,
+        "blue_player_name": "我已出舱感觉良好",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1379.28,
+        "blue_elo_before": 1519.51,
+        "red_elo_after": 1364.47,
+        "blue_elo_after": 1534.32,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m8/2v2_replay_20261129_223625.acmi",
+        "duration": 341.0,
+        "seed": 216428897,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:36:35.772408"
+      }
+    },
+    {
+      "match_id": 11251,
+      "side": "red",
+      "opponent": "v9.48-Player",
+      "opponent_id": 224,
+      "result": "draw",
+      "our_score": 1,
+      "opponent_score": 1,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 156.0,
+          "range_km": 59.38,
+          "last_seen_s": 216.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:788"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 163.0,
+          "range_km": 54.82,
+          "last_seen_s": 228.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:833"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 201.0,
+          "range_km": 55.82,
+          "last_seen_s": 264.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:1095"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 258.0,
+          "range_km": 42.6,
+          "last_seen_s": 310.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:1484"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 276.0,
+          "range_km": 34.48,
+          "last_seen_s": 312.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:1600"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 308.0,
+          "range_km": 45.12,
+          "last_seen_s": 369.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:1825"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 401.0,
+          "range_km": 48.61,
+          "last_seen_s": 451.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:2273"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 406.0,
+          "range_km": 45.71,
+          "last_seen_s": 466.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:2300"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 496.0,
+          "range_km": 50.56,
+          "last_seen_s": 540.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:2767"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 502.0,
+          "range_km": 46.83,
+          "last_seen_s": 553.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:2799"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 584.0,
+          "range_km": 51.44,
+          "last_seen_s": 647.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:3218"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 591.0,
+          "range_km": 47.08,
+          "last_seen_s": 653.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11251\\replay.acmi:3255"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 308.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 238,
+            "CRANK_SUPPORT": 90,
+            "EXTEND": 389
+          }
+        },
+        "red_2": {
+          "last_seen_s": 653.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 584.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 325,
+            "CRANK_SUPPORT": 25,
+            "EXTEND": 226,
+            "ZONE_RESET": 73
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 310.0,
+          "last_ammo": "4.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 218,
+            "REJOIN": 36,
+            "DIRECT_APPROACH": 4,
+            "EXTEND": 18,
+            "DESCEND_ACCELERATE": 3,
+            "ZONE_RESET": 27
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 591.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 96,
+            "FAST_APPROACH": 230,
+            "DIRECT_APPROACH": 4,
+            "DESCEND_ACCELERATE": 54,
+            "EXTEND": 110,
+            "BEAM_DEFEND": 59,
+            "ZONE_RESET": 145,
+            "REJOIN": 22
+          }
+        }
+      },
+      "trajectory_sha256": "7979dc2308c385917d6c2595452c227213bc7fcaa7ead3ce2e7bdbf876df9172",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11251,
+        "evaluation_id": 3007,
+        "red_player_id": 235,
+        "red_player_name": "我已出舱感觉良好",
+        "red_team_name": "第二组",
+        "blue_player_id": 224,
+        "blue_player_name": "v9.48-Player",
+        "blue_team_name": "第六组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 1520.97,
+        "blue_elo_before": 1456.9,
+        "red_elo_after": 1519.51,
+        "blue_elo_after": 1458.36,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m4/2v2_replay_20261129_223542.acmi",
+        "duration": 721.0,
+        "seed": 253994188,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:35:58.220103"
+      }
+    },
+    {
+      "match_id": 11250,
+      "side": "blue",
+      "opponent": "v6-hold48-veto",
+      "opponent_id": 219,
+      "result": "draw",
+      "our_score": 1,
+      "opponent_score": 1,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 163.0,
+          "range_km": 60.71,
+          "last_seen_s": 230.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:823"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 165.0,
+          "range_km": 59.39,
+          "last_seen_s": 227.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:838"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 223.0,
+          "range_km": 59.59,
+          "last_seen_s": 288.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:1243"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 224.0,
+          "range_km": 58.97,
+          "last_seen_s": 288.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:1248"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 298.0,
+          "range_km": 51.63,
+          "last_seen_s": 370.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:1766"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 304.0,
+          "range_km": 46.94,
+          "last_seen_s": 343.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:1800"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 316.0,
+          "range_km": 43.32,
+          "last_seen_s": 391.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:1888"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 344.0,
+          "range_km": 47.69,
+          "last_seen_s": 403.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:2112"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 349.0,
+          "range_km": 44.55,
+          "last_seen_s": 419.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:2148"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 454.0,
+          "range_km": 51.43,
+          "last_seen_s": 519.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:2870"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 472.0,
+          "range_km": 41.08,
+          "last_seen_s": 535.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:2979"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 552.0,
+          "range_km": 41.12,
+          "last_seen_s": 596.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:3492"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 598.0,
+          "range_km": 48.35,
+          "last_seen_s": 634.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:3766"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 616.0,
+          "range_km": 36.86,
+          "last_seen_s": 636.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11250\\replay.acmi:3857"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 616.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 445,
+            "OFFSET_APPROACH": 30,
+            "EXTEND": 188,
+            "ZONE_RESET": 54
+          }
+        },
+        "red_2": {
+          "last_seen_s": 596.0,
+          "last_ammo": "2.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "OFFSET_APPROACH": 31,
+            "FAST_APPROACH": 229,
+            "CRANK_SUPPORT": 3,
+            "EXTEND": 223,
+            "ZONE_RESET": 62,
+            "DESCEND_ACCELERATE": 44
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 552.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 361,
+            "CRANK_SUPPORT": 67,
+            "EXTEND": 254,
+            "ZONE_RESET": 35
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 634.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 344.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 209,
+            "EXTEND": 350,
+            "ZONE_RESET": 24,
+            "CRANK_SUPPORT": 47
+          }
+        }
+      },
+      "trajectory_sha256": "0e64c3be78ce8ea1d57c8fa67fc0c31a4fc322ed956b0916e8cdc36e7132a039",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11250,
+        "evaluation_id": 3007,
+        "red_player_id": 219,
+        "red_player_name": "v6-hold48-veto",
+        "red_team_name": "第五组",
+        "blue_player_id": 235,
+        "blue_player_name": "我已出舱感觉良好",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 1,
+        "blue_remaining": 1,
+        "red_elo_before": 1826.3,
+        "blue_elo_before": 1515.26,
+        "red_elo_after": 1820.59,
+        "blue_elo_after": 1520.97,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m5/2v2_replay_20261129_223533.acmi",
+        "duration": 721.0,
+        "seed": 2007874248,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:35:52.548810"
+      }
+    },
+    {
+      "match_id": 11249,
+      "side": "red",
+      "opponent": "airprofly-v4.2",
+      "opponent_id": 222,
+      "result": "draw",
+      "our_score": 2,
+      "opponent_score": 2,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 156.0,
+          "range_km": 59.36,
+          "last_seen_s": 222.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:788"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 160.0,
+          "range_km": 56.71,
+          "last_seen_s": 225.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:815"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 219.0,
+          "range_km": 59.25,
+          "last_seen_s": 286.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:1224"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 222.0,
+          "range_km": 57.26,
+          "last_seen_s": 286.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:1252"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 346.0,
+          "range_km": 56.73,
+          "last_seen_s": 419.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:2010"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_2",
+          "side": "red",
+          "time": 409.0,
+          "range_km": 44.29,
+          "last_seen_s": 482.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:2385"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 410.0,
+          "range_km": 57.17,
+          "last_seen_s": 484.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:2395"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 522.0,
+          "range_km": 49.33,
+          "last_seen_s": 586.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:3114"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 524.0,
+          "range_km": 48.37,
+          "last_seen_s": 589.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:3128"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 616.0,
+          "range_km": 56.65,
+          "last_seen_s": 689.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:3719"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 658.0,
+          "range_km": 51.6,
+          "last_seen_s": 721.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:3969"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 695.0,
+          "range_km": 57.24,
+          "last_seen_s": 721.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11249\\replay.acmi:4226"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "2.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 415,
+            "CRANK_SUPPORT": 4,
+            "EXTEND": 228,
+            "ZONE_RESET": 70
+          }
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "1.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 394,
+            "CRANK_SUPPORT": 30,
+            "EXTEND": 221,
+            "ZONE_RESET": 72
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 695.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 152,
+            "FAST_APPROACH": 237,
+            "DIRECT_APPROACH": 4,
+            "CRANK_SUPPORT": 85,
+            "EXTEND": 165,
+            "ZONE_RESET": 77
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "1.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "ZONE_RESET": 62,
+            "FAST_APPROACH": 235,
+            "DIRECT_APPROACH": 3,
+            "CRANK_SUPPORT": 108,
+            "EXTEND": 206,
+            "CLIMB_POSITION": 106
+          }
+        }
+      },
+      "trajectory_sha256": "142022fb9eb5ee3c6f015b29854c59fb29d9478218629dcdc014a42e4c9f4146",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11249,
+        "evaluation_id": 3007,
+        "red_player_id": 235,
+        "red_player_name": "我已出舱感觉良好",
+        "red_team_name": "第二组",
+        "blue_player_id": 222,
+        "blue_player_name": "airprofly-v4.2",
+        "blue_team_name": "第三组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1515.86,
+        "blue_elo_before": 1489.71,
+        "red_elo_after": 1515.26,
+        "blue_elo_after": 1490.31,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m3/2v2_replay_20261129_223531.acmi",
+        "duration": 721.0,
+        "seed": 2062394584,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:35:51.161717"
+      }
+    },
+    {
+      "match_id": 11244,
+      "side": "red",
+      "opponent": "我已出舱感觉良好",
+      "opponent_id": 235,
+      "result": "self",
+      "our_score": 2,
+      "opponent_score": 2,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 156.0,
+          "range_km": 59.38,
+          "last_seen_s": 218.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:788"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 156.0,
+          "range_km": 59.38,
+          "last_seen_s": 218.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:791"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 213.0,
+          "range_km": 59.18,
+          "last_seen_s": 275.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:1186"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 213.0,
+          "range_km": 59.18,
+          "last_seen_s": 275.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:1190"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 298.0,
+          "range_km": 50.85,
+          "last_seen_s": 358.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:1754"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 298.0,
+          "range_km": 50.85,
+          "last_seen_s": 357.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:1757"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 352.0,
+          "range_km": 50.99,
+          "last_seen_s": 409.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:2131"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 352.0,
+          "range_km": 50.99,
+          "last_seen_s": 410.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:2135"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 427.0,
+          "range_km": 51.21,
+          "last_seen_s": 490.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:2641"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 427.0,
+          "range_km": 51.21,
+          "last_seen_s": 490.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:2644"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 480.0,
+          "range_km": 50.86,
+          "last_seen_s": 543.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:3011"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 480.0,
+          "range_km": 50.86,
+          "last_seen_s": 542.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:3015"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 564.0,
+          "range_km": 51.24,
+          "last_seen_s": 628.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:3585"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 564.0,
+          "range_km": 51.24,
+          "last_seen_s": 628.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:3588"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 619.0,
+          "range_km": 51.2,
+          "last_seen_s": 682.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:3969"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 619.0,
+          "range_km": 51.2,
+          "last_seen_s": 684.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11244\\replay.acmi:3973"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 619.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 339,
+            "EXTEND": 304,
+            "ZONE_RESET": 74
+          }
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 564.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 285,
+            "EXTEND": 360,
+            "ZONE_RESET": 72
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 619.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 343,
+            "EXTEND": 301,
+            "ZONE_RESET": 73
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 564.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 284,
+            "EXTEND": 361,
+            "ZONE_RESET": 72
+          }
+        }
+      },
+      "trajectory_sha256": "26be130583a204c8b9508fc47481119221b3ff417aa80423d60fe8b9f2ea4c07",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11244,
+        "evaluation_id": 3007,
+        "red_player_id": 235,
+        "red_player_name": "我已出舱感觉良好",
+        "red_team_name": "第二组",
+        "blue_player_id": 235,
+        "blue_player_name": "我已出舱感觉良好",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1515.86,
+        "blue_elo_before": 1515.86,
+        "red_elo_after": 1515.86,
+        "blue_elo_after": 1515.86,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m1/2v2_replay_20261129_223450.acmi",
+        "duration": 721.0,
+        "seed": 863087400,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:35:09.454259"
+      }
+    },
+    {
+      "match_id": 11243,
+      "side": "blue",
+      "opponent": "v9.31-Player",
+      "opponent_id": 212,
+      "result": "win",
+      "our_score": 2,
+      "opponent_score": 0,
+      "new": true,
+      "end_s": 462.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 156.0,
+          "range_km": 59.38,
+          "last_seen_s": 220.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:790"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 163.0,
+          "range_km": 54.82,
+          "last_seen_s": 228.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:830"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 216.0,
+          "range_km": 59.63,
+          "last_seen_s": 286.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:1203"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 247.0,
+          "range_km": 43.13,
+          "last_seen_s": 310.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:1409"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_2",
+          "side": "blue",
+          "time": 285.0,
+          "range_km": 47.51,
+          "last_seen_s": 331.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:1676"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_1",
+          "side": "red",
+          "time": 291.0,
+          "range_km": 44.37,
+          "last_seen_s": 334.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:1718"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 292.0,
+          "range_km": 45.13,
+          "last_seen_s": 359.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:1731"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_1",
+          "side": "blue",
+          "time": 315.0,
+          "range_km": 41.99,
+          "last_seen_s": 385.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:1935"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 352.0,
+          "range_km": 31.73,
+          "last_seen_s": 386.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:2232"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 413.0,
+          "range_km": 51.83,
+          "last_seen_s": 461.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11243\\replay.acmi:2588"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 461.0,
+          "last_ammo": "4.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 205,
+            "REJOIN": 21,
+            "EXTEND": 71,
+            "DESCEND_ACCELERATE": 106,
+            "ZONE_RESET": 4,
+            "BEAM_DEFEND": 16,
+            "DIRECT_APPROACH": 34
+          }
+        },
+        "red_2": {
+          "last_seen_s": 386.0,
+          "last_ammo": "2.0",
+          "first_zero_ammo_s": null,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 30,
+            "FAST_APPROACH": 157,
+            "DIRECT_APPROACH": 2,
+            "DESCEND_ACCELERATE": 33,
+            "EXTEND": 50,
+            "BEAM_DEFEND": 39,
+            "ZONE_RESET": 17,
+            "REJOIN": 57
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 462.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 413.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 283,
+            "CRANK_SUPPORT": 78,
+            "EXTEND": 71,
+            "ZONE_RESET": 26
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 462.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 352.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 215,
+            "CRANK_SUPPORT": 73,
+            "EXTEND": 149,
+            "ZONE_RESET": 21
+          }
+        }
+      },
+      "trajectory_sha256": "c26f22c3aef491f22806223dd980a6ad5aab2bb1bbcd1476d6122b5217aa0737",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11243,
+        "evaluation_id": 3007,
+        "red_player_id": 212,
+        "red_player_name": "v9.31-Player",
+        "red_team_name": "第六组",
+        "blue_player_id": 235,
+        "blue_player_name": "我已出舱感觉良好",
+        "blue_team_name": "第二组",
+        "result": "blue_win",
+        "outcome": "decisive",
+        "red_remaining": 0,
+        "blue_remaining": 2,
+        "red_elo_before": 1377.37,
+        "blue_elo_before": 1500.0,
+        "red_elo_after": 1361.51,
+        "blue_elo_after": 1515.86,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m2/2v2_replay_20261129_223451.acmi",
+        "duration": 462.0,
+        "seed": 1360224158,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:35:05.716118"
+      }
+    },
+    {
+      "match_id": 11242,
+      "side": "red",
+      "opponent": "我已出舱感觉良好",
+      "opponent_id": 235,
+      "result": "self",
+      "our_score": 2,
+      "opponent_score": 2,
+      "new": true,
+      "end_s": 721.0,
+      "fault_note": null,
+      "shots": [
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 156.0,
+          "range_km": 59.38,
+          "last_seen_s": 218.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:788"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 156.0,
+          "range_km": 59.38,
+          "last_seen_s": 218.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:791"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 213.0,
+          "range_km": 59.18,
+          "last_seen_s": 275.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:1186"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 213.0,
+          "range_km": 59.18,
+          "last_seen_s": 275.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:1190"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 298.0,
+          "range_km": 50.85,
+          "last_seen_s": 358.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:1754"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 298.0,
+          "range_km": 50.85,
+          "last_seen_s": 357.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:1757"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 352.0,
+          "range_km": 50.99,
+          "last_seen_s": 409.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:2131"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 352.0,
+          "range_km": 50.99,
+          "last_seen_s": 410.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:2135"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 427.0,
+          "range_km": 51.21,
+          "last_seen_s": 490.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:2641"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 427.0,
+          "range_km": 51.21,
+          "last_seen_s": 490.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:2644"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 480.0,
+          "range_km": 50.86,
+          "last_seen_s": 543.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:3011"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 480.0,
+          "range_km": 50.86,
+          "last_seen_s": 542.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:3015"
+        },
+        {
+          "launcher": "red_2",
+          "target": "blue_2",
+          "side": "red",
+          "time": 564.0,
+          "range_km": 51.24,
+          "last_seen_s": 628.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:3585"
+        },
+        {
+          "launcher": "blue_2",
+          "target": "red_2",
+          "side": "blue",
+          "time": 564.0,
+          "range_km": 51.24,
+          "last_seen_s": 628.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:3588"
+        },
+        {
+          "launcher": "red_1",
+          "target": "blue_1",
+          "side": "red",
+          "time": 619.0,
+          "range_km": 51.2,
+          "last_seen_s": 682.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:3969"
+        },
+        {
+          "launcher": "blue_1",
+          "target": "red_1",
+          "side": "blue",
+          "time": 619.0,
+          "range_km": 51.2,
+          "last_seen_s": 684.0,
+          "source": "incoming\\latest_platform_20261129_223904\\match_11242\\replay.acmi:3973"
+        }
+      ],
+      "aircraft": {
+        "red_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 619.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 339,
+            "EXTEND": 304,
+            "ZONE_RESET": 74
+          }
+        },
+        "red_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 564.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 285,
+            "EXTEND": 360,
+            "ZONE_RESET": 72
+          }
+        },
+        "blue_1": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 619.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 343,
+            "EXTEND": 301,
+            "ZONE_RESET": 73
+          }
+        },
+        "blue_2": {
+          "last_seen_s": 721.0,
+          "last_ammo": "0.0",
+          "first_zero_ammo_s": 564.0,
+          "maneuvers": {
+            "NONE": 1,
+            "CLIMB_POSITION": 3,
+            "FAST_APPROACH": 284,
+            "EXTEND": 361,
+            "ZONE_RESET": 72
+          }
+        }
+      },
+      "trajectory_sha256": "26be130583a204c8b9508fc47481119221b3ff417aa80423d60fe8b9f2ea4c07",
+      "logs": {
+        "evaluation_id": 3007,
+        "status": "ok",
+        "source": "pod_logs",
+        "dir": "shared_logs/eval_3007",
+        "files": {
+          "backend.log": {
+            "sha256": "d5872d50e81d50a9163df32afa131e86c34b345a8c72c51a89021572f317e374",
+            "size": 164,
+            "type": "text"
+          }
+        }
+      },
+      "api_row": {
+        "id": 11242,
+        "evaluation_id": 3007,
+        "red_player_id": 235,
+        "red_player_name": "我已出舱感觉良好",
+        "red_team_name": "第二组",
+        "blue_player_id": 235,
+        "blue_player_name": "我已出舱感觉良好",
+        "blue_team_name": "第二组",
+        "result": "draw",
+        "outcome": "draw",
+        "red_remaining": 2,
+        "blue_remaining": 2,
+        "red_elo_before": 1500.0,
+        "blue_elo_before": 1500.0,
+        "red_elo_after": 1500.0,
+        "blue_elo_after": 1500.0,
+        "replay_path": "/opt/bvr_elo/data/replays/e3007-m0/2v2_replay_20261129_223445.acmi",
+        "duration": 721.0,
+        "seed": 214827961,
+        "error_message": null,
+        "fault_note": null,
+        "created_at": "2026-11-29T14:35:04.521597"
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "package": {
+    "path": "dist\\CR8.4_REVENGE_adaptive_candidate.zip",
+    "bytes": 41034,
+    "sha256": "a530c207658b780e513c3fef0f6459ecf745011dc3ca5b7eadf2173b1a8d9815"
+  },
+  "tests": [
+    {
+      "script": "test_response319.py",
+      "exit_code": 0,
+      "output": "..............\n----------------------------------------------------------------------\nRan 14 tests in 0.017s\n\nOK\n"
+    },
+    {
+      "script": "test_agent.py",
+      "exit_code": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.004s\n\nOK\n"
+    },
+    {
+      "script": "test_cr84_recovery_reservations.py",
+      "exit_code": 0,
+      "output": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.012s\n\nOK\n"
+    },
+    {
+      "script": "test_terminal_rules.py",
+      "exit_code": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nOK\n"
+    },
+    {
+      "script": "test_maneuver_contract.py",
+      "exit_code": 0,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+    }
+  ],
+  "executed_checks": 48,
+  "old_strategy_rejected": "FF\n======================================================================\nFAIL: test_active_evasive_opponent_is_learned_on_both_sides (__main__.ResponseChecks.test_active_evasive_opponent_is_learned_on_both_sides) (side='red')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_response319.py\", line 49, in test_active_evasive_opponent_is_learned_on_both_sides\n    self.assertIn(target,f.evasive_targets)\nAssertionError: 'blue_1' not found in set()\n\n======================================================================\nFAIL: test_active_evasive_opponent_is_learned_on_both_sides (__main__.ResponseChecks.test_active_evasive_opponent_is_learned_on_both_sides) (side='blue')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_response319.py\", line 49, in test_active_evasive_opponent_is_learned_on_both_sides\n    self.assertIn(target,f.evasive_targets)\nAssertionError: 'red_1' not found in set()\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=2)\n",
+  "snapshots_verified": [
+    "experiments\\20261129_235100_response319_profile_screen",
+    "experiments\\20261129_235100_response319_profile_holdA",
+    "experiments\\20261129_235100_response319_profile_holdB",
+    "experiments\\20261129_235100_response319_profile_holdC"
+  ],
+  "historical_archives_unchanged": true,
+  "only_tactical_file_changed": "learned.py",
+  "comparison": {
+    "before": {
+      "counts": {
+        "win": 12,
+        "draw": 16,
+        "loss": 0,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 9,
+          "win": 5
+        },
+        "blue": {
+          "win": 7,
+          "draw": 7
+        }
+      },
+      "two_zero": 7
+    },
+    "after": {
+      "counts": {
+        "win": 13,
+        "draw": 15,
+        "loss": 0,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 8,
+          "win": 6
+        },
+        "blue": {
+          "win": 7,
+          "draw": 7
+        }
+      },
+      "two_zero": 6
+    },
+    "transitions": {
+      "unchanged": 27,
+      "improved": 1
+    }
+  }
+}

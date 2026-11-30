@@ -1,0 +1,1527 @@
+{
+  "schema": 1,
+  "created_at": "2026-11-29T17:20:24.852922+00:00",
+  "snapshot": "incoming\\recent_platform_20261130_011235",
+  "max_match_id": 12199,
+  "baseline_player_id": 245,
+  "salt": "bvr-prospective-v1-20261130",
+  "own_player_ids": [
+    22,
+    29,
+    34,
+    35,
+    39,
+    40,
+    42,
+    49,
+    52,
+    53,
+    72,
+    77,
+    78,
+    80,
+    91,
+    103,
+    121,
+    128,
+    130,
+    132,
+    138,
+    146,
+    154,
+    159,
+    162,
+    164,
+    167,
+    172,
+    173,
+    190,
+    218,
+    225,
+    235,
+    237,
+    240,
+    244,
+    245,
+    252,
+    255
+  ],
+  "historical_opponents": {
+    "15": {
+      "id": 15,
+      "name": "my_bt_v23",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "19": {
+      "id": 19,
+      "name": "lyn",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "17": {
+      "id": 17,
+      "name": "15:39",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "21": {
+      "id": 21,
+      "name": "v2_20261127_1558",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "16": {
+      "id": 16,
+      "name": "11.27-15.31",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "23": {
+      "id": 23,
+      "name": "my_bt",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "24": {
+      "id": 24,
+      "name": "第一组-ver2",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "25": {
+      "id": 25,
+      "name": "第四组测试",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "26": {
+      "id": 26,
+      "name": "lyx",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "27": {
+      "id": 27,
+      "name": "wall_bt",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "28": {
+      "id": 28,
+      "name": "第二次提交",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "30": {
+      "id": 30,
+      "name": "my_bt-wall-patient-20261127-161704-066549",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "31": {
+      "id": 31,
+      "name": "my_bt3",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "32": {
+      "id": 32,
+      "name": "wall_bt_p12",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "33": {
+      "id": 33,
+      "name": "第二次提交V2测试",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "36": {
+      "id": 36,
+      "name": "第二次提交V2-测试2",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "37": {
+      "id": 37,
+      "name": "airprofly-v3.2",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "38": {
+      "id": 38,
+      "name": "airprofly-v3.3",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "41": {
+      "id": 41,
+      "name": "第二次提交V2测试复测",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "43": {
+      "id": 43,
+      "name": "player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "44": {
+      "id": 44,
+      "name": "bvr_player_v4_20261127",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "45": {
+      "id": 45,
+      "name": "airprofly-v3.4",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "46": {
+      "id": 46,
+      "name": "player_submit",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "47": {
+      "id": 47,
+      "name": "第一组-第一版-2",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "48": {
+      "id": 48,
+      "name": "第一组-第二版-2",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "50": {
+      "id": 50,
+      "name": "第一组-第三版",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "51": {
+      "id": 51,
+      "name": "bvr_strategy_v3_flat",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "54": {
+      "id": 54,
+      "name": "v4.1",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "55": {
+      "id": 55,
+      "name": "airprofly-v3.5",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "56": {
+      "id": 56,
+      "name": "第三次提交V3",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "57": {
+      "id": 57,
+      "name": "airprofly-v3.6",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "58": {
+      "id": 58,
+      "name": "v5.1",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "59": {
+      "id": 59,
+      "name": "airprofly-v3.7",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "60": {
+      "id": 60,
+      "name": "v4.2",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "12": {
+      "id": 12,
+      "name": "第一组",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "11": {
+      "id": 11,
+      "name": "第一次提交",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "62": {
+      "id": 62,
+      "name": "v4.2.1",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "61": {
+      "id": 61,
+      "name": "v4.2_修改",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "18": {
+      "id": 18,
+      "name": "airprofly-v3.1",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "63": {
+      "id": 63,
+      "name": "v5.2",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "64": {
+      "id": 64,
+      "name": "v5.2修改",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "65": {
+      "id": 65,
+      "name": "v5.1.1",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "20": {
+      "id": 20,
+      "name": "bvr_strategy_v2_flat",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "66": {
+      "id": 66,
+      "name": "第一组-ver4.2",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "67": {
+      "id": 67,
+      "name": "第一组-ver3.1",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "68": {
+      "id": 68,
+      "name": "v",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "69": {
+      "id": 69,
+      "name": "airprofly-v3.8",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "70": {
+      "id": 70,
+      "name": "v5.1.1-1",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "71": {
+      "id": 71,
+      "name": "v6.2",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "2": {
+      "id": 2,
+      "name": "builtin_random",
+      "team": null,
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "8": {
+      "id": 8,
+      "name": "builtin_grind",
+      "team": null,
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "74": {
+      "id": 74,
+      "name": "airprofly-v3.9",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "73": {
+      "id": 73,
+      "name": "第一组-ver4.3142",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "75": {
+      "id": 75,
+      "name": "第一组-ver5.0",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "76": {
+      "id": 76,
+      "name": "第一组-ver5.1",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "13": {
+      "id": 13,
+      "name": "第四组",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "14": {
+      "id": 14,
+      "name": "my_bt",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "79": {
+      "id": 79,
+      "name": "airprofly-v3.10",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "81": {
+      "id": 81,
+      "name": "airprofly-v3.11",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "83": {
+      "id": 83,
+      "name": "airprofly-v3.13",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "82": {
+      "id": 82,
+      "name": "airprofly-v3.12",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "86": {
+      "id": 86,
+      "name": "airprofly-v3.15",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "84": {
+      "id": 84,
+      "name": "airprofly-v3.14",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "85": {
+      "id": 85,
+      "name": "第二次提交v3",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "87": {
+      "id": 87,
+      "name": "第一组-ver5.2",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "88": {
+      "id": 88,
+      "name": "第一组-ver5.3",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "89": {
+      "id": 89,
+      "name": "airprofly-v3.16",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "90": {
+      "id": 90,
+      "name": "第三次提交pr复测",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "10": {
+      "id": 10,
+      "name": "bt_demo_v1",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "92": {
+      "id": 92,
+      "name": "v21-Player",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "93": {
+      "id": 93,
+      "name": "第四次提交",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "94": {
+      "id": 94,
+      "name": "第四次提交v2",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "95": {
+      "id": 95,
+      "name": "v6-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "96": {
+      "id": 96,
+      "name": "v7.2",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "97": {
+      "id": 97,
+      "name": "v6.2修改",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "98": {
+      "id": 98,
+      "name": "airprofly-v3.17",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "99": {
+      "id": 99,
+      "name": "v7.1-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "100": {
+      "id": 100,
+      "name": "第三次提交V3.1",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "101": {
+      "id": 101,
+      "name": "v7-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "102": {
+      "id": 102,
+      "name": "第一组-ver5.0.2",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "104": {
+      "id": 104,
+      "name": "第一组-ver5.0.1",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "105": {
+      "id": 105,
+      "name": "v7.1.1",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "106": {
+      "id": 106,
+      "name": "v4-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "107": {
+      "id": 107,
+      "name": "第一组-ver5.0.3",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "108": {
+      "id": 108,
+      "name": "airprofly-v3.18",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "109": {
+      "id": 109,
+      "name": "第一组-ver4.3142.1",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "110": {
+      "id": 110,
+      "name": "第一组-ver5.0.4",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "111": {
+      "id": 111,
+      "name": "airprofly-v3.19",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "112": {
+      "id": 112,
+      "name": "v5-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "113": {
+      "id": 113,
+      "name": "第一组-5.0.5",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "114": {
+      "id": 114,
+      "name": "airprofly-v3.20",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "115": {
+      "id": 115,
+      "name": "airprofly-v3.21",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "117": {
+      "id": 117,
+      "name": "第四次提交v2.1复",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "116": {
+      "id": 116,
+      "name": "第四次提交v2复",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "118": {
+      "id": 118,
+      "name": "第一组-ver5.0.5.2",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "119": {
+      "id": 119,
+      "name": "airprofly-v3.22",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "122": {
+      "id": 122,
+      "name": "misc1",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "123": {
+      "id": 123,
+      "name": "第五次提交",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "120": {
+      "id": 120,
+      "name": "v7.1.6-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "124": {
+      "id": 124,
+      "name": "airprofly-v3.23",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "125": {
+      "id": 125,
+      "name": "第五次提交v4",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "126": {
+      "id": 126,
+      "name": "第一组-ver5.0.6",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "127": {
+      "id": 127,
+      "name": "v6-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "129": {
+      "id": 129,
+      "name": "v8-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "131": {
+      "id": 131,
+      "name": "v8.0-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "133": {
+      "id": 133,
+      "name": "第一组-ver4.3142。",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "134": {
+      "id": 134,
+      "name": "v7-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "135": {
+      "id": 135,
+      "name": "airprofly-v3.24",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "136": {
+      "id": 136,
+      "name": "v8.8-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "137": {
+      "id": 137,
+      "name": "第一组-ver5.0.8",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "139": {
+      "id": 139,
+      "name": "7_v7-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "140": {
+      "id": 140,
+      "name": "第一组-5.0.11",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "141": {
+      "id": 141,
+      "name": "v7.1-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "142": {
+      "id": 142,
+      "name": "v10-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "143": {
+      "id": 143,
+      "name": "vb1-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "144": {
+      "id": 144,
+      "name": "airprofly-v3.25",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "145": {
+      "id": 145,
+      "name": "v9-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "147": {
+      "id": 147,
+      "name": "v10-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "148": {
+      "id": 148,
+      "name": "v11-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "149": {
+      "id": 149,
+      "name": "v12-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "150": {
+      "id": 150,
+      "name": "第一组-ver6.0.1",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "151": {
+      "id": 151,
+      "name": "airprofly-v3.26",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "152": {
+      "id": 152,
+      "name": "v13-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "153": {
+      "id": 153,
+      "name": "v8finetune",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "155": {
+      "id": 155,
+      "name": "v14-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "156": {
+      "id": 156,
+      "name": "v15-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "157": {
+      "id": 157,
+      "name": "airprofly-v3.27",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "158": {
+      "id": 158,
+      "name": "v8.18",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "160": {
+      "id": 160,
+      "name": "v8.18.1",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "161": {
+      "id": 161,
+      "name": "v8.18.2",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "163": {
+      "id": 163,
+      "name": "v12-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "165": {
+      "id": 165,
+      "name": "v14.1",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "166": {
+      "id": 166,
+      "name": "v16-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "168": {
+      "id": 168,
+      "name": "v14.2",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "169": {
+      "id": 169,
+      "name": "v15-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "170": {
+      "id": 170,
+      "name": "airprofly-v3.28",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "171": {
+      "id": 171,
+      "name": "airprofly-v3.29",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "174": {
+      "id": 174,
+      "name": "第四次提交v3",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "175": {
+      "id": 175,
+      "name": "第四次提交v3复测",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "176": {
+      "id": 176,
+      "name": "第四次提交v3.1",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "177": {
+      "id": 177,
+      "name": "第一组-ver5.9",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "178": {
+      "id": 178,
+      "name": "第一组-ver5.9.1",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "179": {
+      "id": 179,
+      "name": "u1.0",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "180": {
+      "id": 180,
+      "name": "v52",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "181": {
+      "id": 181,
+      "name": "u1.1",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "182": {
+      "id": 182,
+      "name": "第一组-ver5.2.1",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "183": {
+      "id": 183,
+      "name": "airprofly-v3.30",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "185": {
+      "id": 185,
+      "name": "airprofly-v3.32",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "184": {
+      "id": 184,
+      "name": "airprofly-v3.31",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "186": {
+      "id": 186,
+      "name": "第四次提交v4",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "187": {
+      "id": 187,
+      "name": "第一组-ver6.1.5",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "188": {
+      "id": 188,
+      "name": "第一组-ver5.0.13",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "189": {
+      "id": 189,
+      "name": "u1.3",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "191": {
+      "id": 191,
+      "name": "v8.77-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "192": {
+      "id": 192,
+      "name": "第一组-ver5.0.18",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "194": {
+      "id": 194,
+      "name": "v19-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "193": {
+      "id": 193,
+      "name": "v5",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "195": {
+      "id": 195,
+      "name": "v9.03-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "196": {
+      "id": 196,
+      "name": "第一组-ver5.2.2",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "197": {
+      "id": 197,
+      "name": "v20-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "198": {
+      "id": 198,
+      "name": "u2.0",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "199": {
+      "id": 199,
+      "name": "g3",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "200": {
+      "id": 200,
+      "name": "f4v2-ns",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "201": {
+      "id": 201,
+      "name": "第一组- ver6.1.6.4",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "202": {
+      "id": 202,
+      "name": "uoca",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "203": {
+      "id": 203,
+      "name": "v9.20-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "204": {
+      "id": 204,
+      "name": "airprofly-v3.33",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "205": {
+      "id": 205,
+      "name": "airprofly-v4.1",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "206": {
+      "id": 206,
+      "name": "u2.1",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "207": {
+      "id": 207,
+      "name": "v22-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "208": {
+      "id": 208,
+      "name": "v23-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "209": {
+      "id": 209,
+      "name": "v21-Player",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "215": {
+      "id": 215,
+      "name": "airprofly-v3.34",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "212": {
+      "id": 212,
+      "name": "v9.31-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "216": {
+      "id": 216,
+      "name": "第一组-verlv",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "210": {
+      "id": 210,
+      "name": "v5-hold48",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "214": {
+      "id": 214,
+      "name": "v24-Player",
+      "team": "第四组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "213": {
+      "id": 213,
+      "name": "第一组-ver5.2.3",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "211": {
+      "id": 211,
+      "name": "第一组-5.0.20",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "219": {
+      "id": 219,
+      "name": "v6-hold48-veto",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "217": {
+      "id": 217,
+      "name": "a13a",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "220": {
+      "id": 220,
+      "name": "u2.2",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "221": {
+      "id": 221,
+      "name": "v7-hold48-nopressure",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "222": {
+      "id": 222,
+      "name": "airprofly-v4.2",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "223": {
+      "id": 223,
+      "name": "airprofly-v4.3",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "224": {
+      "id": 224,
+      "name": "v9.48-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "226": {
+      "id": 226,
+      "name": "v7b-hitv4",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "227": {
+      "id": 227,
+      "name": "a43",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "228": {
+      "id": 228,
+      "name": "v9.84",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "229": {
+      "id": 229,
+      "name": "u1.0.1-zone",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "230": {
+      "id": 230,
+      "name": "v9.96",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "231": {
+      "id": 231,
+      "name": "第四次提交v5",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "232": {
+      "id": 232,
+      "name": "u2.3",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "233": {
+      "id": 233,
+      "name": "ue1.0",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "234": {
+      "id": 234,
+      "name": "v9.97-Player",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "236": {
+      "id": 236,
+      "name": "airprofly-v3.35",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "238": {
+      "id": 238,
+      "name": "airprofly-v3.36",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "239": {
+      "id": 239,
+      "name": "第一组-ver5.13.1",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "241": {
+      "id": 241,
+      "name": "aggressive-it12",
+      "team": "第七组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "242": {
+      "id": 242,
+      "name": "bvr_agent_pk_v1",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "243": {
+      "id": 243,
+      "name": "v7c-hitv4-veto04",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "247": {
+      "id": 247,
+      "name": "bvr_agent_pk_gate05",
+      "team": "第六组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "246": {
+      "id": 246,
+      "name": "第一组-ver6.1.6",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "250": {
+      "id": 250,
+      "name": "第一组-ver5.0.23",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "248": {
+      "id": 248,
+      "name": "第一组-ver5.20.0",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "249": {
+      "id": 249,
+      "name": "第一组-ver5.0.22",
+      "team": "第一组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "251": {
+      "id": 251,
+      "name": "v7d-hitv4-veto04-drop3",
+      "team": "第五组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "253": {
+      "id": 253,
+      "name": "airprofly-v3.37",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    },
+    "254": {
+      "id": 254,
+      "name": "airprofly-v3.38",
+      "team": "第三组",
+      "split": "development",
+      "reason": "Already observed before protocol freeze"
+    }
+  },
+  "thresholds": {
+    "development": {
+      "conditions": 24,
+      "opponents": 12
+    },
+    "holdout": {
+      "conditions": 12,
+      "opponents": 6
+    }
+  },
+  "local_role": "Engineering regression and candidate screening only; cannot certify platform strength.",
+  "holdout_policy": "Future opponent IDs only, hash split before reading outcomes; once opened, contaminated for subsequent candidates.",
+  "unmatched_policy": "No cross-version, cross-ID, cross-side or old-match fallback to fill missing cells."
+}

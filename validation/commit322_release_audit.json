@@ -1,0 +1,141 @@
+{
+  "package": {
+    "path": "dist\\CR8.1_REVENGE_delayed_candidate.zip",
+    "bytes": 42416,
+    "sha256": "8f149103700a54ccce20a96631bb054dfac7f7d60384ca3fe70f6259c9886aad"
+  },
+  "checks": [
+    {
+      "script": "test_commit322.py",
+      "exit_code": 0,
+      "output": "..............\n----------------------------------------------------------------------\nRan 14 tests in 0.021s\n\nOK\n"
+    },
+    {
+      "script": "test_response319.py",
+      "exit_code": 0,
+      "output": "..............\n----------------------------------------------------------------------\nRan 14 tests in 0.020s\n\nOK\n"
+    },
+    {
+      "script": "test_agent.py",
+      "exit_code": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.006s\n\nOK\n"
+    },
+    {
+      "script": "test_cr84_recovery_reservations.py",
+      "exit_code": 0,
+      "output": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.014s\n\nOK\n"
+    },
+    {
+      "script": "test_terminal_rules.py",
+      "exit_code": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.004s\n\nOK\n"
+    },
+    {
+      "script": "test_maneuver_contract.py",
+      "exit_code": 0,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+    }
+  ],
+  "executed_checks": 62,
+  "regression_detected": "F\n======================================================================\nFAIL: test_new_profile_keeps_parent_gate_on_both_sides (__main__.CommitChecks.test_new_profile_keeps_parent_gate_on_both_sides)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_commit322.py\", line 22, in test_new_profile_keeps_parent_gate_on_both_sides\n    self.assertFalse(f.shot_window(pid)[0])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+  "snapshots_verified": [
+    "experiments\\20261130_021348_commit322_delayed_screen",
+    "experiments\\20261130_021405_commit322_delayed_extended",
+    "experiments\\20261130_021657_commit322_delayed_extra",
+    "experiments\\20261130_021905_commit322_delayed_repeat"
+  ],
+  "historical_archives_unchanged": true,
+  "comparison": {
+    "before": {
+      "counts": {
+        "win": 15,
+        "draw": 23,
+        "loss": 4,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 10,
+          "win": 8,
+          "loss": 3
+        },
+        "blue": {
+          "win": 7,
+          "draw": 13,
+          "loss": 1
+        }
+      },
+      "two_zero": 6
+    },
+    "after": {
+      "counts": {
+        "win": 16,
+        "draw": 22,
+        "loss": 4,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 9,
+          "win": 9,
+          "loss": 3
+        },
+        "blue": {
+          "win": 7,
+          "draw": 13,
+          "loss": 1
+        }
+      },
+      "two_zero": 6
+    },
+    "transitions": {
+      "unchanged": 41,
+      "improved": 1
+    }
+  },
+  "platform_strength_verified": false,
+  "effective_trajectory_pairs": 39,
+  "repeat_comparison": {
+    "before": {
+      "counts": {
+        "win": 2,
+        "draw": 6,
+        "loss": 0,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 4
+        },
+        "blue": {
+          "win": 2,
+          "draw": 2
+        }
+      },
+      "two_zero": 0
+    },
+    "after": {
+      "counts": {
+        "win": 4,
+        "draw": 4,
+        "loss": 0,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 2,
+          "win": 2
+        },
+        "blue": {
+          "win": 2,
+          "draw": 2
+        }
+      },
+      "two_zero": 0
+    },
+    "transitions": {
+      "unchanged": 6,
+      "improved": 2
+    }
+  }
+}

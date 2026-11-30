@@ -1,0 +1,9 @@
+{
+  "website_files": 33,
+  "evidence_shards": 8,
+  "evidence_members": 2305,
+  "hashes_verified": true,
+  "zip_integrity_verified": true,
+  "common_credential_scan_passed": true,
+  "scope": "Pattern scan, not a proof of absence of arbitrary secrets. No session/header capture performed."
+}

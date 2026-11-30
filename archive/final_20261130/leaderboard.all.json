@@ -1,0 +1,4915 @@
+[
+  {
+    "rank": 1,
+    "player": {
+      "id": 140,
+      "name": "第一组-5.0.11",
+      "version": "5.0.11",
+      "elo_score": 2042.01,
+      "total_matches": 196,
+      "wins": 127,
+      "losses": 33,
+      "draws": 36
+    },
+    "win_rate": 64.8,
+    "team_name": "第一组",
+    "distinct_opponents": 50,
+    "provisional": false
+  },
+  {
+    "rank": 2,
+    "player": {
+      "id": 221,
+      "name": "v7-hold48-nopressure",
+      "version": "1.0",
+      "elo_score": 2015.71,
+      "total_matches": 116,
+      "wins": 71,
+      "losses": 24,
+      "draws": 21
+    },
+    "win_rate": 61.2,
+    "team_name": "第五组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 3,
+    "player": {
+      "id": 219,
+      "name": "v6-hold48-veto",
+      "version": "1.0",
+      "elo_score": 1893.11,
+      "total_matches": 116,
+      "wins": 70,
+      "losses": 27,
+      "draws": 19
+    },
+    "win_rate": 60.3,
+    "team_name": "第五组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 4,
+    "player": {
+      "id": 172,
+      "name": "CR8.4",
+      "version": "1.0",
+      "elo_score": 1889.12,
+      "total_matches": 142,
+      "wins": 68,
+      "losses": 27,
+      "draws": 47
+    },
+    "win_rate": 47.9,
+    "team_name": "第二组",
+    "distinct_opponents": 31,
+    "provisional": false
+  },
+  {
+    "rank": 5,
+    "player": {
+      "id": 162,
+      "name": "CR8.1",
+      "version": "1.0",
+      "elo_score": 1862.26,
+      "total_matches": 154,
+      "wins": 73,
+      "losses": 35,
+      "draws": 46
+    },
+    "win_rate": 47.4,
+    "team_name": "第二组",
+    "distinct_opponents": 37,
+    "provisional": false
+  },
+  {
+    "rank": 6,
+    "player": {
+      "id": 93,
+      "name": "第四次提交",
+      "version": "1.0",
+      "elo_score": 1858.17,
+      "total_matches": 168,
+      "wins": 96,
+      "losses": 32,
+      "draws": 40
+    },
+    "win_rate": 57.1,
+    "team_name": "第五组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 7,
+    "player": {
+      "id": 87,
+      "name": "第一组-ver5.2",
+      "version": "5.2",
+      "elo_score": 1837.78,
+      "total_matches": 206,
+      "wins": 79,
+      "losses": 24,
+      "draws": 103
+    },
+    "win_rate": 38.3,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 8,
+    "player": {
+      "id": 36,
+      "name": "第二次提交V2-测试2",
+      "version": "1.0",
+      "elo_score": 1836.74,
+      "total_matches": 288,
+      "wins": 117,
+      "losses": 75,
+      "draws": 96
+    },
+    "win_rate": 40.6,
+    "team_name": "第五组",
+    "distinct_opponents": 43,
+    "provisional": false
+  },
+  {
+    "rank": 9,
+    "player": {
+      "id": 94,
+      "name": "第四次提交v2",
+      "version": "1.1",
+      "elo_score": 1815.64,
+      "total_matches": 148,
+      "wins": 72,
+      "losses": 31,
+      "draws": 45
+    },
+    "win_rate": 48.6,
+    "team_name": "第五组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 10,
+    "player": {
+      "id": 28,
+      "name": "第二次提交",
+      "version": "1.0",
+      "elo_score": 1812.12,
+      "total_matches": 298,
+      "wins": 128,
+      "losses": 75,
+      "draws": 95
+    },
+    "win_rate": 43.0,
+    "team_name": "第五组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 11,
+    "player": {
+      "id": 73,
+      "name": "第一组-ver4.3142",
+      "version": "4.3142",
+      "elo_score": 1808.7,
+      "total_matches": 228,
+      "wins": 80,
+      "losses": 41,
+      "draws": 107
+    },
+    "win_rate": 35.1,
+    "team_name": "第一组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 12,
+    "player": {
+      "id": 262,
+      "name": "苍穹战机a10",
+      "version": "1.0",
+      "elo_score": 1804.87,
+      "total_matches": 76,
+      "wins": 53,
+      "losses": 9,
+      "draws": 14
+    },
+    "win_rate": 69.7,
+    "team_name": "第二组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 13,
+    "player": {
+      "id": 210,
+      "name": "v5-hold48",
+      "version": "1.0",
+      "elo_score": 1796.35,
+      "total_matches": 78,
+      "wins": 54,
+      "losses": 8,
+      "draws": 16
+    },
+    "win_rate": 69.2,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 14,
+    "player": {
+      "id": 167,
+      "name": "CR8.2",
+      "version": "1.0",
+      "elo_score": 1791.46,
+      "total_matches": 136,
+      "wins": 68,
+      "losses": 42,
+      "draws": 26
+    },
+    "win_rate": 50.0,
+    "team_name": "第二组",
+    "distinct_opponents": 32,
+    "provisional": false
+  },
+  {
+    "rank": 15,
+    "player": {
+      "id": 175,
+      "name": "第四次提交v3复测",
+      "version": "1.0",
+      "elo_score": 1777.23,
+      "total_matches": 86,
+      "wins": 63,
+      "losses": 12,
+      "draws": 11
+    },
+    "win_rate": 73.3,
+    "team_name": "第五组",
+    "distinct_opponents": 43,
+    "provisional": false
+  },
+  {
+    "rank": 16,
+    "player": {
+      "id": 286,
+      "name": "v7e-hit6",
+      "version": "1.0",
+      "elo_score": 1775.75,
+      "total_matches": 62,
+      "wins": 45,
+      "losses": 7,
+      "draws": 10
+    },
+    "win_rate": 72.6,
+    "team_name": "第五组",
+    "distinct_opponents": 31,
+    "provisional": false
+  },
+  {
+    "rank": 17,
+    "player": {
+      "id": 41,
+      "name": "第二次提交V2测试复测",
+      "version": "1.0",
+      "elo_score": 1773.93,
+      "total_matches": 303,
+      "wins": 148,
+      "losses": 90,
+      "draws": 65
+    },
+    "win_rate": 48.8,
+    "team_name": "第五组",
+    "distinct_opponents": 43,
+    "provisional": false
+  },
+  {
+    "rank": 18,
+    "player": {
+      "id": 295,
+      "name": "第一组-ver6.1.6.test7",
+      "version": "6.1.6",
+      "elo_score": 1771.38,
+      "total_matches": 44,
+      "wins": 32,
+      "losses": 1,
+      "draws": 11
+    },
+    "win_rate": 72.7,
+    "team_name": "第一组",
+    "distinct_opponents": 22,
+    "provisional": false
+  },
+  {
+    "rank": 19,
+    "player": {
+      "id": 251,
+      "name": "v7d-hitv4-veto04-drop3",
+      "version": "1.0",
+      "elo_score": 1770.7,
+      "total_matches": 82,
+      "wins": 54,
+      "losses": 13,
+      "draws": 15
+    },
+    "win_rate": 65.9,
+    "team_name": "第五组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 20,
+    "player": {
+      "id": 252,
+      "name": "我已出仓感觉良好v4",
+      "version": "4.0",
+      "elo_score": 1769.55,
+      "total_matches": 78,
+      "wins": 53,
+      "losses": 9,
+      "draws": 16
+    },
+    "win_rate": 67.9,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 21,
+    "player": {
+      "id": 116,
+      "name": "第四次提交v2复",
+      "version": "1.0",
+      "elo_score": 1764.19,
+      "total_matches": 78,
+      "wins": 55,
+      "losses": 13,
+      "draws": 10
+    },
+    "win_rate": 70.5,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 22,
+    "player": {
+      "id": 237,
+      "name": "我已出舱感觉良好v2",
+      "version": "1.1.1",
+      "elo_score": 1755.4,
+      "total_matches": 78,
+      "wins": 46,
+      "losses": 10,
+      "draws": 22
+    },
+    "win_rate": 59.0,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 23,
+    "player": {
+      "id": 53,
+      "name": "CR7.6",
+      "version": "3.0",
+      "elo_score": 1754.51,
+      "total_matches": 291,
+      "wins": 134,
+      "losses": 91,
+      "draws": 66
+    },
+    "win_rate": 46.0,
+    "team_name": "第二组",
+    "distinct_opponents": 44,
+    "provisional": false
+  },
+  {
+    "rank": 24,
+    "player": {
+      "id": 33,
+      "name": "第二次提交V2测试",
+      "version": "1.0",
+      "elo_score": 1753.87,
+      "total_matches": 274,
+      "wins": 144,
+      "losses": 75,
+      "draws": 55
+    },
+    "win_rate": 52.6,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 25,
+    "player": {
+      "id": 245,
+      "name": "CR8.1_REVENGE",
+      "version": "V2.0",
+      "elo_score": 1749.57,
+      "total_matches": 82,
+      "wins": 50,
+      "losses": 6,
+      "draws": 26
+    },
+    "win_rate": 61.0,
+    "team_name": "第二组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 26,
+    "player": {
+      "id": 190,
+      "name": "CR8.5",
+      "version": "1.0",
+      "elo_score": 1748.58,
+      "total_matches": 78,
+      "wins": 52,
+      "losses": 9,
+      "draws": 17
+    },
+    "win_rate": 66.7,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 27,
+    "player": {
+      "id": 260,
+      "name": "airprofly-v3.43",
+      "version": "3.43",
+      "elo_score": 1739.78,
+      "total_matches": 76,
+      "wins": 41,
+      "losses": 15,
+      "draws": 20
+    },
+    "win_rate": 53.9,
+    "team_name": "第三组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 28,
+    "player": {
+      "id": 77,
+      "name": "cr777.1",
+      "version": "2.0",
+      "elo_score": 1736.71,
+      "total_matches": 220,
+      "wins": 75,
+      "losses": 78,
+      "draws": 67
+    },
+    "win_rate": 34.1,
+    "team_name": "第二组",
+    "distinct_opponents": 46,
+    "provisional": false
+  },
+  {
+    "rank": 29,
+    "player": {
+      "id": 288,
+      "name": "CR6.1",
+      "version": "1.0",
+      "elo_score": 1733.48,
+      "total_matches": 58,
+      "wins": 39,
+      "losses": 7,
+      "draws": 12
+    },
+    "win_rate": 67.2,
+    "team_name": "第二组",
+    "distinct_opponents": 29,
+    "provisional": false
+  },
+  {
+    "rank": 30,
+    "player": {
+      "id": 75,
+      "name": "第一组-ver5.0",
+      "version": "5.0",
+      "elo_score": 1733.16,
+      "total_matches": 188,
+      "wins": 88,
+      "losses": 36,
+      "draws": 64
+    },
+    "win_rate": 46.8,
+    "team_name": "第一组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 31,
+    "player": {
+      "id": 264,
+      "name": "CR9.0",
+      "version": "1.0",
+      "elo_score": 1731.26,
+      "total_matches": 76,
+      "wins": 37,
+      "losses": 7,
+      "draws": 32
+    },
+    "win_rate": 48.7,
+    "team_name": "第二组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 32,
+    "player": {
+      "id": 246,
+      "name": "第一组-ver6.1.6",
+      "version": "6.1.6",
+      "elo_score": 1725.32,
+      "total_matches": 82,
+      "wins": 38,
+      "losses": 6,
+      "draws": 38
+    },
+    "win_rate": 46.3,
+    "team_name": "第一组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 33,
+    "player": {
+      "id": 176,
+      "name": "第四次提交v3.1",
+      "version": "1.0",
+      "elo_score": 1720.59,
+      "total_matches": 78,
+      "wins": 54,
+      "losses": 12,
+      "draws": 12
+    },
+    "win_rate": 69.2,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 34,
+    "player": {
+      "id": 287,
+      "name": "CR6.0",
+      "version": "1.0",
+      "elo_score": 1717.11,
+      "total_matches": 58,
+      "wins": 38,
+      "losses": 7,
+      "draws": 13
+    },
+    "win_rate": 65.5,
+    "team_name": "第二组",
+    "distinct_opponents": 29,
+    "provisional": false
+  },
+  {
+    "rank": 35,
+    "player": {
+      "id": 125,
+      "name": "第五次提交v4",
+      "version": "1.0",
+      "elo_score": 1716.05,
+      "total_matches": 78,
+      "wins": 48,
+      "losses": 13,
+      "draws": 17
+    },
+    "win_rate": 61.5,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 36,
+    "player": {
+      "id": 132,
+      "name": "CR7.8",
+      "version": "1.0",
+      "elo_score": 1712.9,
+      "total_matches": 78,
+      "wins": 41,
+      "losses": 13,
+      "draws": 24
+    },
+    "win_rate": 52.6,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 37,
+    "player": {
+      "id": 182,
+      "name": "第一组-ver5.2.1",
+      "version": "5.2.1",
+      "elo_score": 1711.65,
+      "total_matches": 78,
+      "wins": 47,
+      "losses": 10,
+      "draws": 21
+    },
+    "win_rate": 60.3,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 38,
+    "player": {
+      "id": 117,
+      "name": "第四次提交v2.1复",
+      "version": "1.0",
+      "elo_score": 1711.03,
+      "total_matches": 78,
+      "wins": 43,
+      "losses": 14,
+      "draws": 21
+    },
+    "win_rate": 55.1,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 39,
+    "player": {
+      "id": 174,
+      "name": "第四次提交v3",
+      "version": "1.0",
+      "elo_score": 1708.54,
+      "total_matches": 80,
+      "wins": 56,
+      "losses": 13,
+      "draws": 11
+    },
+    "win_rate": 70.0,
+    "team_name": "第五组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 40,
+    "player": {
+      "id": 65,
+      "name": "v5.1.1",
+      "version": "5.1.1",
+      "elo_score": 1708.04,
+      "total_matches": 224,
+      "wins": 90,
+      "losses": 71,
+      "draws": 63
+    },
+    "win_rate": 40.2,
+    "team_name": "第六组",
+    "distinct_opponents": 44,
+    "provisional": false
+  },
+  {
+    "rank": 41,
+    "player": {
+      "id": 50,
+      "name": "第一组-第三版",
+      "version": "3.0",
+      "elo_score": 1707.01,
+      "total_matches": 252,
+      "wins": 87,
+      "losses": 30,
+      "draws": 135
+    },
+    "win_rate": 34.5,
+    "team_name": "第一组",
+    "distinct_opponents": 43,
+    "provisional": false
+  },
+  {
+    "rank": 42,
+    "player": {
+      "id": 91,
+      "name": "CR7.7",
+      "version": "1.0",
+      "elo_score": 1701.78,
+      "total_matches": 78,
+      "wins": 41,
+      "losses": 14,
+      "draws": 23
+    },
+    "win_rate": 52.6,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 43,
+    "player": {
+      "id": 188,
+      "name": "第一组-ver5.0.13",
+      "version": "5.0.13",
+      "elo_score": 1701.63,
+      "total_matches": 78,
+      "wins": 48,
+      "losses": 7,
+      "draws": 23
+    },
+    "win_rate": 61.5,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 44,
+    "player": {
+      "id": 240,
+      "name": "CR8.4_REVENGE",
+      "version": "2.0",
+      "elo_score": 1699.6,
+      "total_matches": 78,
+      "wins": 41,
+      "losses": 8,
+      "draws": 29
+    },
+    "win_rate": 52.6,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 45,
+    "player": {
+      "id": 250,
+      "name": "第一组-ver5.0.23",
+      "version": "5.0.23",
+      "elo_score": 1698.22,
+      "total_matches": 78,
+      "wins": 38,
+      "losses": 9,
+      "draws": 31
+    },
+    "win_rate": 48.7,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 46,
+    "player": {
+      "id": 133,
+      "name": "第一组-ver4.3142。",
+      "version": "4.3142",
+      "elo_score": 1698.01,
+      "total_matches": 78,
+      "wins": 49,
+      "losses": 15,
+      "draws": 14
+    },
+    "win_rate": 62.8,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 47,
+    "player": {
+      "id": 249,
+      "name": "第一组-ver5.0.22",
+      "version": "5.0.22",
+      "elo_score": 1690.53,
+      "total_matches": 82,
+      "wins": 45,
+      "losses": 14,
+      "draws": 23
+    },
+    "win_rate": 54.9,
+    "team_name": "第一组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 48,
+    "player": {
+      "id": 66,
+      "name": "第一组-ver4.2",
+      "version": "4.2",
+      "elo_score": 1690.21,
+      "total_matches": 194,
+      "wins": 79,
+      "losses": 41,
+      "draws": 74
+    },
+    "win_rate": 40.7,
+    "team_name": "第一组",
+    "distinct_opponents": 33,
+    "provisional": false
+  },
+  {
+    "rank": 49,
+    "player": {
+      "id": 192,
+      "name": "第一组-ver5.0.18",
+      "version": "5.0.18",
+      "elo_score": 1690.02,
+      "total_matches": 78,
+      "wins": 44,
+      "losses": 11,
+      "draws": 23
+    },
+    "win_rate": 56.4,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 50,
+    "player": {
+      "id": 81,
+      "name": "airprofly-v3.11",
+      "version": "3.11",
+      "elo_score": 1686.6,
+      "total_matches": 78,
+      "wins": 40,
+      "losses": 11,
+      "draws": 27
+    },
+    "win_rate": 51.3,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 51,
+    "player": {
+      "id": 159,
+      "name": "CR7.9",
+      "version": "1.0",
+      "elo_score": 1684.55,
+      "total_matches": 78,
+      "wins": 42,
+      "losses": 17,
+      "draws": 19
+    },
+    "win_rate": 53.8,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 52,
+    "player": {
+      "id": 130,
+      "name": "雷霆战机（重生版）v2.1",
+      "version": "2.1",
+      "elo_score": 1684.51,
+      "total_matches": 78,
+      "wins": 36,
+      "losses": 26,
+      "draws": 16
+    },
+    "win_rate": 46.2,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 53,
+    "player": {
+      "id": 100,
+      "name": "第三次提交V3.1",
+      "version": "1.0",
+      "elo_score": 1681.11,
+      "total_matches": 78,
+      "wins": 52,
+      "losses": 14,
+      "draws": 12
+    },
+    "win_rate": 66.7,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 54,
+    "player": {
+      "id": 226,
+      "name": "v7b-hitv4",
+      "version": "1.0",
+      "elo_score": 1680.95,
+      "total_matches": 78,
+      "wins": 53,
+      "losses": 10,
+      "draws": 15
+    },
+    "win_rate": 67.9,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 55,
+    "player": {
+      "id": 211,
+      "name": "第一组-5.0.20",
+      "version": "5.0.20",
+      "elo_score": 1675.69,
+      "total_matches": 78,
+      "wins": 45,
+      "losses": 11,
+      "draws": 22
+    },
+    "win_rate": 57.7,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 56,
+    "player": {
+      "id": 123,
+      "name": "第五次提交",
+      "version": "1.0",
+      "elo_score": 1671.16,
+      "total_matches": 78,
+      "wins": 45,
+      "losses": 21,
+      "draws": 12
+    },
+    "win_rate": 57.7,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 57,
+    "player": {
+      "id": 186,
+      "name": "第四次提交v4",
+      "version": "1.0",
+      "elo_score": 1670.73,
+      "total_matches": 78,
+      "wins": 49,
+      "losses": 12,
+      "draws": 17
+    },
+    "win_rate": 62.8,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 58,
+    "player": {
+      "id": 218,
+      "name": "CR8.6",
+      "version": "1.0",
+      "elo_score": 1664.17,
+      "total_matches": 78,
+      "wins": 41,
+      "losses": 12,
+      "draws": 25
+    },
+    "win_rate": 52.6,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 59,
+    "player": {
+      "id": 119,
+      "name": "airprofly-v3.22",
+      "version": "3.22",
+      "elo_score": 1661.45,
+      "total_matches": 78,
+      "wins": 44,
+      "losses": 12,
+      "draws": 22
+    },
+    "win_rate": 56.4,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 60,
+    "player": {
+      "id": 107,
+      "name": "第一组-ver5.0.3",
+      "version": "5.0.3",
+      "elo_score": 1660.55,
+      "total_matches": 78,
+      "wins": 46,
+      "losses": 12,
+      "draws": 20
+    },
+    "win_rate": 59.0,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 61,
+    "player": {
+      "id": 120,
+      "name": "v7.1.6-Player",
+      "version": "7.1.6",
+      "elo_score": 1658.09,
+      "total_matches": 78,
+      "wins": 38,
+      "losses": 19,
+      "draws": 21
+    },
+    "win_rate": 48.7,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 62,
+    "player": {
+      "id": 243,
+      "name": "v7c-hitv4-veto04",
+      "version": "1.0",
+      "elo_score": 1657.93,
+      "total_matches": 78,
+      "wins": 46,
+      "losses": 11,
+      "draws": 21
+    },
+    "win_rate": 59.0,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 63,
+    "player": {
+      "id": 49,
+      "name": "CR7.5",
+      "version": "2.3",
+      "elo_score": 1657.32,
+      "total_matches": 270,
+      "wins": 97,
+      "losses": 55,
+      "draws": 118
+    },
+    "win_rate": 35.9,
+    "team_name": "第二组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 64,
+    "player": {
+      "id": 78,
+      "name": "cr777.2",
+      "version": "1.0",
+      "elo_score": 1657.21,
+      "total_matches": 78,
+      "wins": 36,
+      "losses": 10,
+      "draws": 32
+    },
+    "win_rate": 46.2,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 65,
+    "player": {
+      "id": 108,
+      "name": "airprofly-v3.18",
+      "version": "3.18",
+      "elo_score": 1652.76,
+      "total_matches": 78,
+      "wins": 46,
+      "losses": 16,
+      "draws": 16
+    },
+    "win_rate": 59.0,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 66,
+    "player": {
+      "id": 83,
+      "name": "airprofly-v3.13",
+      "version": "3.13",
+      "elo_score": 1652.45,
+      "total_matches": 78,
+      "wins": 41,
+      "losses": 11,
+      "draws": 26
+    },
+    "win_rate": 52.6,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 67,
+    "player": {
+      "id": 200,
+      "name": "f4v2-ns",
+      "version": "1.0",
+      "elo_score": 1651.77,
+      "total_matches": 78,
+      "wins": 41,
+      "losses": 15,
+      "draws": 22
+    },
+    "win_rate": 52.6,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 68,
+    "player": {
+      "id": 88,
+      "name": "第一组-ver5.3",
+      "version": "5.3",
+      "elo_score": 1651.1,
+      "total_matches": 78,
+      "wins": 28,
+      "losses": 10,
+      "draws": 40
+    },
+    "win_rate": 35.9,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 69,
+    "player": {
+      "id": 84,
+      "name": "airprofly-v3.14",
+      "version": "3.14",
+      "elo_score": 1647.88,
+      "total_matches": 78,
+      "wins": 40,
+      "losses": 11,
+      "draws": 27
+    },
+    "win_rate": 51.3,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 70,
+    "player": {
+      "id": 67,
+      "name": "第一组-ver3.1",
+      "version": "3.1",
+      "elo_score": 1646.84,
+      "total_matches": 194,
+      "wins": 81,
+      "losses": 46,
+      "draws": 67
+    },
+    "win_rate": 41.8,
+    "team_name": "第一组",
+    "distinct_opponents": 33,
+    "provisional": false
+  },
+  {
+    "rank": 71,
+    "player": {
+      "id": 124,
+      "name": "airprofly-v3.23",
+      "version": "3.23",
+      "elo_score": 1646.59,
+      "total_matches": 78,
+      "wins": 42,
+      "losses": 16,
+      "draws": 20
+    },
+    "win_rate": 53.8,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 72,
+    "player": {
+      "id": 235,
+      "name": "我已出舱感觉良好",
+      "version": "1.0",
+      "elo_score": 1645.04,
+      "total_matches": 80,
+      "wins": 34,
+      "losses": 12,
+      "draws": 34
+    },
+    "win_rate": 42.5,
+    "team_name": "第二组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 73,
+    "player": {
+      "id": 113,
+      "name": "第一组-5.0.5",
+      "version": "5.0.5",
+      "elo_score": 1642.83,
+      "total_matches": 78,
+      "wins": 38,
+      "losses": 12,
+      "draws": 28
+    },
+    "win_rate": 48.7,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 74,
+    "player": {
+      "id": 216,
+      "name": "第一组-verlv",
+      "version": "5.2.lv",
+      "elo_score": 1642.63,
+      "total_matches": 78,
+      "wins": 36,
+      "losses": 11,
+      "draws": 31
+    },
+    "win_rate": 46.2,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 75,
+    "player": {
+      "id": 277,
+      "name": "airprofly-v4.5",
+      "version": "1.0",
+      "elo_score": 1638.55,
+      "total_matches": 78,
+      "wins": 46,
+      "losses": 16,
+      "draws": 16
+    },
+    "win_rate": 59.0,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 76,
+    "player": {
+      "id": 201,
+      "name": "第一组- ver6.1.6.4",
+      "version": "6.1.6.4",
+      "elo_score": 1638.47,
+      "total_matches": 78,
+      "wins": 32,
+      "losses": 12,
+      "draws": 34
+    },
+    "win_rate": 41.0,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 77,
+    "player": {
+      "id": 294,
+      "name": "u3.2.2",
+      "version": "1.0",
+      "elo_score": 1636.96,
+      "total_matches": 42,
+      "wins": 26,
+      "losses": 11,
+      "draws": 5
+    },
+    "win_rate": 61.9,
+    "team_name": "第七组",
+    "distinct_opponents": 21,
+    "provisional": false
+  },
+  {
+    "rank": 78,
+    "player": {
+      "id": 72,
+      "name": "天穹战机1.0",
+      "version": "1.0",
+      "elo_score": 1634.83,
+      "total_matches": 172,
+      "wins": 63,
+      "losses": 48,
+      "draws": 61
+    },
+    "win_rate": 36.6,
+    "team_name": "第二组",
+    "distinct_opponents": 34,
+    "provisional": false
+  },
+  {
+    "rank": 79,
+    "player": {
+      "id": 68,
+      "name": "v",
+      "version": "6.1",
+      "elo_score": 1634.63,
+      "total_matches": 180,
+      "wins": 88,
+      "losses": 59,
+      "draws": 33
+    },
+    "win_rate": 48.9,
+    "team_name": "第六组",
+    "distinct_opponents": 34,
+    "provisional": false
+  },
+  {
+    "rank": 80,
+    "player": {
+      "id": 114,
+      "name": "airprofly-v3.20",
+      "version": "3.20",
+      "elo_score": 1633.7,
+      "total_matches": 78,
+      "wins": 42,
+      "losses": 14,
+      "draws": 22
+    },
+    "win_rate": 53.8,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 81,
+    "player": {
+      "id": 115,
+      "name": "airprofly-v3.21",
+      "version": "3.21",
+      "elo_score": 1632.3,
+      "total_matches": 78,
+      "wins": 41,
+      "losses": 13,
+      "draws": 24
+    },
+    "win_rate": 52.6,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 82,
+    "player": {
+      "id": 86,
+      "name": "airprofly-v3.15",
+      "version": "3.15",
+      "elo_score": 1630.61,
+      "total_matches": 78,
+      "wins": 41,
+      "losses": 12,
+      "draws": 25
+    },
+    "win_rate": 52.6,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 83,
+    "player": {
+      "id": 92,
+      "name": "v21-Player",
+      "version": "1.0",
+      "elo_score": 1629.78,
+      "total_matches": 78,
+      "wins": 30,
+      "losses": 17,
+      "draws": 31
+    },
+    "win_rate": 38.5,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 84,
+    "player": {
+      "id": 283,
+      "name": "u3.1-duel",
+      "version": "1.0",
+      "elo_score": 1629.24,
+      "total_matches": 56,
+      "wins": 32,
+      "losses": 14,
+      "draws": 10
+    },
+    "win_rate": 57.1,
+    "team_name": "第七组",
+    "distinct_opponents": 28,
+    "provisional": false
+  },
+  {
+    "rank": 85,
+    "player": {
+      "id": 85,
+      "name": "第二次提交v3",
+      "version": "1.0",
+      "elo_score": 1629.0,
+      "total_matches": 78,
+      "wins": 40,
+      "losses": 17,
+      "draws": 21
+    },
+    "win_rate": 51.3,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 86,
+    "player": {
+      "id": 196,
+      "name": "第一组-ver5.2.2",
+      "version": "5.2.2",
+      "elo_score": 1626.31,
+      "total_matches": 78,
+      "wins": 33,
+      "losses": 10,
+      "draws": 35
+    },
+    "win_rate": 42.3,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 87,
+    "player": {
+      "id": 154,
+      "name": "cr777.3",
+      "version": "1.0",
+      "elo_score": 1626.16,
+      "total_matches": 78,
+      "wins": 47,
+      "losses": 14,
+      "draws": 17
+    },
+    "win_rate": 60.3,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 88,
+    "player": {
+      "id": 255,
+      "name": "CR8.8",
+      "version": "1.0",
+      "elo_score": 1626.0,
+      "total_matches": 78,
+      "wins": 41,
+      "losses": 13,
+      "draws": 24
+    },
+    "win_rate": 52.6,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 89,
+    "player": {
+      "id": 244,
+      "name": "我已出舱感觉良好v3",
+      "version": "v3.0",
+      "elo_score": 1624.84,
+      "total_matches": 78,
+      "wins": 42,
+      "losses": 20,
+      "draws": 16
+    },
+    "win_rate": 53.8,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 90,
+    "player": {
+      "id": 111,
+      "name": "airprofly-v3.19",
+      "version": "3.19",
+      "elo_score": 1619.35,
+      "total_matches": 78,
+      "wins": 45,
+      "losses": 15,
+      "draws": 18
+    },
+    "win_rate": 57.7,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 91,
+    "player": {
+      "id": 59,
+      "name": "airprofly-v3.7",
+      "version": "3.7",
+      "elo_score": 1616.9,
+      "total_matches": 212,
+      "wins": 65,
+      "losses": 73,
+      "draws": 74
+    },
+    "win_rate": 30.7,
+    "team_name": "第三组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 92,
+    "player": {
+      "id": 184,
+      "name": "airprofly-v3.31",
+      "version": "3.31",
+      "elo_score": 1615.06,
+      "total_matches": 78,
+      "wins": 36,
+      "losses": 12,
+      "draws": 30
+    },
+    "win_rate": 46.2,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 93,
+    "player": {
+      "id": 131,
+      "name": "v8.0-Player",
+      "version": "8.0",
+      "elo_score": 1614.22,
+      "total_matches": 78,
+      "wins": 31,
+      "losses": 26,
+      "draws": 21
+    },
+    "win_rate": 39.7,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 94,
+    "player": {
+      "id": 109,
+      "name": "第一组-ver4.3142.1",
+      "version": "4.3142.1",
+      "elo_score": 1612.59,
+      "total_matches": 78,
+      "wins": 39,
+      "losses": 16,
+      "draws": 23
+    },
+    "win_rate": 50.0,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 95,
+    "player": {
+      "id": 104,
+      "name": "第一组-ver5.0.1",
+      "version": "5.0.1",
+      "elo_score": 1610.14,
+      "total_matches": 78,
+      "wins": 39,
+      "losses": 18,
+      "draws": 21
+    },
+    "win_rate": 50.0,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 96,
+    "player": {
+      "id": 170,
+      "name": "airprofly-v3.28",
+      "version": "3.28",
+      "elo_score": 1599.44,
+      "total_matches": 78,
+      "wins": 36,
+      "losses": 23,
+      "draws": 19
+    },
+    "win_rate": 46.2,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 97,
+    "player": {
+      "id": 271,
+      "name": "airprofly-v3.45",
+      "version": "3.45",
+      "elo_score": 1598.64,
+      "total_matches": 86,
+      "wins": 34,
+      "losses": 25,
+      "draws": 27
+    },
+    "win_rate": 39.5,
+    "team_name": "第三组",
+    "distinct_opponents": 43,
+    "provisional": false
+  },
+  {
+    "rank": 98,
+    "player": {
+      "id": 56,
+      "name": "第三次提交V3",
+      "version": "1.0",
+      "elo_score": 1591.97,
+      "total_matches": 124,
+      "wins": 44,
+      "losses": 41,
+      "draws": 39
+    },
+    "win_rate": 35.5,
+    "team_name": "第五组",
+    "distinct_opponents": 44,
+    "provisional": false
+  },
+  {
+    "rank": 99,
+    "player": {
+      "id": 110,
+      "name": "第一组-ver5.0.4",
+      "version": "5.0.4",
+      "elo_score": 1589.58,
+      "total_matches": 78,
+      "wins": 38,
+      "losses": 11,
+      "draws": 29
+    },
+    "win_rate": 48.7,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 100,
+    "player": {
+      "id": 34,
+      "name": "CR7.3",
+      "version": "2.1",
+      "elo_score": 1588.99,
+      "total_matches": 79,
+      "wins": 24,
+      "losses": 10,
+      "draws": 45
+    },
+    "win_rate": 30.4,
+    "team_name": "第二组",
+    "distinct_opponents": 43,
+    "provisional": false
+  },
+  {
+    "rank": 101,
+    "player": {
+      "id": 118,
+      "name": "第一组-ver5.0.5.2",
+      "version": "5.0.5.2",
+      "elo_score": 1588.6,
+      "total_matches": 80,
+      "wins": 42,
+      "losses": 25,
+      "draws": 13
+    },
+    "win_rate": 52.5,
+    "team_name": "第一组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 102,
+    "player": {
+      "id": 99,
+      "name": "v7.1-Player",
+      "version": "7.1",
+      "elo_score": 1588.4,
+      "total_matches": 80,
+      "wins": 32,
+      "losses": 22,
+      "draws": 26
+    },
+    "win_rate": 40.0,
+    "team_name": "第六组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 103,
+    "player": {
+      "id": 74,
+      "name": "airprofly-v3.9",
+      "version": "3.9",
+      "elo_score": 1585.16,
+      "total_matches": 78,
+      "wins": 20,
+      "losses": 7,
+      "draws": 51
+    },
+    "win_rate": 25.6,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 104,
+    "player": {
+      "id": 215,
+      "name": "airprofly-v3.34",
+      "version": "3.34",
+      "elo_score": 1583.3,
+      "total_matches": 78,
+      "wins": 34,
+      "losses": 29,
+      "draws": 15
+    },
+    "win_rate": 43.6,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 105,
+    "player": {
+      "id": 272,
+      "name": "airprofly-v3.46",
+      "version": "3.46",
+      "elo_score": 1581.88,
+      "total_matches": 84,
+      "wins": 34,
+      "losses": 26,
+      "draws": 24
+    },
+    "win_rate": 40.5,
+    "team_name": "第三组",
+    "distinct_opponents": 42,
+    "provisional": false
+  },
+  {
+    "rank": 106,
+    "player": {
+      "id": 293,
+      "name": "u3.2.1",
+      "version": "1.0",
+      "elo_score": 1581.85,
+      "total_matches": 42,
+      "wins": 23,
+      "losses": 11,
+      "draws": 8
+    },
+    "win_rate": 54.8,
+    "team_name": "第七组",
+    "distinct_opponents": 21,
+    "provisional": false
+  },
+  {
+    "rank": 107,
+    "player": {
+      "id": 231,
+      "name": "第四次提交v5",
+      "version": "1.0",
+      "elo_score": 1580.31,
+      "total_matches": 78,
+      "wins": 47,
+      "losses": 16,
+      "draws": 15
+    },
+    "win_rate": 60.3,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 108,
+    "player": {
+      "id": 39,
+      "name": "CR7.4",
+      "version": "2.2",
+      "elo_score": 1580.18,
+      "total_matches": 78,
+      "wins": 30,
+      "losses": 30,
+      "draws": 18
+    },
+    "win_rate": 38.5,
+    "team_name": "第二组",
+    "distinct_opponents": 43,
+    "provisional": false
+  },
+  {
+    "rank": 109,
+    "player": {
+      "id": 58,
+      "name": "v5.1",
+      "version": "5.1",
+      "elo_score": 1579.53,
+      "total_matches": 170,
+      "wins": 40,
+      "losses": 60,
+      "draws": 70
+    },
+    "win_rate": 23.5,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 110,
+    "player": {
+      "id": 90,
+      "name": "第三次提交pr复测",
+      "version": "1.0",
+      "elo_score": 1579.13,
+      "total_matches": 78,
+      "wins": 40,
+      "losses": 20,
+      "draws": 18
+    },
+    "win_rate": 51.3,
+    "team_name": "第五组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 111,
+    "player": {
+      "id": 137,
+      "name": "第一组-ver5.0.8",
+      "version": "5.0.8",
+      "elo_score": 1577.64,
+      "total_matches": 80,
+      "wins": 43,
+      "losses": 13,
+      "draws": 24
+    },
+    "win_rate": 53.8,
+    "team_name": "第一组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 112,
+    "player": {
+      "id": 69,
+      "name": "airprofly-v3.8",
+      "version": "3.8",
+      "elo_score": 1575.33,
+      "total_matches": 152,
+      "wins": 33,
+      "losses": 37,
+      "draws": 82
+    },
+    "win_rate": 21.7,
+    "team_name": "第三组",
+    "distinct_opponents": 32,
+    "provisional": false
+  },
+  {
+    "rank": 113,
+    "player": {
+      "id": 225,
+      "name": "CR8.7",
+      "version": "1.0",
+      "elo_score": 1574.76,
+      "total_matches": 80,
+      "wins": 32,
+      "losses": 15,
+      "draws": 33
+    },
+    "win_rate": 40.0,
+    "team_name": "第二组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 114,
+    "player": {
+      "id": 11,
+      "name": "第一次提交",
+      "version": "1.0",
+      "elo_score": 1574.57,
+      "total_matches": 140,
+      "wins": 61,
+      "losses": 48,
+      "draws": 31
+    },
+    "win_rate": 43.6,
+    "team_name": "第五组",
+    "distinct_opponents": 22,
+    "provisional": false
+  },
+  {
+    "rank": 115,
+    "player": {
+      "id": 57,
+      "name": "airprofly-v3.6",
+      "version": "3.6",
+      "elo_score": 1573.25,
+      "total_matches": 155,
+      "wins": 40,
+      "losses": 52,
+      "draws": 63
+    },
+    "win_rate": 25.8,
+    "team_name": "第三组",
+    "distinct_opponents": 37,
+    "provisional": false
+  },
+  {
+    "rank": 116,
+    "player": {
+      "id": 76,
+      "name": "第一组-ver5.1",
+      "version": "5.1",
+      "elo_score": 1572.15,
+      "total_matches": 78,
+      "wins": 38,
+      "losses": 19,
+      "draws": 21
+    },
+    "win_rate": 48.7,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 117,
+    "player": {
+      "id": 270,
+      "name": "airprofly-v3.44",
+      "version": "3.44",
+      "elo_score": 1569.18,
+      "total_matches": 84,
+      "wins": 28,
+      "losses": 27,
+      "draws": 29
+    },
+    "win_rate": 33.3,
+    "team_name": "第三组",
+    "distinct_opponents": 42,
+    "provisional": false
+  },
+  {
+    "rank": 118,
+    "player": {
+      "id": 222,
+      "name": "airprofly-v4.2",
+      "version": "4.2",
+      "elo_score": 1568.45,
+      "total_matches": 82,
+      "wins": 17,
+      "losses": 13,
+      "draws": 52
+    },
+    "win_rate": 20.7,
+    "team_name": "第三组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 119,
+    "player": {
+      "id": 37,
+      "name": "airprofly-v3.2",
+      "version": "3.2",
+      "elo_score": 1567.75,
+      "total_matches": 136,
+      "wins": 49,
+      "losses": 63,
+      "draws": 24
+    },
+    "win_rate": 36.0,
+    "team_name": "第三组",
+    "distinct_opponents": 42,
+    "provisional": false
+  },
+  {
+    "rank": 120,
+    "player": {
+      "id": 144,
+      "name": "airprofly-v3.25",
+      "version": "3.25",
+      "elo_score": 1564.48,
+      "total_matches": 78,
+      "wins": 47,
+      "losses": 15,
+      "draws": 16
+    },
+    "win_rate": 60.3,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 121,
+    "player": {
+      "id": 241,
+      "name": "aggressive-it12",
+      "version": "1.0",
+      "elo_score": 1564.17,
+      "total_matches": 82,
+      "wins": 33,
+      "losses": 27,
+      "draws": 22
+    },
+    "win_rate": 40.2,
+    "team_name": "第七组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 122,
+    "player": {
+      "id": 150,
+      "name": "第一组-ver6.0.1",
+      "version": "6.0.1",
+      "elo_score": 1559.89,
+      "total_matches": 78,
+      "wins": 37,
+      "losses": 19,
+      "draws": 22
+    },
+    "win_rate": 47.4,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 123,
+    "player": {
+      "id": 179,
+      "name": "u1.0",
+      "version": "1.0",
+      "elo_score": 1557.77,
+      "total_matches": 78,
+      "wins": 34,
+      "losses": 28,
+      "draws": 16
+    },
+    "win_rate": 43.6,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 124,
+    "player": {
+      "id": 126,
+      "name": "第一组-ver5.0.6",
+      "version": "5.0.6",
+      "elo_score": 1557.68,
+      "total_matches": 78,
+      "wins": 40,
+      "losses": 21,
+      "draws": 17
+    },
+    "win_rate": 51.3,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 125,
+    "player": {
+      "id": 80,
+      "name": "天穹战机2.0",
+      "version": "1.0",
+      "elo_score": 1556.7,
+      "total_matches": 78,
+      "wins": 36,
+      "losses": 23,
+      "draws": 19
+    },
+    "win_rate": 46.2,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 126,
+    "player": {
+      "id": 266,
+      "name": "v27-Player",
+      "version": "1.0",
+      "elo_score": 1554.16,
+      "total_matches": 78,
+      "wins": 27,
+      "losses": 44,
+      "draws": 7
+    },
+    "win_rate": 34.6,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 127,
+    "player": {
+      "id": 60,
+      "name": "v4.2",
+      "version": "4.2",
+      "elo_score": 1553.74,
+      "total_matches": 234,
+      "wins": 76,
+      "losses": 93,
+      "draws": 65
+    },
+    "win_rate": 32.5,
+    "team_name": "第六组",
+    "distinct_opponents": 33,
+    "provisional": false
+  },
+  {
+    "rank": 128,
+    "player": {
+      "id": 173,
+      "name": "霹雳战机1.3",
+      "version": "1.0",
+      "elo_score": 1552.24,
+      "total_matches": 78,
+      "wins": 31,
+      "losses": 16,
+      "draws": 31
+    },
+    "win_rate": 39.7,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 129,
+    "player": {
+      "id": 103,
+      "name": "天穹战机3.0",
+      "version": "3.0",
+      "elo_score": 1551.54,
+      "total_matches": 78,
+      "wins": 33,
+      "losses": 28,
+      "draws": 17
+    },
+    "win_rate": 42.3,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 130,
+    "player": {
+      "id": 20,
+      "name": "bvr_strategy_v2_flat",
+      "version": "1.0",
+      "elo_score": 1549.81,
+      "total_matches": 172,
+      "wins": 70,
+      "losses": 73,
+      "draws": 29
+    },
+    "win_rate": 40.7,
+    "team_name": "第六组",
+    "distinct_opponents": 27,
+    "provisional": false
+  },
+  {
+    "rank": 131,
+    "player": {
+      "id": 157,
+      "name": "airprofly-v3.27",
+      "version": "3.27",
+      "elo_score": 1544.26,
+      "total_matches": 78,
+      "wins": 44,
+      "losses": 19,
+      "draws": 15
+    },
+    "win_rate": 56.4,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 132,
+    "player": {
+      "id": 261,
+      "name": "airprofly-v4.4",
+      "version": "1.0",
+      "elo_score": 1543.12,
+      "total_matches": 76,
+      "wins": 38,
+      "losses": 26,
+      "draws": 12
+    },
+    "win_rate": 50.0,
+    "team_name": "第三组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 133,
+    "player": {
+      "id": 194,
+      "name": "v19-Player",
+      "version": "1.0",
+      "elo_score": 1536.53,
+      "total_matches": 78,
+      "wins": 21,
+      "losses": 25,
+      "draws": 32
+    },
+    "win_rate": 26.9,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 134,
+    "player": {
+      "id": 282,
+      "name": "u2.4",
+      "version": "1.0",
+      "elo_score": 1536.49,
+      "total_matches": 56,
+      "wins": 26,
+      "losses": 18,
+      "draws": 12
+    },
+    "win_rate": 46.4,
+    "team_name": "第七组",
+    "distinct_opponents": 28,
+    "provisional": false
+  },
+  {
+    "rank": 135,
+    "player": {
+      "id": 52,
+      "name": "cr777",
+      "version": "1.0",
+      "elo_score": 1533.29,
+      "total_matches": 234,
+      "wins": 81,
+      "losses": 98,
+      "draws": 55
+    },
+    "win_rate": 34.6,
+    "team_name": "第二组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 136,
+    "player": {
+      "id": 22,
+      "name": "CR7",
+      "version": "1.0",
+      "elo_score": 1533.02,
+      "total_matches": 78,
+      "wins": 31,
+      "losses": 18,
+      "draws": 29
+    },
+    "win_rate": 39.7,
+    "team_name": "第二组",
+    "distinct_opponents": 37,
+    "provisional": false
+  },
+  {
+    "rank": 137,
+    "player": {
+      "id": 189,
+      "name": "u1.3",
+      "version": "1.0",
+      "elo_score": 1531.46,
+      "total_matches": 78,
+      "wins": 27,
+      "losses": 30,
+      "draws": 21
+    },
+    "win_rate": 34.6,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 138,
+    "player": {
+      "id": 187,
+      "name": "第一组-ver6.1.5",
+      "version": "6.1.5",
+      "elo_score": 1525.86,
+      "total_matches": 78,
+      "wins": 33,
+      "losses": 20,
+      "draws": 25
+    },
+    "win_rate": 42.3,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 139,
+    "player": {
+      "id": 193,
+      "name": "v5",
+      "version": "1.0",
+      "elo_score": 1525.15,
+      "total_matches": 78,
+      "wins": 25,
+      "losses": 33,
+      "draws": 20
+    },
+    "win_rate": 32.1,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 140,
+    "player": {
+      "id": 147,
+      "name": "v10-Player",
+      "version": "1.0",
+      "elo_score": 1524.47,
+      "total_matches": 78,
+      "wins": 30,
+      "losses": 24,
+      "draws": 24
+    },
+    "win_rate": 38.5,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 141,
+    "player": {
+      "id": 164,
+      "name": "霹雳战机1.2",
+      "version": "1.0",
+      "elo_score": 1523.96,
+      "total_matches": 78,
+      "wins": 24,
+      "losses": 22,
+      "draws": 32
+    },
+    "win_rate": 30.8,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 142,
+    "player": {
+      "id": 89,
+      "name": "airprofly-v3.16",
+      "version": "3.16",
+      "elo_score": 1523.33,
+      "total_matches": 78,
+      "wins": 30,
+      "losses": 19,
+      "draws": 29
+    },
+    "win_rate": 38.5,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 143,
+    "player": {
+      "id": 204,
+      "name": "airprofly-v3.33",
+      "version": "3.33",
+      "elo_score": 1522.17,
+      "total_matches": 78,
+      "wins": 22,
+      "losses": 16,
+      "draws": 40
+    },
+    "win_rate": 28.2,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 144,
+    "player": {
+      "id": 79,
+      "name": "airprofly-v3.10",
+      "version": "3.10",
+      "elo_score": 1521.56,
+      "total_matches": 78,
+      "wins": 31,
+      "losses": 22,
+      "draws": 25
+    },
+    "win_rate": 39.7,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 145,
+    "player": {
+      "id": 223,
+      "name": "airprofly-v4.3",
+      "version": "4.3",
+      "elo_score": 1520.99,
+      "total_matches": 82,
+      "wins": 15,
+      "losses": 15,
+      "draws": 52
+    },
+    "win_rate": 18.3,
+    "team_name": "第三组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 146,
+    "player": {
+      "id": 181,
+      "name": "u1.1",
+      "version": "1.0",
+      "elo_score": 1520.26,
+      "total_matches": 78,
+      "wins": 29,
+      "losses": 31,
+      "draws": 18
+    },
+    "win_rate": 37.2,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 147,
+    "player": {
+      "id": 151,
+      "name": "airprofly-v3.26",
+      "version": "3.26",
+      "elo_score": 1518.14,
+      "total_matches": 78,
+      "wins": 47,
+      "losses": 19,
+      "draws": 12
+    },
+    "win_rate": 60.3,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 148,
+    "player": {
+      "id": 153,
+      "name": "v8finetune",
+      "version": "1.0",
+      "elo_score": 1513.41,
+      "total_matches": 78,
+      "wins": 34,
+      "losses": 26,
+      "draws": 18
+    },
+    "win_rate": 43.6,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 149,
+    "player": {
+      "id": 256,
+      "name": "airprofly-v3.40",
+      "version": "3.40",
+      "elo_score": 1508.37,
+      "total_matches": 78,
+      "wins": 33,
+      "losses": 30,
+      "draws": 15
+    },
+    "win_rate": 42.3,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 150,
+    "player": {
+      "id": 220,
+      "name": "u2.2",
+      "version": "1.0",
+      "elo_score": 1507.41,
+      "total_matches": 84,
+      "wins": 34,
+      "losses": 35,
+      "draws": 15
+    },
+    "win_rate": 40.5,
+    "team_name": "第七组",
+    "distinct_opponents": 42,
+    "provisional": false
+  },
+  {
+    "rank": 151,
+    "player": {
+      "id": 136,
+      "name": "v8.8-Player",
+      "version": "8.8",
+      "elo_score": 1507.06,
+      "total_matches": 78,
+      "wins": 35,
+      "losses": 31,
+      "draws": 12
+    },
+    "win_rate": 44.9,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 152,
+    "player": {
+      "id": 185,
+      "name": "airprofly-v3.32",
+      "version": "3.32",
+      "elo_score": 1504.44,
+      "total_matches": 80,
+      "wins": 37,
+      "losses": 26,
+      "draws": 17
+    },
+    "win_rate": 46.2,
+    "team_name": "第三组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 153,
+    "player": {
+      "id": 102,
+      "name": "第一组-ver5.0.2",
+      "version": "5.0.2",
+      "elo_score": 1499.09,
+      "total_matches": 78,
+      "wins": 31,
+      "losses": 32,
+      "draws": 15
+    },
+    "win_rate": 39.7,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 154,
+    "player": {
+      "id": 238,
+      "name": "airprofly-v3.36",
+      "version": "3.36",
+      "elo_score": 1496.51,
+      "total_matches": 78,
+      "wins": 21,
+      "losses": 20,
+      "draws": 37
+    },
+    "win_rate": 26.9,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 155,
+    "player": {
+      "id": 177,
+      "name": "第一组-ver5.9",
+      "version": "5.9",
+      "elo_score": 1496.44,
+      "total_matches": 78,
+      "wins": 31,
+      "losses": 31,
+      "draws": 16
+    },
+    "win_rate": 39.7,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 156,
+    "player": {
+      "id": 191,
+      "name": "v8.77-Player",
+      "version": "8.77",
+      "elo_score": 1496.4,
+      "total_matches": 78,
+      "wins": 22,
+      "losses": 36,
+      "draws": 20
+    },
+    "win_rate": 28.2,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 157,
+    "player": {
+      "id": 178,
+      "name": "第一组-ver5.9.1",
+      "version": "5.9.1",
+      "elo_score": 1494.73,
+      "total_matches": 78,
+      "wins": 31,
+      "losses": 32,
+      "draws": 15
+    },
+    "win_rate": 39.7,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 158,
+    "player": {
+      "id": 274,
+      "name": "a92",
+      "version": "1.0",
+      "elo_score": 1494.69,
+      "total_matches": 72,
+      "wins": 20,
+      "losses": 28,
+      "draws": 24
+    },
+    "win_rate": 27.8,
+    "team_name": "第六组",
+    "distinct_opponents": 36,
+    "provisional": false
+  },
+  {
+    "rank": 159,
+    "player": {
+      "id": 183,
+      "name": "airprofly-v3.30",
+      "version": "3.30",
+      "elo_score": 1492.92,
+      "total_matches": 80,
+      "wins": 32,
+      "losses": 28,
+      "draws": 20
+    },
+    "win_rate": 40.0,
+    "team_name": "第三组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 160,
+    "player": {
+      "id": 205,
+      "name": "airprofly-v4.1",
+      "version": "1.0",
+      "elo_score": 1492.9,
+      "total_matches": 78,
+      "wins": 15,
+      "losses": 12,
+      "draws": 51
+    },
+    "win_rate": 19.2,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 161,
+    "player": {
+      "id": 64,
+      "name": "v5.2修改",
+      "version": "1.0",
+      "elo_score": 1492.18,
+      "total_matches": 78,
+      "wins": 31,
+      "losses": 29,
+      "draws": 18
+    },
+    "win_rate": 39.7,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 162,
+    "player": {
+      "id": 12,
+      "name": "第一组",
+      "version": "1.0",
+      "elo_score": 1488.1,
+      "total_matches": 227,
+      "wins": 42,
+      "losses": 60,
+      "draws": 125
+    },
+    "win_rate": 18.5,
+    "team_name": "第一组",
+    "distinct_opponents": 24,
+    "provisional": false
+  },
+  {
+    "rank": 163,
+    "player": {
+      "id": 149,
+      "name": "v12-Player",
+      "version": "1.0",
+      "elo_score": 1486.52,
+      "total_matches": 78,
+      "wins": 30,
+      "losses": 40,
+      "draws": 8
+    },
+    "win_rate": 38.5,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 164,
+    "player": {
+      "id": 146,
+      "name": "雷霆坠机v2.3",
+      "version": "2.3",
+      "elo_score": 1479.2,
+      "total_matches": 78,
+      "wins": 34,
+      "losses": 27,
+      "draws": 17
+    },
+    "win_rate": 43.6,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 165,
+    "player": {
+      "id": 195,
+      "name": "v9.03-Player",
+      "version": "9.03",
+      "elo_score": 1475.32,
+      "total_matches": 80,
+      "wins": 21,
+      "losses": 37,
+      "draws": 22
+    },
+    "win_rate": 26.2,
+    "team_name": "第六组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 166,
+    "player": {
+      "id": 258,
+      "name": "airprofly-v3.41",
+      "version": "3.41",
+      "elo_score": 1473.88,
+      "total_matches": 78,
+      "wins": 21,
+      "losses": 25,
+      "draws": 32
+    },
+    "win_rate": 26.9,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 167,
+    "player": {
+      "id": 152,
+      "name": "v13-Player",
+      "version": "1.0",
+      "elo_score": 1472.41,
+      "total_matches": 78,
+      "wins": 26,
+      "losses": 25,
+      "draws": 27
+    },
+    "win_rate": 33.3,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 168,
+    "player": {
+      "id": 257,
+      "name": "airprofly-v3.39",
+      "version": "3.39",
+      "elo_score": 1470.65,
+      "total_matches": 78,
+      "wins": 20,
+      "losses": 27,
+      "draws": 31
+    },
+    "win_rate": 25.6,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 169,
+    "player": {
+      "id": 43,
+      "name": "player",
+      "version": "2.2",
+      "elo_score": 1469.71,
+      "total_matches": 78,
+      "wins": 29,
+      "losses": 30,
+      "draws": 19
+    },
+    "win_rate": 37.2,
+    "team_name": "第六组",
+    "distinct_opponents": 45,
+    "provisional": false
+  },
+  {
+    "rank": 170,
+    "player": {
+      "id": 180,
+      "name": "v52",
+      "version": "1.0",
+      "elo_score": 1468.01,
+      "total_matches": 78,
+      "wins": 21,
+      "losses": 40,
+      "draws": 17
+    },
+    "win_rate": 26.9,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 171,
+    "player": {
+      "id": 148,
+      "name": "v11-Player",
+      "version": "1.0",
+      "elo_score": 1467.38,
+      "total_matches": 78,
+      "wins": 36,
+      "losses": 30,
+      "draws": 12
+    },
+    "win_rate": 46.2,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 172,
+    "player": {
+      "id": 267,
+      "name": "bvr_defense_a_flat",
+      "version": "1.0",
+      "elo_score": 1467.26,
+      "total_matches": 80,
+      "wins": 23,
+      "losses": 39,
+      "draws": 18
+    },
+    "win_rate": 28.7,
+    "team_name": "第六组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 173,
+    "player": {
+      "id": 229,
+      "name": "u1.0.1-zone",
+      "version": "1.0",
+      "elo_score": 1463.53,
+      "total_matches": 78,
+      "wins": 25,
+      "losses": 39,
+      "draws": 14
+    },
+    "win_rate": 32.1,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 174,
+    "player": {
+      "id": 206,
+      "name": "u2.1",
+      "version": "1.0",
+      "elo_score": 1462.96,
+      "total_matches": 78,
+      "wins": 32,
+      "losses": 37,
+      "draws": 9
+    },
+    "win_rate": 41.0,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 175,
+    "player": {
+      "id": 166,
+      "name": "v16-Player",
+      "version": "1.0",
+      "elo_score": 1462.57,
+      "total_matches": 78,
+      "wins": 24,
+      "losses": 29,
+      "draws": 25
+    },
+    "win_rate": 30.8,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 176,
+    "player": {
+      "id": 259,
+      "name": "airprofly-v3.42",
+      "version": "3.42",
+      "elo_score": 1459.39,
+      "total_matches": 76,
+      "wins": 18,
+      "losses": 24,
+      "draws": 34
+    },
+    "win_rate": 23.7,
+    "team_name": "第三组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 177,
+    "player": {
+      "id": 290,
+      "name": "bvr_final_v10_mdp_rollout",
+      "version": "1.0",
+      "elo_score": 1456.08,
+      "total_matches": 54,
+      "wins": 17,
+      "losses": 26,
+      "draws": 11
+    },
+    "win_rate": 31.5,
+    "team_name": "第六组",
+    "distinct_opponents": 27,
+    "provisional": false
+  },
+  {
+    "rank": 178,
+    "player": {
+      "id": 70,
+      "name": "v5.1.1-1",
+      "version": "5.1.1",
+      "elo_score": 1455.02,
+      "total_matches": 78,
+      "wins": 34,
+      "losses": 22,
+      "draws": 22
+    },
+    "win_rate": 43.6,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 179,
+    "player": {
+      "id": 48,
+      "name": "第一组-第二版-2",
+      "version": "2.0",
+      "elo_score": 1454.23,
+      "total_matches": 78,
+      "wins": 28,
+      "losses": 33,
+      "draws": 17
+    },
+    "win_rate": 35.9,
+    "team_name": "第一组",
+    "distinct_opponents": 50,
+    "provisional": false
+  },
+  {
+    "rank": 180,
+    "player": {
+      "id": 171,
+      "name": "airprofly-v3.29",
+      "version": "3.29",
+      "elo_score": 1449.66,
+      "total_matches": 78,
+      "wins": 29,
+      "losses": 31,
+      "draws": 18
+    },
+    "win_rate": 37.2,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 181,
+    "player": {
+      "id": 145,
+      "name": "v9-Player",
+      "version": "1.0",
+      "elo_score": 1449.55,
+      "total_matches": 78,
+      "wins": 19,
+      "losses": 49,
+      "draws": 10
+    },
+    "win_rate": 24.4,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 182,
+    "player": {
+      "id": 207,
+      "name": "v22-Player",
+      "version": "1.0",
+      "elo_score": 1447.0,
+      "total_matches": 78,
+      "wins": 18,
+      "losses": 28,
+      "draws": 32
+    },
+    "win_rate": 23.1,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 183,
+    "player": {
+      "id": 98,
+      "name": "airprofly-v3.17",
+      "version": "1.0",
+      "elo_score": 1445.31,
+      "total_matches": 78,
+      "wins": 23,
+      "losses": 30,
+      "draws": 25
+    },
+    "win_rate": 29.5,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 184,
+    "player": {
+      "id": 156,
+      "name": "v15-Player",
+      "version": "1.0",
+      "elo_score": 1444.21,
+      "total_matches": 78,
+      "wins": 39,
+      "losses": 26,
+      "draws": 13
+    },
+    "win_rate": 50.0,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 185,
+    "player": {
+      "id": 29,
+      "name": "CR7.2",
+      "version": "2.0",
+      "elo_score": 1444.0,
+      "total_matches": 78,
+      "wins": 19,
+      "losses": 17,
+      "draws": 42
+    },
+    "win_rate": 24.4,
+    "team_name": "第二组",
+    "distinct_opponents": 37,
+    "provisional": false
+  },
+  {
+    "rank": 186,
+    "player": {
+      "id": 247,
+      "name": "bvr_agent_pk_gate05",
+      "version": "1.0",
+      "elo_score": 1442.32,
+      "total_matches": 78,
+      "wins": 15,
+      "losses": 44,
+      "draws": 19
+    },
+    "win_rate": 19.2,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 187,
+    "player": {
+      "id": 51,
+      "name": "bvr_strategy_v3_flat",
+      "version": "3.2",
+      "elo_score": 1441.37,
+      "total_matches": 78,
+      "wins": 22,
+      "losses": 39,
+      "draws": 17
+    },
+    "win_rate": 28.2,
+    "team_name": "第六组",
+    "distinct_opponents": 48,
+    "provisional": false
+  },
+  {
+    "rank": 188,
+    "player": {
+      "id": 54,
+      "name": "v4.1",
+      "version": "4.1",
+      "elo_score": 1435.81,
+      "total_matches": 79,
+      "wins": 13,
+      "losses": 21,
+      "draws": 45
+    },
+    "win_rate": 16.5,
+    "team_name": "第六组",
+    "distinct_opponents": 46,
+    "provisional": false
+  },
+  {
+    "rank": 189,
+    "player": {
+      "id": 234,
+      "name": "v9.97-Player",
+      "version": "9.97",
+      "elo_score": 1435.11,
+      "total_matches": 78,
+      "wins": 21,
+      "losses": 41,
+      "draws": 16
+    },
+    "win_rate": 26.9,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 190,
+    "player": {
+      "id": 284,
+      "name": "u1.2",
+      "version": "1.0",
+      "elo_score": 1433.93,
+      "total_matches": 56,
+      "wins": 23,
+      "losses": 28,
+      "draws": 5
+    },
+    "win_rate": 41.1,
+    "team_name": "第七组",
+    "distinct_opponents": 28,
+    "provisional": false
+  },
+  {
+    "rank": 191,
+    "player": {
+      "id": 135,
+      "name": "airprofly-v3.24",
+      "version": "3.24",
+      "elo_score": 1431.81,
+      "total_matches": 78,
+      "wins": 34,
+      "losses": 27,
+      "draws": 17
+    },
+    "win_rate": 43.6,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 192,
+    "player": {
+      "id": 236,
+      "name": "airprofly-v3.35",
+      "version": "3.35",
+      "elo_score": 1428.5,
+      "total_matches": 78,
+      "wins": 19,
+      "losses": 37,
+      "draws": 22
+    },
+    "win_rate": 24.4,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 193,
+    "player": {
+      "id": 128,
+      "name": "雷霆战机（重生版）",
+      "version": "2.0",
+      "elo_score": 1427.56,
+      "total_matches": 78,
+      "wins": 20,
+      "losses": 42,
+      "draws": 16
+    },
+    "win_rate": 25.6,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 194,
+    "player": {
+      "id": 46,
+      "name": "player_submit",
+      "version": "1.0",
+      "elo_score": 1426.43,
+      "total_matches": 78,
+      "wins": 15,
+      "losses": 28,
+      "draws": 35
+    },
+    "win_rate": 19.2,
+    "team_name": "第六组",
+    "distinct_opponents": 45,
+    "provisional": false
+  },
+  {
+    "rank": 195,
+    "player": {
+      "id": 297,
+      "name": "u3.2.4",
+      "version": "1.0",
+      "elo_score": 1424.15,
+      "total_matches": 40,
+      "wins": 15,
+      "losses": 23,
+      "draws": 2
+    },
+    "win_rate": 37.5,
+    "team_name": "第七组",
+    "distinct_opponents": 20,
+    "provisional": false
+  },
+  {
+    "rank": 196,
+    "player": {
+      "id": 155,
+      "name": "v14-Player",
+      "version": "1.0",
+      "elo_score": 1423.92,
+      "total_matches": 78,
+      "wins": 20,
+      "losses": 35,
+      "draws": 23
+    },
+    "win_rate": 25.6,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 197,
+    "player": {
+      "id": 121,
+      "name": "霹雳战机1.1",
+      "version": "1.1",
+      "elo_score": 1422.46,
+      "total_matches": 78,
+      "wins": 23,
+      "losses": 49,
+      "draws": 6
+    },
+    "win_rate": 29.5,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 198,
+    "player": {
+      "id": 254,
+      "name": "airprofly-v3.38",
+      "version": "3.38",
+      "elo_score": 1421.42,
+      "total_matches": 76,
+      "wins": 19,
+      "losses": 34,
+      "draws": 23
+    },
+    "win_rate": 25.0,
+    "team_name": "第三组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 199,
+    "player": {
+      "id": 47,
+      "name": "第一组-第一版-2",
+      "version": "1.0",
+      "elo_score": 1421.03,
+      "total_matches": 79,
+      "wins": 1,
+      "losses": 15,
+      "draws": 63
+    },
+    "win_rate": 1.3,
+    "team_name": "第一组",
+    "distinct_opponents": 51,
+    "provisional": false
+  },
+  {
+    "rank": 200,
+    "player": {
+      "id": 279,
+      "name": "bvr_final_v6_react2",
+      "version": "1.0",
+      "elo_score": 1419.82,
+      "total_matches": 70,
+      "wins": 22,
+      "losses": 35,
+      "draws": 13
+    },
+    "win_rate": 31.4,
+    "team_name": "第六组",
+    "distinct_opponents": 35,
+    "provisional": false
+  },
+  {
+    "rank": 201,
+    "player": {
+      "id": 101,
+      "name": "v7-Player",
+      "version": "1.0",
+      "elo_score": 1417.03,
+      "total_matches": 78,
+      "wins": 16,
+      "losses": 30,
+      "draws": 32
+    },
+    "win_rate": 20.5,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 202,
+    "player": {
+      "id": 285,
+      "name": "v30-Player",
+      "version": "1.0",
+      "elo_score": 1416.89,
+      "total_matches": 62,
+      "wins": 20,
+      "losses": 31,
+      "draws": 11
+    },
+    "win_rate": 32.3,
+    "team_name": "第四组",
+    "distinct_opponents": 31,
+    "provisional": false
+  },
+  {
+    "rank": 203,
+    "player": {
+      "id": 280,
+      "name": "ue1.1",
+      "version": "1.0",
+      "elo_score": 1415.11,
+      "total_matches": 58,
+      "wins": 18,
+      "losses": 31,
+      "draws": 9
+    },
+    "win_rate": 31.0,
+    "team_name": "第七组",
+    "distinct_opponents": 29,
+    "provisional": false
+  },
+  {
+    "rank": 204,
+    "player": {
+      "id": 233,
+      "name": "ue1.0",
+      "version": "1.0",
+      "elo_score": 1414.95,
+      "total_matches": 80,
+      "wins": 29,
+      "losses": 39,
+      "draws": 12
+    },
+    "win_rate": 36.2,
+    "team_name": "第七组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 205,
+    "player": {
+      "id": 55,
+      "name": "airprofly-v3.5",
+      "version": "3.5",
+      "elo_score": 1413.85,
+      "total_matches": 78,
+      "wins": 24,
+      "losses": 48,
+      "draws": 6
+    },
+    "win_rate": 30.8,
+    "team_name": "第三组",
+    "distinct_opponents": 47,
+    "provisional": false
+  },
+  {
+    "rank": 206,
+    "player": {
+      "id": 61,
+      "name": "v4.2_修改",
+      "version": "1.0",
+      "elo_score": 1412.32,
+      "total_matches": 78,
+      "wins": 24,
+      "losses": 41,
+      "draws": 13
+    },
+    "win_rate": 30.8,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 207,
+    "player": {
+      "id": 63,
+      "name": "v5.2",
+      "version": "1.0",
+      "elo_score": 1409.07,
+      "total_matches": 78,
+      "wins": 24,
+      "losses": 34,
+      "draws": 20
+    },
+    "win_rate": 30.8,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 208,
+    "player": {
+      "id": 281,
+      "name": "bvr_final_v8_threataware",
+      "version": "1.0",
+      "elo_score": 1406.87,
+      "total_matches": 68,
+      "wins": 22,
+      "losses": 33,
+      "draws": 13
+    },
+    "win_rate": 32.4,
+    "team_name": "第六组",
+    "distinct_opponents": 34,
+    "provisional": false
+  },
+  {
+    "rank": 209,
+    "player": {
+      "id": 23,
+      "name": "my_bt",
+      "version": "1.0",
+      "elo_score": 1405.45,
+      "total_matches": 164,
+      "wins": 32,
+      "losses": 84,
+      "draws": 48
+    },
+    "win_rate": 19.5,
+    "team_name": "第六组",
+    "distinct_opponents": 28,
+    "provisional": false
+  },
+  {
+    "rank": 210,
+    "player": {
+      "id": 291,
+      "name": "u3.2",
+      "version": "1.0",
+      "elo_score": 1402.59,
+      "total_matches": 44,
+      "wins": 23,
+      "losses": 20,
+      "draws": 1
+    },
+    "win_rate": 52.3,
+    "team_name": "第七组",
+    "distinct_opponents": 22,
+    "provisional": false
+  },
+  {
+    "rank": 211,
+    "player": {
+      "id": 208,
+      "name": "v23-Player",
+      "version": "1.0",
+      "elo_score": 1401.47,
+      "total_matches": 78,
+      "wins": 22,
+      "losses": 31,
+      "draws": 25
+    },
+    "win_rate": 28.2,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 212,
+    "player": {
+      "id": 269,
+      "name": "v29-Player",
+      "version": "1.0",
+      "elo_score": 1398.16,
+      "total_matches": 76,
+      "wins": 23,
+      "losses": 45,
+      "draws": 8
+    },
+    "win_rate": 30.3,
+    "team_name": "第四组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 213,
+    "player": {
+      "id": 71,
+      "name": "v6.2",
+      "version": "1.0",
+      "elo_score": 1397.8,
+      "total_matches": 80,
+      "wins": 28,
+      "losses": 34,
+      "draws": 18
+    },
+    "win_rate": 35.0,
+    "team_name": "第六组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 214,
+    "player": {
+      "id": 289,
+      "name": "bvr_final_v10_mdp",
+      "version": "1.0",
+      "elo_score": 1397.63,
+      "total_matches": 54,
+      "wins": 19,
+      "losses": 25,
+      "draws": 10
+    },
+    "win_rate": 35.2,
+    "team_name": "第六组",
+    "distinct_opponents": 27,
+    "provisional": false
+  },
+  {
+    "rank": 215,
+    "player": {
+      "id": 24,
+      "name": "第一组-ver2",
+      "version": "2.0",
+      "elo_score": 1396.04,
+      "total_matches": 194,
+      "wins": 47,
+      "losses": 72,
+      "draws": 75
+    },
+    "win_rate": 24.2,
+    "team_name": "第一组",
+    "distinct_opponents": 26,
+    "provisional": false
+  },
+  {
+    "rank": 216,
+    "player": {
+      "id": 275,
+      "name": "k13",
+      "version": "1.0",
+      "elo_score": 1392.32,
+      "total_matches": 70,
+      "wins": 15,
+      "losses": 37,
+      "draws": 18
+    },
+    "win_rate": 21.4,
+    "team_name": "第六组",
+    "distinct_opponents": 35,
+    "provisional": false
+  },
+  {
+    "rank": 217,
+    "player": {
+      "id": 134,
+      "name": "v7-Player",
+      "version": "1.0",
+      "elo_score": 1389.34,
+      "total_matches": 78,
+      "wins": 25,
+      "losses": 40,
+      "draws": 13
+    },
+    "win_rate": 32.1,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 218,
+    "player": {
+      "id": 232,
+      "name": "u2.3",
+      "version": "1.0",
+      "elo_score": 1385.46,
+      "total_matches": 80,
+      "wins": 21,
+      "losses": 40,
+      "draws": 19
+    },
+    "win_rate": 26.2,
+    "team_name": "第七组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 219,
+    "player": {
+      "id": 62,
+      "name": "v4.2.1",
+      "version": "4.2.1",
+      "elo_score": 1383.33,
+      "total_matches": 78,
+      "wins": 22,
+      "losses": 41,
+      "draws": 15
+    },
+    "win_rate": 28.2,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 220,
+    "player": {
+      "id": 212,
+      "name": "v9.31-Player",
+      "version": "9.31",
+      "elo_score": 1380.64,
+      "total_matches": 78,
+      "wins": 17,
+      "losses": 41,
+      "draws": 20
+    },
+    "win_rate": 21.8,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 221,
+    "player": {
+      "id": 32,
+      "name": "wall_bt_p12",
+      "version": "1.0",
+      "elo_score": 1372.97,
+      "total_matches": 77,
+      "wins": 25,
+      "losses": 24,
+      "draws": 28
+    },
+    "win_rate": 32.5,
+    "team_name": "第四组",
+    "distinct_opponents": 45,
+    "provisional": false
+  },
+  {
+    "rank": 222,
+    "player": {
+      "id": 265,
+      "name": "v26-Player",
+      "version": "1.0",
+      "elo_score": 1370.93,
+      "total_matches": 76,
+      "wins": 20,
+      "losses": 51,
+      "draws": 5
+    },
+    "win_rate": 26.3,
+    "team_name": "第四组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 223,
+    "player": {
+      "id": 273,
+      "name": "v10.13",
+      "version": "1.0",
+      "elo_score": 1370.74,
+      "total_matches": 72,
+      "wins": 15,
+      "losses": 47,
+      "draws": 10
+    },
+    "win_rate": 20.8,
+    "team_name": "第六组",
+    "distinct_opponents": 36,
+    "provisional": false
+  },
+  {
+    "rank": 224,
+    "player": {
+      "id": 40,
+      "name": "雷霆战机1.2",
+      "version": "2.0",
+      "elo_score": 1359.84,
+      "total_matches": 78,
+      "wins": 8,
+      "losses": 44,
+      "draws": 26
+    },
+    "win_rate": 10.3,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 225,
+    "player": {
+      "id": 96,
+      "name": "v7.2",
+      "version": "1.0",
+      "elo_score": 1352.54,
+      "total_matches": 78,
+      "wins": 19,
+      "losses": 50,
+      "draws": 9
+    },
+    "win_rate": 24.4,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 226,
+    "player": {
+      "id": 217,
+      "name": "a13a",
+      "version": "13a",
+      "elo_score": 1350.22,
+      "total_matches": 78,
+      "wins": 19,
+      "losses": 41,
+      "draws": 18
+    },
+    "win_rate": 24.4,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 227,
+    "player": {
+      "id": 31,
+      "name": "my_bt3",
+      "version": "1.0",
+      "elo_score": 1349.96,
+      "total_matches": 77,
+      "wins": 22,
+      "losses": 23,
+      "draws": 32
+    },
+    "win_rate": 28.6,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 228,
+    "player": {
+      "id": 45,
+      "name": "airprofly-v3.4",
+      "version": "3.4",
+      "elo_score": 1346.52,
+      "total_matches": 77,
+      "wins": 20,
+      "losses": 37,
+      "draws": 20
+    },
+    "win_rate": 26.0,
+    "team_name": "第三组",
+    "distinct_opponents": 44,
+    "provisional": false
+  },
+  {
+    "rank": 229,
+    "player": {
+      "id": 199,
+      "name": "g3",
+      "version": "g3",
+      "elo_score": 1345.98,
+      "total_matches": 78,
+      "wins": 19,
+      "losses": 40,
+      "draws": 19
+    },
+    "win_rate": 24.4,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 230,
+    "player": {
+      "id": 203,
+      "name": "v9.20-Player",
+      "version": "9.20",
+      "elo_score": 1336.94,
+      "total_matches": 78,
+      "wins": 15,
+      "losses": 43,
+      "draws": 20
+    },
+    "win_rate": 19.2,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 231,
+    "player": {
+      "id": 198,
+      "name": "u2.0",
+      "version": "1.0",
+      "elo_score": 1334.77,
+      "total_matches": 78,
+      "wins": 17,
+      "losses": 43,
+      "draws": 18
+    },
+    "win_rate": 21.8,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 232,
+    "player": {
+      "id": 30,
+      "name": "my_bt-wall-patient-20261127-161704-066549",
+      "version": "1.0",
+      "elo_score": 1332.32,
+      "total_matches": 77,
+      "wins": 27,
+      "losses": 37,
+      "draws": 13
+    },
+    "win_rate": 35.1,
+    "team_name": "第四组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 233,
+    "player": {
+      "id": 292,
+      "name": "v31-Player",
+      "version": "1.0",
+      "elo_score": 1331.7,
+      "total_matches": 50,
+      "wins": 10,
+      "losses": 27,
+      "draws": 13
+    },
+    "win_rate": 20.0,
+    "team_name": "第四组",
+    "distinct_opponents": 25,
+    "provisional": false
+  },
+  {
+    "rank": 234,
+    "player": {
+      "id": 227,
+      "name": "a43",
+      "version": "a43",
+      "elo_score": 1331.19,
+      "total_matches": 78,
+      "wins": 14,
+      "losses": 44,
+      "draws": 20
+    },
+    "win_rate": 17.9,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 235,
+    "player": {
+      "id": 97,
+      "name": "v6.2修改",
+      "version": "1.0",
+      "elo_score": 1331.03,
+      "total_matches": 78,
+      "wins": 13,
+      "losses": 55,
+      "draws": 10
+    },
+    "win_rate": 16.7,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 236,
+    "player": {
+      "id": 263,
+      "name": "v25-Player",
+      "version": "1.0",
+      "elo_score": 1329.62,
+      "total_matches": 82,
+      "wins": 24,
+      "losses": 47,
+      "draws": 11
+    },
+    "win_rate": 29.3,
+    "team_name": "第四组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 237,
+    "player": {
+      "id": 276,
+      "name": "bvr_final_v3_timegate",
+      "version": "1.0",
+      "elo_score": 1327.07,
+      "total_matches": 72,
+      "wins": 20,
+      "losses": 37,
+      "draws": 15
+    },
+    "win_rate": 27.8,
+    "team_name": "第六组",
+    "distinct_opponents": 36,
+    "provisional": false
+  },
+  {
+    "rank": 238,
+    "player": {
+      "id": 224,
+      "name": "v9.48-Player",
+      "version": "9.48",
+      "elo_score": 1322.5,
+      "total_matches": 78,
+      "wins": 20,
+      "losses": 43,
+      "draws": 15
+    },
+    "win_rate": 25.6,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 239,
+    "player": {
+      "id": 248,
+      "name": "第一组-ver5.20.0",
+      "version": "5.20.0",
+      "elo_score": 1318.1,
+      "total_matches": 78,
+      "wins": 10,
+      "losses": 41,
+      "draws": 27
+    },
+    "win_rate": 12.8,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 240,
+    "player": {
+      "id": 18,
+      "name": "airprofly-v3.1",
+      "version": "3.1",
+      "elo_score": 1310.4,
+      "total_matches": 170,
+      "wins": 45,
+      "losses": 85,
+      "draws": 40
+    },
+    "win_rate": 26.5,
+    "team_name": "第三组",
+    "distinct_opponents": 17,
+    "provisional": false
+  },
+  {
+    "rank": 241,
+    "player": {
+      "id": 268,
+      "name": "v28-Player",
+      "version": "1.0",
+      "elo_score": 1309.98,
+      "total_matches": 78,
+      "wins": 22,
+      "losses": 44,
+      "draws": 12
+    },
+    "win_rate": 28.2,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 242,
+    "player": {
+      "id": 17,
+      "name": "15:39",
+      "version": "1.0",
+      "elo_score": 1308.3,
+      "total_matches": 103,
+      "wins": 26,
+      "losses": 44,
+      "draws": 33
+    },
+    "win_rate": 25.2,
+    "team_name": "第六组",
+    "distinct_opponents": 36,
+    "provisional": false
+  },
+  {
+    "rank": 243,
+    "player": {
+      "id": 15,
+      "name": "my_bt_v23",
+      "version": "2.3",
+      "elo_score": 1298.08,
+      "total_matches": 101,
+      "wins": 33,
+      "losses": 47,
+      "draws": 21
+    },
+    "win_rate": 32.7,
+    "team_name": "第三组",
+    "distinct_opponents": 37,
+    "provisional": false
+  },
+  {
+    "rank": 244,
+    "player": {
+      "id": 158,
+      "name": "v8.18",
+      "version": "1.0",
+      "elo_score": 1297.07,
+      "total_matches": 78,
+      "wins": 16,
+      "losses": 39,
+      "draws": 23
+    },
+    "win_rate": 20.5,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 245,
+    "player": {
+      "id": 19,
+      "name": "lyn",
+      "version": "1.0",
+      "elo_score": 1295.08,
+      "total_matches": 90,
+      "wins": 16,
+      "losses": 53,
+      "draws": 21
+    },
+    "win_rate": 17.8,
+    "team_name": "第三组",
+    "distinct_opponents": 34,
+    "provisional": false
+  },
+  {
+    "rank": 246,
+    "player": {
+      "id": 16,
+      "name": "11.27-15.31",
+      "version": "1.0",
+      "elo_score": 1293.95,
+      "total_matches": 100,
+      "wins": 25,
+      "losses": 41,
+      "draws": 34
+    },
+    "win_rate": 25.0,
+    "team_name": "第六组",
+    "distinct_opponents": 36,
+    "provisional": false
+  },
+  {
+    "rank": 247,
+    "player": {
+      "id": 296,
+      "name": "u3.2.3",
+      "version": "1.0",
+      "elo_score": 1292.68,
+      "total_matches": 40,
+      "wins": 5,
+      "losses": 24,
+      "draws": 11
+    },
+    "win_rate": 12.5,
+    "team_name": "第七组",
+    "distinct_opponents": 20,
+    "provisional": false
+  },
+  {
+    "rank": 248,
+    "player": {
+      "id": 278,
+      "name": "bvr_final_v4_rangecap",
+      "version": "1.0",
+      "elo_score": 1292.38,
+      "total_matches": 70,
+      "wins": 17,
+      "losses": 40,
+      "draws": 13
+    },
+    "win_rate": 24.3,
+    "team_name": "第六组",
+    "distinct_opponents": 35,
+    "provisional": false
+  },
+  {
+    "rank": 249,
+    "player": {
+      "id": 106,
+      "name": "v4-Player",
+      "version": "1.0",
+      "elo_score": 1291.67,
+      "total_matches": 78,
+      "wins": 20,
+      "losses": 53,
+      "draws": 5
+    },
+    "win_rate": 25.6,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 250,
+    "player": {
+      "id": 228,
+      "name": "v9.84",
+      "version": "9.84",
+      "elo_score": 1280.42,
+      "total_matches": 86,
+      "wins": 15,
+      "losses": 49,
+      "draws": 22
+    },
+    "win_rate": 17.4,
+    "team_name": "第六组",
+    "distinct_opponents": 43,
+    "provisional": false
+  },
+  {
+    "rank": 251,
+    "player": {
+      "id": 95,
+      "name": "v6-Player",
+      "version": "1.0",
+      "elo_score": 1276.3,
+      "total_matches": 78,
+      "wins": 13,
+      "losses": 47,
+      "draws": 18
+    },
+    "win_rate": 16.7,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 252,
+    "player": {
+      "id": 9,
+      "name": "cmd",
+      "version": "1.0",
+      "elo_score": 1275.09,
+      "total_matches": 77,
+      "wins": 12,
+      "losses": 45,
+      "draws": 20
+    },
+    "win_rate": 15.6,
+    "team_name": "第六组",
+    "distinct_opponents": 13,
+    "provisional": false
+  },
+  {
+    "rank": 253,
+    "player": {
+      "id": 230,
+      "name": "v9.96",
+      "version": "9.96",
+      "elo_score": 1272.21,
+      "total_matches": 78,
+      "wins": 11,
+      "losses": 48,
+      "draws": 19
+    },
+    "win_rate": 14.1,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 254,
+    "player": {
+      "id": 143,
+      "name": "vb1-Player",
+      "version": "1.0",
+      "elo_score": 1265.48,
+      "total_matches": 80,
+      "wins": 14,
+      "losses": 59,
+      "draws": 7
+    },
+    "win_rate": 17.5,
+    "team_name": "第七组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 255,
+    "player": {
+      "id": 82,
+      "name": "airprofly-v3.12",
+      "version": "3.12",
+      "elo_score": 1264.41,
+      "total_matches": 78,
+      "wins": 10,
+      "losses": 41,
+      "draws": 27
+    },
+    "win_rate": 12.8,
+    "team_name": "第三组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 256,
+    "player": {
+      "id": 202,
+      "name": "uoca",
+      "version": "1.0",
+      "elo_score": 1259.97,
+      "total_matches": 78,
+      "wins": 15,
+      "losses": 56,
+      "draws": 7
+    },
+    "win_rate": 19.2,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 257,
+    "player": {
+      "id": 253,
+      "name": "airprofly-v3.37",
+      "version": "3.37",
+      "elo_score": 1259.25,
+      "total_matches": 76,
+      "wins": 13,
+      "losses": 38,
+      "draws": 25
+    },
+    "win_rate": 17.1,
+    "team_name": "第三组",
+    "distinct_opponents": 38,
+    "provisional": false
+  },
+  {
+    "rank": 258,
+    "player": {
+      "id": 122,
+      "name": "misc1",
+      "version": "1.0",
+      "elo_score": 1258.03,
+      "total_matches": 78,
+      "wins": 9,
+      "losses": 61,
+      "draws": 8
+    },
+    "win_rate": 11.5,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 259,
+    "player": {
+      "id": 38,
+      "name": "airprofly-v3.3",
+      "version": "3.3",
+      "elo_score": 1254.84,
+      "total_matches": 78,
+      "wins": 14,
+      "losses": 48,
+      "draws": 16
+    },
+    "win_rate": 17.9,
+    "team_name": "第三组",
+    "distinct_opponents": 42,
+    "provisional": false
+  },
+  {
+    "rank": 260,
+    "player": {
+      "id": 160,
+      "name": "v8.18.1",
+      "version": "1.0",
+      "elo_score": 1251.53,
+      "total_matches": 78,
+      "wins": 18,
+      "losses": 41,
+      "draws": 19
+    },
+    "win_rate": 23.1,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 261,
+    "player": {
+      "id": 161,
+      "name": "v8.18.2",
+      "version": "1.0",
+      "elo_score": 1250.96,
+      "total_matches": 82,
+      "wins": 14,
+      "losses": 60,
+      "draws": 8
+    },
+    "win_rate": 17.1,
+    "team_name": "第六组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 262,
+    "player": {
+      "id": 139,
+      "name": "7_v7-Player",
+      "version": "2.0",
+      "elo_score": 1250.78,
+      "total_matches": 78,
+      "wins": 12,
+      "losses": 55,
+      "draws": 11
+    },
+    "win_rate": 15.4,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 263,
+    "player": {
+      "id": 142,
+      "name": "v10-Player",
+      "version": "1.0",
+      "elo_score": 1231.78,
+      "total_matches": 78,
+      "wins": 10,
+      "losses": 56,
+      "draws": 12
+    },
+    "win_rate": 12.8,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 264,
+    "player": {
+      "id": 127,
+      "name": "v6-Player",
+      "version": "1.0",
+      "elo_score": 1206.71,
+      "total_matches": 86,
+      "wins": 9,
+      "losses": 69,
+      "draws": 8
+    },
+    "win_rate": 10.5,
+    "team_name": "第七组",
+    "distinct_opponents": 43,
+    "provisional": false
+  },
+  {
+    "rank": 265,
+    "player": {
+      "id": 213,
+      "name": "第一组-ver5.2.3",
+      "version": "5.2.3",
+      "elo_score": 1201.17,
+      "total_matches": 78,
+      "wins": 15,
+      "losses": 54,
+      "draws": 9
+    },
+    "win_rate": 19.2,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 266,
+    "player": {
+      "id": 242,
+      "name": "bvr_agent_pk_v1",
+      "version": "1.0",
+      "elo_score": 1191.91,
+      "total_matches": 78,
+      "wins": 9,
+      "losses": 65,
+      "draws": 4
+    },
+    "win_rate": 11.5,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 267,
+    "player": {
+      "id": 138,
+      "name": "雷霆战机（重生版）v2.2",
+      "version": "2.2",
+      "elo_score": 1188.0,
+      "total_matches": 82,
+      "wins": 9,
+      "losses": 60,
+      "draws": 13
+    },
+    "win_rate": 11.0,
+    "team_name": "第二组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 268,
+    "player": {
+      "id": 26,
+      "name": "lyx",
+      "version": "2.0",
+      "elo_score": 1178.34,
+      "total_matches": 77,
+      "wins": 7,
+      "losses": 51,
+      "draws": 19
+    },
+    "win_rate": 9.1,
+    "team_name": "第七组",
+    "distinct_opponents": 42,
+    "provisional": false
+  },
+  {
+    "rank": 269,
+    "player": {
+      "id": 10,
+      "name": "bt_demo_v1",
+      "version": "1.0",
+      "elo_score": 1146.88,
+      "total_matches": 77,
+      "wins": 7,
+      "losses": 56,
+      "draws": 14
+    },
+    "win_rate": 9.1,
+    "team_name": "第三组",
+    "distinct_opponents": 19,
+    "provisional": false
+  },
+  {
+    "rank": 270,
+    "player": {
+      "id": 239,
+      "name": "第一组-ver5.13.1",
+      "version": "5.13.1",
+      "elo_score": 1142.55,
+      "total_matches": 78,
+      "wins": 1,
+      "losses": 61,
+      "draws": 16
+    },
+    "win_rate": 1.3,
+    "team_name": "第一组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 271,
+    "player": {
+      "id": 14,
+      "name": "my_bt",
+      "version": "1.0",
+      "elo_score": 1128.25,
+      "total_matches": 78,
+      "wins": 0,
+      "losses": 58,
+      "draws": 20
+    },
+    "win_rate": 0.0,
+    "team_name": "第三组",
+    "distinct_opponents": 26,
+    "provisional": false
+  },
+  {
+    "rank": 272,
+    "player": {
+      "id": 25,
+      "name": "第四组测试",
+      "version": "1.0",
+      "elo_score": 1125.27,
+      "total_matches": 82,
+      "wins": 9,
+      "losses": 69,
+      "draws": 4
+    },
+    "win_rate": 11.0,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 273,
+    "player": {
+      "id": 169,
+      "name": "v15-Player",
+      "version": "1.0",
+      "elo_score": 1123.04,
+      "total_matches": 78,
+      "wins": 3,
+      "losses": 66,
+      "draws": 9
+    },
+    "win_rate": 3.8,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 274,
+    "player": {
+      "id": 112,
+      "name": "v5-Player",
+      "version": "1.0",
+      "elo_score": 1123.03,
+      "total_matches": 78,
+      "wins": 5,
+      "losses": 64,
+      "draws": 9
+    },
+    "win_rate": 6.4,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 275,
+    "player": {
+      "id": 21,
+      "name": "v2_20261127_1558",
+      "version": "1.0",
+      "elo_score": 1122.83,
+      "total_matches": 82,
+      "wins": 2,
+      "losses": 56,
+      "draws": 24
+    },
+    "win_rate": 2.4,
+    "team_name": "第七组",
+    "distinct_opponents": 33,
+    "provisional": false
+  },
+  {
+    "rank": 276,
+    "player": {
+      "id": 141,
+      "name": "v7.1-Player",
+      "version": "1.0",
+      "elo_score": 1121.57,
+      "total_matches": 82,
+      "wins": 8,
+      "losses": 62,
+      "draws": 12
+    },
+    "win_rate": 9.8,
+    "team_name": "第七组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 277,
+    "player": {
+      "id": 163,
+      "name": "v12-Player",
+      "version": "1.0",
+      "elo_score": 1117.96,
+      "total_matches": 78,
+      "wins": 4,
+      "losses": 63,
+      "draws": 11
+    },
+    "win_rate": 5.1,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 278,
+    "player": {
+      "id": 13,
+      "name": "第四组",
+      "version": "1.0",
+      "elo_score": 1116.59,
+      "total_matches": 78,
+      "wins": 0,
+      "losses": 56,
+      "draws": 22
+    },
+    "win_rate": 0.0,
+    "team_name": "第四组",
+    "distinct_opponents": 24,
+    "provisional": false
+  },
+  {
+    "rank": 279,
+    "player": {
+      "id": 209,
+      "name": "v21-Player",
+      "version": "1.0",
+      "elo_score": 1106.14,
+      "total_matches": 82,
+      "wins": 9,
+      "losses": 69,
+      "draws": 4
+    },
+    "win_rate": 11.0,
+    "team_name": "第七组",
+    "distinct_opponents": 41,
+    "provisional": false
+  },
+  {
+    "rank": 280,
+    "player": {
+      "id": 168,
+      "name": "v14.2",
+      "version": "1.0",
+      "elo_score": 1087.16,
+      "total_matches": 78,
+      "wins": 1,
+      "losses": 69,
+      "draws": 8
+    },
+    "win_rate": 1.3,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 281,
+    "player": {
+      "id": 27,
+      "name": "wall_bt",
+      "version": "1.0",
+      "elo_score": 1086.98,
+      "total_matches": 79,
+      "wins": 1,
+      "losses": 66,
+      "draws": 12
+    },
+    "win_rate": 1.3,
+    "team_name": "第四组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 282,
+    "player": {
+      "id": 165,
+      "name": "v14.1",
+      "version": "1.0",
+      "elo_score": 1086.84,
+      "total_matches": 78,
+      "wins": 2,
+      "losses": 68,
+      "draws": 8
+    },
+    "win_rate": 2.6,
+    "team_name": "第七组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 283,
+    "player": {
+      "id": 105,
+      "name": "v7.1.1",
+      "version": "v7.1.1",
+      "elo_score": 1086.31,
+      "total_matches": 78,
+      "wins": 1,
+      "losses": 72,
+      "draws": 5
+    },
+    "win_rate": 1.3,
+    "team_name": "第六组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 284,
+    "player": {
+      "id": 35,
+      "name": "雷霆战机1.1",
+      "version": "1.0",
+      "elo_score": 1081.69,
+      "total_matches": 78,
+      "wins": 1,
+      "losses": 69,
+      "draws": 8
+    },
+    "win_rate": 1.3,
+    "team_name": "第二组",
+    "distinct_opponents": 40,
+    "provisional": false
+  },
+  {
+    "rank": 285,
+    "player": {
+      "id": 44,
+      "name": "bvr_player_v4_20261127",
+      "version": "1.0",
+      "elo_score": 1070.49,
+      "total_matches": 78,
+      "wins": 2,
+      "losses": 69,
+      "draws": 7
+    },
+    "win_rate": 2.6,
+    "team_name": "第七组",
+    "distinct_opponents": 46,
+    "provisional": false
+  },
+  {
+    "rank": 286,
+    "player": {
+      "id": 42,
+      "name": "霹雳战机",
+      "version": "1.0",
+      "elo_score": 1070.38,
+      "total_matches": 78,
+      "wins": 0,
+      "losses": 69,
+      "draws": 9
+    },
+    "win_rate": 0.0,
+    "team_name": "第二组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 287,
+    "player": {
+      "id": 129,
+      "name": "v8-Player",
+      "version": "1.0",
+      "elo_score": 976.43,
+      "total_matches": 78,
+      "wins": 0,
+      "losses": 78,
+      "draws": 0
+    },
+    "win_rate": 0.0,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 288,
+    "player": {
+      "id": 197,
+      "name": "v20-Player",
+      "version": "1.0",
+      "elo_score": 973.6,
+      "total_matches": 78,
+      "wins": 0,
+      "losses": 78,
+      "draws": 0
+    },
+    "win_rate": 0.0,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  },
+  {
+    "rank": 289,
+    "player": {
+      "id": 214,
+      "name": "v24-Player",
+      "version": "1.0",
+      "elo_score": 967.53,
+      "total_matches": 78,
+      "wins": 0,
+      "losses": 78,
+      "draws": 0
+    },
+    "win_rate": 0.0,
+    "team_name": "第四组",
+    "distinct_opponents": 39,
+    "provisional": false
+  }
+]

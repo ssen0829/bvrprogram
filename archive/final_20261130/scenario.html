@@ -1,0 +1,79 @@
+# 场景与动作语义说明
+
+本版只跑**真实 AFSIM mission**（内置 sim 推演已移除）。业务层（账号、提交、ELO、排行榜、对战记录）
+不感知场景，换场景只动下面三处。
+
+---
+
+## 1. 三个替换点
+
+| # | 位置 | 换什么 | 影响面 |
+|---|------|--------|--------|
+| 1 | `backend/app/config.py` + `bvr_elo.env` → `AFSIM_IP` / `AFSIM_BASE_PORT` / `AFSIM_MISSION_FILE` | mission 实例地址与场景文件 | 全局，改环境变量即可 |
+| 2 | `backend/app/core/local_runner.py` → `_run_afsim_match()` | mission 起停、socket 对接、动作下发与记分板回收（**当前为占位实现**） | 只影响对局执行 |
+| 3 | `bvr_env/re2v2/scenarios/air_to_air/*.txt` | mission 场景文件 | 只影响 mission 侧 |
+
+选手侧唯一耦合是观测取值（`bt_demo/player.py` 的 `_self()` / `_targets()`），树结构不动。
+
+### 随机种子
+
+`bvr_env/re2v2/scenarios/air_to_air/*.txt` 中**不再写死** `random_seed 13579`；场景里的
+`WsfSimulation.RandomSeed()` 仍会读取 AFSIM 自身每次运行生成的种子。
+`backend/app/core/local_runner.py` 与 `/api/docs/scenarios-zip` 都优先使用仓库内这份场景目录，
+因此运行与发给参赛者的包一致；独立部署（无仓库场景目录）时才回退到 wheel 内的副本。
+
+平台侧 `Match.seed` 仍按每局生成、落库并出现在 API 响应里，但**仅用于追溯**：
+`bvr_env/re2v2/re2v2_v1.py` 的 `reset(seed=...)` 被忽略，gRPC reset 也不下发 seed，
+所以该值不保证对局可复现。若确需固定种子做实验，请在自己的场景副本里显式设置 `random_seed`。
+
+---
+
+## 2. 观测（来自 re2v2）
+
+`local_runner._wrap_raw_obs()` 把 mission 原始数据包成 Player 契约：
+
+```python
+{
+  "red_1": {"obs": <原始数据>, "agent_flag": "red", "agent_done": False},
+  "red_2": {...},
+}
+```
+
+选手代码从 `obs["self"]` / `obs["targets"]` 取值（字段见 `docs/player_guide.md` 第 3 节）。
+换场景时**加字段可以，别改字段名**——老代码不会因为多一个 key 崩掉，但改名一定会。
+
+---
+
+## 3. 动作语义（re2v2 动作接口 2.0.0）
+
+每架飞机的动作字典接受 `maneuver`（0–9）、`direction`（0–2）、`target_select`（0–10）和 `launch_select`（0–1）。`maneuver` 的编号是 Python 侧 `ManeuverType` 的枚举值，AFSIM 执行展开后的高度、航向、马赫数和过载上限指令；不是旧版 AFSIM 机动枚举。
+
+| ID | 机动 | 简述 |
+|---|---|---|
+| 0 | `DIRECT_APPROACH` | 直接接近目标 |
+| 1 | `FAST_APPROACH` | 高速接近目标 |
+| 2 | `OFFSET_APPROACH` | 偏置 30° 接近 |
+| 3 | `CRANK_SUPPORT` | 偏置 45° 支持 |
+| 4 | `BEAM_DEFEND` | 相对威胁转 90° |
+| 5 | `EXTEND` | 背离威胁延伸 |
+| 6 | `DESCEND_ACCELERATE` | 保持进入航向下降加速 |
+| 7 | `CLIMB_POSITION` | 保持进入航向爬升 |
+| 8 | `REJOIN` | 向队友编队位置归位 |
+| 9 | `ZONE_RESET` | 区域内重置、盘旋 |
+
+`direction`：0 为 AUTO，1 为 LEFT，2 为 RIGHT。机动 6、7 固定进入航向，忽略方向。`target_select` 是当前可见目标列表的 **0 基索引**；同一目标用于机动参考和发射，不是“0 自动选最近、1 选第一个”。`launch_select` 只有 0（NONE）和 1（AUTO，本机自主发射，延迟 3 帧）；旧版协同攻击类型 2 已移除。
+
+完整参数和目标丢失时的处理以主办方实际部署的 `bvr_env` 版本为准。换 mission 时须核对 Python 规划器与 AFSIM 执行脚本是否成套，旧八动作 Player 不能沿用旧编号。
+
+---
+
+## 4. 换场景自检清单
+
+- [ ] `GET /api/health` 返回 `match_backend: afsim`
+- [ ] `docker load` 的镜像 tag 与 `docker run` 使用的一致，mission 监听 `19920`
+- [ ] 安装 `demos/bvr_env-*.whl` + `gymnasium`，`AFSIM_IP` / `AFSIM_BASE_PORT` 可达
+- [ ] 上传 `bt_demo` 五步校验通过（试跑一步已改为本地假观测，不依赖 mission）
+- [ ] 跑一次 4 场评估，`error_message` 为空且胜负不是全在同一方（说明决策真的起作用）
+- [ ] ELO 变化量级合理（K=32，单场约 ±8~±24）
+- [ ] 排行榜的 `builtin_*` 仍被排除
+- [ ] `docs/player_guide.md` 的动作语义表与新场景一致

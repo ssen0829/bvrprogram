@@ -1,3 +1,4 @@
-# Frozen release sources must retain archive bytes on every platform.
+# Preserve evidence and frozen source bytes for checksum verification.
+archive/** -text
 releases/** -text
-handoff/presentation_materials/evidence/*.zip -text
+handoff/presentation_materials/evidence/** -text

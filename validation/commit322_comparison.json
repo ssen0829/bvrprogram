@@ -1,0 +1,4478 @@
+{
+  "repeat_comparison": {
+    "before": {
+      "counts": {
+        "win": 2,
+        "draw": 6,
+        "loss": 0,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 4
+        },
+        "blue": {
+          "win": 2,
+          "draw": 2
+        }
+      },
+      "two_zero": 0
+    },
+    "after": {
+      "counts": {
+        "win": 4,
+        "draw": 4,
+        "loss": 0,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 2,
+          "win": 2
+        },
+        "blue": {
+          "win": 2,
+          "draw": 2
+        }
+      },
+      "two_zero": 0
+    },
+    "transitions": {
+      "unchanged": 6,
+      "improved": 2
+    },
+    "pairs": [
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 31.69,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021854_commit322_baseline_repeat\\000_offset66proxy_red\\replays\\2v2_replay_20261130_021902.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 30.83,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021905_commit322_delayed_repeat\\000_offset66proxy_red\\replays\\2v2_replay_20261130_021912.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021854_commit322_baseline_repeat\\000_offset66proxy_red\\result.json",
+        "after_result": "experiments\\20261130_021905_commit322_delayed_repeat\\000_offset66proxy_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\000_offset66proxy_red\\red.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 17.0,
+              "from_aspect": 29.101596253038565,
+              "to_aspect": 110.18121495704074
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\000_offset66proxy_red\\red.jsonl",
+            "line": 327,
+            "time": 327.0,
+            "event": {
+              "t": 327.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 17.0,
+              "from_aspect": 37.98449223361126,
+              "to_aspect": 118.65694523344303
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\000_offset66proxy_red\\red.jsonl",
+            "line": 155,
+            "time": 155.0,
+            "event": {
+              "t": 155.0,
+              "event": "reply_profile",
+              "target": "blue_2",
+              "range_m": 62959.7608797801,
+              "missile": "blue_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\000_offset66proxy_red\\red.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 17.0,
+              "from_aspect": 29.101596253038565,
+              "to_aspect": 110.18121495704074
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\000_offset66proxy_red\\red.jsonl",
+            "line": 273,
+            "time": 273.0,
+            "event": {
+              "t": 273.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 63710.35451409045,
+              "missile": "blue_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\000_offset66proxy_red\\red.jsonl",
+            "line": 324,
+            "time": 324.0,
+            "event": {
+              "t": 324.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 16.0,
+              "from_aspect": 53.074085683473356,
+              "to_aspect": 114.263224550926
+            }
+          }
+        ],
+        "trajectory_pair": [
+          "0060084bed702915e5b87fe7f0172ebdff000f9b16c53ecc192570be80230e05",
+          "3e58c21dd6fd152a24bdb35eaab227e450e2b1a9f24ee5d5aab5e2f2ddd922e7"
+        ]
+      },
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 29.45,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021854_commit322_baseline_repeat\\001_offset66proxy_blue\\replays\\2v2_replay_20261130_021934.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 29.2,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021905_commit322_delayed_repeat\\001_offset66proxy_blue\\replays\\2v2_replay_20261130_021943.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021854_commit322_baseline_repeat\\001_offset66proxy_blue\\result.json",
+        "after_result": "experiments\\20261130_021905_commit322_delayed_repeat\\001_offset66proxy_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\001_offset66proxy_blue\\blue.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 17.0,
+              "from_aspect": 28.964955013568556,
+              "to_aspect": 110.39759436375036
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\001_offset66proxy_blue\\blue.jsonl",
+            "line": 325,
+            "time": 325.0,
+            "event": {
+              "t": 325.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 16.0,
+              "from_aspect": 52.988283885412784,
+              "to_aspect": 114.24386857248805
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\001_offset66proxy_blue\\blue.jsonl",
+            "line": 155,
+            "time": 155.0,
+            "event": {
+              "t": 155.0,
+              "event": "reply_profile",
+              "target": "red_2",
+              "range_m": 62985.90946162321,
+              "missile": "red_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\001_offset66proxy_blue\\blue.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 17.0,
+              "from_aspect": 28.964955013568556,
+              "to_aspect": 110.39759436375036
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\001_offset66proxy_blue\\blue.jsonl",
+            "line": 274,
+            "time": 274.0,
+            "event": {
+              "t": 274.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 63509.02002376704,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\001_offset66proxy_blue\\blue.jsonl",
+            "line": 325,
+            "time": 325.0,
+            "event": {
+              "t": 325.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 16.0,
+              "from_aspect": 52.988283885412784,
+              "to_aspect": 114.24386857248805
+            }
+          }
+        ],
+        "trajectory_pair": [
+          "ce29d904b43b177a70e03ccbddf5d0ff6dcf6f4326c6ce2fc66ee052fd6a5a55",
+          "ce29d904b43b177a70e03ccbddf5d0ff6dcf6f4326c6ce2fc66ee052fd6a5a55"
+        ]
+      },
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "red",
+        "repeat": 1,
+        "before": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 1,
+          "outcome": "draw",
+          "wall_seconds": 32.67,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021854_commit322_baseline_repeat\\002_offset66proxy_red\\replays\\2v2_replay_20261130_022003.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 1,
+          "outcome": "draw",
+          "wall_seconds": 30.75,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021905_commit322_delayed_repeat\\002_offset66proxy_red\\replays\\2v2_replay_20261130_022011.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021854_commit322_baseline_repeat\\002_offset66proxy_red\\result.json",
+        "after_result": "experiments\\20261130_021905_commit322_delayed_repeat\\002_offset66proxy_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\002_offset66proxy_red\\red.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 17.0,
+              "from_aspect": 29.101596253038565,
+              "to_aspect": 110.18121495704074
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\002_offset66proxy_red\\red.jsonl",
+            "line": 327,
+            "time": 327.0,
+            "event": {
+              "t": 327.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 17.0,
+              "from_aspect": 37.98449223361126,
+              "to_aspect": 118.65694523344303
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\002_offset66proxy_red\\red.jsonl",
+            "line": 155,
+            "time": 155.0,
+            "event": {
+              "t": 155.0,
+              "event": "reply_profile",
+              "target": "blue_2",
+              "range_m": 62959.7608797801,
+              "missile": "blue_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\002_offset66proxy_red\\red.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 17.0,
+              "from_aspect": 29.101596253038565,
+              "to_aspect": 110.18121495704074
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\002_offset66proxy_red\\red.jsonl",
+            "line": 273,
+            "time": 273.0,
+            "event": {
+              "t": 273.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 63710.35451409045,
+              "missile": "blue_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\002_offset66proxy_red\\red.jsonl",
+            "line": 324,
+            "time": 324.0,
+            "event": {
+              "t": 324.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 16.0,
+              "from_aspect": 53.074085683473356,
+              "to_aspect": 114.263224550926
+            }
+          }
+        ],
+        "trajectory_pair": [
+          "0060084bed702915e5b87fe7f0172ebdff000f9b16c53ecc192570be80230e05",
+          "3e58c21dd6fd152a24bdb35eaab227e450e2b1a9f24ee5d5aab5e2f2ddd922e7"
+        ]
+      },
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "blue",
+        "repeat": 1,
+        "before": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 1,
+          "outcome": "win",
+          "wall_seconds": 26.02,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021854_commit322_baseline_repeat\\003_offset66proxy_blue\\replays\\2v2_replay_20261130_022035.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 1,
+          "outcome": "win",
+          "wall_seconds": 25.28,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021905_commit322_delayed_repeat\\003_offset66proxy_blue\\replays\\2v2_replay_20261130_022041.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021854_commit322_baseline_repeat\\003_offset66proxy_blue\\result.json",
+        "after_result": "experiments\\20261130_021905_commit322_delayed_repeat\\003_offset66proxy_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\003_offset66proxy_blue\\blue.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 17.0,
+              "from_aspect": 28.964955013568556,
+              "to_aspect": 110.39759436375036
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\003_offset66proxy_blue\\blue.jsonl",
+            "line": 325,
+            "time": 325.0,
+            "event": {
+              "t": 325.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 16.0,
+              "from_aspect": 52.988283885412784,
+              "to_aspect": 114.24386857248805
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\003_offset66proxy_blue\\blue.jsonl",
+            "line": 155,
+            "time": 155.0,
+            "event": {
+              "t": 155.0,
+              "event": "reply_profile",
+              "target": "red_2",
+              "range_m": 62985.90946162321,
+              "missile": "red_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\003_offset66proxy_blue\\blue.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 17.0,
+              "from_aspect": 28.964955013568556,
+              "to_aspect": 110.39759436375036
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\003_offset66proxy_blue\\blue.jsonl",
+            "line": 274,
+            "time": 274.0,
+            "event": {
+              "t": 274.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 63509.02002376704,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\003_offset66proxy_blue\\blue.jsonl",
+            "line": 325,
+            "time": 325.0,
+            "event": {
+              "t": 325.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 16.0,
+              "from_aspect": 52.988283885412784,
+              "to_aspect": 114.24386857248805
+            }
+          }
+        ],
+        "trajectory_pair": [
+          "ce29d904b43b177a70e03ccbddf5d0ff6dcf6f4326c6ce2fc66ee052fd6a5a55",
+          "ce29d904b43b177a70e03ccbddf5d0ff6dcf6f4326c6ce2fc66ee052fd6a5a55"
+        ]
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 27.5,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021854_commit322_baseline_repeat\\004_long67support55_red\\replays\\2v2_replay_20261130_022101.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 26.89,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021905_commit322_delayed_repeat\\004_long67support55_red\\replays\\2v2_replay_20261130_022106.acmi",
+          "result": "red_win"
+        },
+        "change": "improved",
+        "before_result": "experiments\\20261130_021854_commit322_baseline_repeat\\004_long67support55_red\\result.json",
+        "after_result": "experiments\\20261130_021905_commit322_delayed_repeat\\004_long67support55_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\004_long67support55_red\\red.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 16.0,
+              "from_aspect": 30.161865336117103,
+              "to_aspect": 114.95796533673666
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\004_long67support55_red\\red.jsonl",
+            "line": 326,
+            "time": 326.0,
+            "event": {
+              "t": 326.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 13.0,
+              "from_aspect": 54.71595568117709,
+              "to_aspect": 112.56736690534422
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\004_long67support55_red\\red.jsonl",
+            "line": 147,
+            "time": 147.0,
+            "event": {
+              "t": 147.0,
+              "event": "reply_profile",
+              "target": "blue_2",
+              "range_m": 65274.42149928587,
+              "missile": "blue_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\004_long67support55_red\\red.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 16.0,
+              "from_aspect": 30.161865336117103,
+              "to_aspect": 114.95796533673666
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\004_long67support55_red\\red.jsonl",
+            "line": 264,
+            "time": 264.0,
+            "event": {
+              "t": 264.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 65760.52179374668,
+              "missile": "blue_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\004_long67support55_red\\red.jsonl",
+            "line": 313,
+            "time": 313.0,
+            "event": {
+              "t": 313.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 13.0,
+              "from_aspect": 55.220474998885436,
+              "to_aspect": 112.44864408668087
+            }
+          }
+        ],
+        "trajectory_pair": [
+          "a74cd94b2af7a9ba2605c7e04d03d06d1a38a02669b342acf73f5ed3ff565cf6",
+          "40bb1eacef71107e33a6889e0e2406034a83b8f6a24a34887b46b6dfda2e2856"
+        ]
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 25.61,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021854_commit322_baseline_repeat\\005_long67support55_blue\\replays\\2v2_replay_20261130_022128.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 26.94,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021905_commit322_delayed_repeat\\005_long67support55_blue\\replays\\2v2_replay_20261130_022134.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021854_commit322_baseline_repeat\\005_long67support55_blue\\result.json",
+        "after_result": "experiments\\20261130_021905_commit322_delayed_repeat\\005_long67support55_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\005_long67support55_blue\\blue.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 16.0,
+              "from_aspect": 29.959055654514486,
+              "to_aspect": 114.79761213301036
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\005_long67support55_blue\\blue.jsonl",
+            "line": 313,
+            "time": 313.0,
+            "event": {
+              "t": 313.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 13.0,
+              "from_aspect": 55.46224611770171,
+              "to_aspect": 113.38866821575834
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\005_long67support55_blue\\blue.jsonl",
+            "line": 147,
+            "time": 147.0,
+            "event": {
+              "t": 147.0,
+              "event": "reply_profile",
+              "target": "red_2",
+              "range_m": 65274.42149928587,
+              "missile": "red_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\005_long67support55_blue\\blue.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 16.0,
+              "from_aspect": 29.959055654514486,
+              "to_aspect": 114.79761213301036
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\005_long67support55_blue\\blue.jsonl",
+            "line": 265,
+            "time": 265.0,
+            "event": {
+              "t": 265.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 65690.4048470482,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\005_long67support55_blue\\blue.jsonl",
+            "line": 313,
+            "time": 313.0,
+            "event": {
+              "t": 313.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 13.0,
+              "from_aspect": 55.46224611770171,
+              "to_aspect": 113.38866821575834
+            }
+          }
+        ],
+        "trajectory_pair": [
+          "995a544a676ad727d25cc6c92cb85a404ca299b424112ad2afeac47212bbc521",
+          "995a544a676ad727d25cc6c92cb85a404ca299b424112ad2afeac47212bbc521"
+        ]
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "red",
+        "repeat": 1,
+        "before": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 1,
+          "outcome": "draw",
+          "wall_seconds": 24.52,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021854_commit322_baseline_repeat\\006_long67support55_red\\replays\\2v2_replay_20261130_022153.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 1,
+          "outcome": "win",
+          "wall_seconds": 24.22,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021905_commit322_delayed_repeat\\006_long67support55_red\\replays\\2v2_replay_20261130_022200.acmi",
+          "result": "red_win"
+        },
+        "change": "improved",
+        "before_result": "experiments\\20261130_021854_commit322_baseline_repeat\\006_long67support55_red\\result.json",
+        "after_result": "experiments\\20261130_021905_commit322_delayed_repeat\\006_long67support55_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\006_long67support55_red\\red.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 16.0,
+              "from_aspect": 30.161865336117103,
+              "to_aspect": 114.95796533673666
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\006_long67support55_red\\red.jsonl",
+            "line": 326,
+            "time": 326.0,
+            "event": {
+              "t": 326.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 13.0,
+              "from_aspect": 54.71595568117709,
+              "to_aspect": 112.56736690534422
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\006_long67support55_red\\red.jsonl",
+            "line": 147,
+            "time": 147.0,
+            "event": {
+              "t": 147.0,
+              "event": "reply_profile",
+              "target": "blue_2",
+              "range_m": 65274.42149928587,
+              "missile": "blue_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\006_long67support55_red\\red.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 16.0,
+              "from_aspect": 30.161865336117103,
+              "to_aspect": 114.95796533673666
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\006_long67support55_red\\red.jsonl",
+            "line": 264,
+            "time": 264.0,
+            "event": {
+              "t": 264.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 65760.52179374668,
+              "missile": "blue_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\006_long67support55_red\\red.jsonl",
+            "line": 313,
+            "time": 313.0,
+            "event": {
+              "t": 313.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 13.0,
+              "from_aspect": 55.220474998885436,
+              "to_aspect": 112.44864408668087
+            }
+          }
+        ],
+        "trajectory_pair": [
+          "a74cd94b2af7a9ba2605c7e04d03d06d1a38a02669b342acf73f5ed3ff565cf6",
+          "40bb1eacef71107e33a6889e0e2406034a83b8f6a24a34887b46b6dfda2e2856"
+        ]
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "blue",
+        "repeat": 1,
+        "before": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 1,
+          "outcome": "draw",
+          "wall_seconds": 23.81,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021854_commit322_baseline_repeat\\007_long67support55_blue\\replays\\2v2_replay_20261130_022218.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 1,
+          "outcome": "draw",
+          "wall_seconds": 22.56,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021905_commit322_delayed_repeat\\007_long67support55_blue\\replays\\2v2_replay_20261130_022225.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021854_commit322_baseline_repeat\\007_long67support55_blue\\result.json",
+        "after_result": "experiments\\20261130_021905_commit322_delayed_repeat\\007_long67support55_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\007_long67support55_blue\\blue.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 16.0,
+              "from_aspect": 29.959055654514486,
+              "to_aspect": 114.79761213301036
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021854_commit322_baseline_repeat\\007_long67support55_blue\\blue.jsonl",
+            "line": 313,
+            "time": 313.0,
+            "event": {
+              "t": 313.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 13.0,
+              "from_aspect": 55.46224611770171,
+              "to_aspect": 113.38866821575834
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\007_long67support55_blue\\blue.jsonl",
+            "line": 147,
+            "time": 147.0,
+            "event": {
+              "t": 147.0,
+              "event": "reply_profile",
+              "target": "red_2",
+              "range_m": 65274.42149928587,
+              "missile": "red_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\007_long67support55_blue\\blue.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 16.0,
+              "from_aspect": 29.959055654514486,
+              "to_aspect": 114.79761213301036
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\007_long67support55_blue\\blue.jsonl",
+            "line": 265,
+            "time": 265.0,
+            "event": {
+              "t": 265.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 65690.4048470482,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021905_commit322_delayed_repeat\\007_long67support55_blue\\blue.jsonl",
+            "line": 313,
+            "time": 313.0,
+            "event": {
+              "t": 313.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 13.0,
+              "from_aspect": 55.46224611770171,
+              "to_aspect": 113.38866821575834
+            }
+          }
+        ],
+        "trajectory_pair": [
+          "995a544a676ad727d25cc6c92cb85a404ca299b424112ad2afeac47212bbc521",
+          "995a544a676ad727d25cc6c92cb85a404ca299b424112ad2afeac47212bbc521"
+        ]
+      }
+    ]
+  },
+  "effective_trajectory_pairs": 39,
+  "duplicate_trajectory_groups": [
+    [
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "red",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "red",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "red",
+        "repeat": 1
+      }
+    ],
+    [
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "blue",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "blue",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "blue",
+        "repeat": 1
+      }
+    ],
+    [
+      {
+        "opponent": "releases/SkateGuard_v3_9_1/player.py",
+        "side": "red",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/cr83/high83/player.py",
+        "side": "red",
+        "repeat": 0
+      }
+    ],
+    [
+      {
+        "opponent": "releases/SkateGuard_v3_9_1/player.py",
+        "side": "blue",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/cr83/high83/player.py",
+        "side": "blue",
+        "repeat": 0
+      }
+    ],
+    [
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "red",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "red",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "red",
+        "repeat": 1
+      }
+    ],
+    [
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "blue",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "blue",
+        "repeat": 0
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "blue",
+        "repeat": 1
+      }
+    ],
+    [
+      {
+        "opponent": "releases/SkateGuard_v3_18_0/player.py",
+        "side": "red",
+        "repeat": 0
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_18_0/player.py",
+        "side": "blue",
+        "repeat": 0
+      }
+    ]
+  ],
+  "parent": "3.19 / CR8.1_REVENGE /245",
+  "candidate": "experiments/commit322/delayed",
+  "comparison": {
+    "before": {
+      "counts": {
+        "win": 15,
+        "draw": 23,
+        "loss": 4,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 10,
+          "win": 8,
+          "loss": 3
+        },
+        "blue": {
+          "win": 7,
+          "draw": 13,
+          "loss": 1
+        }
+      },
+      "two_zero": 6
+    },
+    "after": {
+      "counts": {
+        "win": 16,
+        "draw": 22,
+        "loss": 4,
+        "error": 0
+      },
+      "side_counts": {
+        "red": {
+          "draw": 9,
+          "win": 9,
+          "loss": 3
+        },
+        "blue": {
+          "win": 7,
+          "draw": 13,
+          "loss": 1
+        }
+      },
+      "two_zero": 6
+    },
+    "transitions": {
+      "unchanged": 41,
+      "improved": 1
+    },
+    "pairs": [
+      {
+        "opponent": "experiments/cr87review/hold48proxy87/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr87review/hold48proxy87/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 28.19,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 486,
+          "sim_time": 487.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014025_reply321_baseline_screen\\000_hold48proxy87_red\\replays\\2v2_replay_20261130_014039.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/cr87review/hold48proxy87/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.92,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021348_commit322_delayed_screen\\000_hold48proxy87_red\\replays\\2v2_replay_20261130_021354.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014025_reply321_baseline_screen\\000_hold48proxy87_red\\result.json",
+        "after_result": "experiments\\20261130_021348_commit322_delayed_screen\\000_hold48proxy87_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014025_reply321_baseline_screen\\000_hold48proxy87_red\\red.jsonl",
+            "line": 178,
+            "time": 178.0,
+            "event": {
+              "t": 178.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.38498578802455086,
+              "to_aspect": 119.19102440347513
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\000_hold48proxy87_red\\red.jsonl",
+            "line": 178,
+            "time": 178.0,
+            "event": {
+              "t": 178.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.38498578802455086,
+              "to_aspect": 119.19102440347513
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\000_hold48proxy87_red\\red.jsonl",
+            "line": 201,
+            "time": 201.0,
+            "event": {
+              "t": 201.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 47236.18619363345,
+              "missile": "blue_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\000_hold48proxy87_red\\red.jsonl",
+            "line": 291,
+            "time": 291.0,
+            "event": {
+              "t": 291.0,
+              "event": "reply_profile",
+              "target": "blue_2",
+              "range_m": 46830.08079102678,
+              "missile": "blue_2_fox3_1"
+            }
+          }
+        ],
+        "first_action_difference": {
+          "time": 356.0,
+          "baseline_line": 356,
+          "candidate_line": 356,
+          "baseline_path": "experiments\\20261130_014025_reply321_baseline_screen\\000_hold48proxy87_red\\red.jsonl",
+          "candidate_path": "experiments\\20261130_021348_commit322_delayed_screen\\000_hold48proxy87_red\\red.jsonl",
+          "before": {
+            "red_1": {
+              "maneuver": 5,
+              "direction": 0,
+              "target_select": 10,
+              "launch_select": 0
+            },
+            "red_2": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 0
+            }
+          },
+          "after": {
+            "red_1": {
+              "maneuver": 5,
+              "direction": 0,
+              "target_select": 10,
+              "launch_select": 0
+            },
+            "red_2": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 1
+            }
+          },
+          "before_gates": {
+            "red_1": {
+              "time": 356.0,
+              "target": "blue_2",
+              "allowed": false,
+              "reason": "defending against incoming missile",
+              "defending": true,
+              "range_m": 61352.18095156794
+            },
+            "red_2": {
+              "time": 356.0,
+              "target": "blue_1",
+              "allowed": false,
+              "reason": "focus: close to aspect envelope",
+              "defending": false,
+              "range_m": 53513.26563867127
+            }
+          },
+          "after_gates": {
+            "red_1": {
+              "time": 356.0,
+              "target": "blue_2",
+              "allowed": false,
+              "reason": "defending against incoming missile",
+              "defending": true,
+              "range_m": 61352.18095156794
+            },
+            "red_2": {
+              "time": 356.0,
+              "target": "blue_1",
+              "allowed": true,
+              "reason": "focus: current radar firing opportunity",
+              "defending": false,
+              "range_m": 53513.26563867127
+            }
+          }
+        },
+        "trajectory_pair": [
+          "4601080b7eea9c2fb5245d919076ff59593aa57496e11e8ac8df7a7d0937c5d6",
+          "24cf95d4817b39b45c646b0a345a8073e517d4cbaba4c902067418e558b106e2"
+        ]
+      },
+      {
+        "opponent": "experiments/cr87review/hold48proxy87/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr87review/hold48proxy87/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 19.59,
+          "red_remaining": 0,
+          "blue_remaining": 1,
+          "steps": 504,
+          "sim_time": 505.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014025_reply321_baseline_screen\\001_hold48proxy87_blue\\replays\\2v2_replay_20261130_014059.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "experiments/cr87review/hold48proxy87/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 19.0,
+          "red_remaining": 0,
+          "blue_remaining": 1,
+          "steps": 504,
+          "sim_time": 505.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021348_commit322_delayed_screen\\001_hold48proxy87_blue\\replays\\2v2_replay_20261130_021416.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014025_reply321_baseline_screen\\001_hold48proxy87_blue\\result.json",
+        "after_result": "experiments\\20261130_021348_commit322_delayed_screen\\001_hold48proxy87_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014025_reply321_baseline_screen\\001_hold48proxy87_blue\\blue.jsonl",
+            "line": 178,
+            "time": 178.0,
+            "event": {
+              "t": 178.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.3815071226797784,
+              "to_aspect": 118.29087971489872
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\001_hold48proxy87_blue\\blue.jsonl",
+            "line": 178,
+            "time": 178.0,
+            "event": {
+              "t": 178.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.3815071226797784,
+              "to_aspect": 118.29087971489872
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\001_hold48proxy87_blue\\blue.jsonl",
+            "line": 202,
+            "time": 202.0,
+            "event": {
+              "t": 202.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 46902.74790319371,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\001_hold48proxy87_blue\\blue.jsonl",
+            "line": 290,
+            "time": 290.0,
+            "event": {
+              "t": 290.0,
+              "event": "reply_profile",
+              "target": "red_2",
+              "range_m": 47075.65510899827,
+              "missile": "red_2_fox3_1"
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "612cf731542d632e3a612e093a584999ea5e968d6a75b31bade6abdc5bf554f9",
+          "612cf731542d632e3a612e093a584999ea5e968d6a75b31bade6abdc5bf554f9"
+        ]
+      },
+      {
+        "opponent": "benchmarks/cr77_guardian/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 25.84,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014025_reply321_baseline_screen\\002_cr77_guardian_red\\replays\\2v2_replay_20261130_014119.acmi",
+          "result": "red_win"
+        },
+        "after": {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 23.31,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021348_commit322_delayed_screen\\002_cr77_guardian_red\\replays\\2v2_replay_20261130_021434.acmi",
+          "result": "red_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014025_reply321_baseline_screen\\002_cr77_guardian_red\\result.json",
+        "after_result": "experiments\\20261130_021348_commit322_delayed_screen\\002_cr77_guardian_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014025_reply321_baseline_screen\\002_cr77_guardian_red\\red.jsonl",
+            "line": 242,
+            "time": 242.0,
+            "event": {
+              "t": 242.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 17.0,
+              "from_aspect": 19.44778795607772,
+              "to_aspect": 112.19300092902898
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\002_cr77_guardian_red\\red.jsonl",
+            "line": 177,
+            "time": 177.0,
+            "event": {
+              "t": 177.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 64947.45487889131,
+              "missile": "blue_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\002_cr77_guardian_red\\red.jsonl",
+            "line": 242,
+            "time": 242.0,
+            "event": {
+              "t": 242.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 17.0,
+              "from_aspect": 19.44778795607772,
+              "to_aspect": 112.19300092902898
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "ed065437f5b63faef30bbc240c6d43c6fce2f0eb253087106c6404f7952648de",
+          "ed065437f5b63faef30bbc240c6d43c6fce2f0eb253087106c6404f7952648de"
+        ]
+      },
+      {
+        "opponent": "benchmarks/cr77_guardian/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 20.56,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 506,
+          "sim_time": 507.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014025_reply321_baseline_screen\\003_cr77_guardian_blue\\replays\\2v2_replay_20261130_014145.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "benchmarks/cr77_guardian/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 18.42,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 506,
+          "sim_time": 507.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021348_commit322_delayed_screen\\003_cr77_guardian_blue\\replays\\2v2_replay_20261130_021457.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014025_reply321_baseline_screen\\003_cr77_guardian_blue\\result.json",
+        "after_result": "experiments\\20261130_021348_commit322_delayed_screen\\003_cr77_guardian_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014025_reply321_baseline_screen\\003_cr77_guardian_blue\\blue.jsonl",
+            "line": 243,
+            "time": 243.0,
+            "event": {
+              "t": 243.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 17.0,
+              "from_aspect": 19.410694659604474,
+              "to_aspect": 112.12894617348229
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014025_reply321_baseline_screen\\003_cr77_guardian_blue\\blue.jsonl",
+            "line": 367,
+            "time": 367.0,
+            "event": {
+              "t": 367.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_2",
+              "elapsed": 18.0,
+              "from_aspect": 18.96011289678964,
+              "to_aspect": 113.10152525322098
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\003_cr77_guardian_blue\\blue.jsonl",
+            "line": 178,
+            "time": 178.0,
+            "event": {
+              "t": 178.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 64904.18783302264,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\003_cr77_guardian_blue\\blue.jsonl",
+            "line": 243,
+            "time": 243.0,
+            "event": {
+              "t": 243.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 17.0,
+              "from_aspect": 19.410694659604474,
+              "to_aspect": 112.12894617348229
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\003_cr77_guardian_blue\\blue.jsonl",
+            "line": 367,
+            "time": 367.0,
+            "event": {
+              "t": 367.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_2",
+              "elapsed": 18.0,
+              "from_aspect": 18.96011289678964,
+              "to_aspect": 113.10152525322098
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "2ff01f1af893840104f779cdce56a96e1f0463214f95ca265c63e5eaef1a7b1e",
+          "2ff01f1af893840104f779cdce56a96e1f0463214f95ca265c63e5eaef1a7b1e"
+        ]
+      },
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 26.78,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014025_reply321_baseline_screen\\004_offset66proxy_red\\replays\\2v2_replay_20261130_014206.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 25.98,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021348_commit322_delayed_screen\\004_offset66proxy_red\\replays\\2v2_replay_20261130_021517.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014025_reply321_baseline_screen\\004_offset66proxy_red\\result.json",
+        "after_result": "experiments\\20261130_021348_commit322_delayed_screen\\004_offset66proxy_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014025_reply321_baseline_screen\\004_offset66proxy_red\\red.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 17.0,
+              "from_aspect": 29.101596253038565,
+              "to_aspect": 110.18121495704074
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014025_reply321_baseline_screen\\004_offset66proxy_red\\red.jsonl",
+            "line": 327,
+            "time": 327.0,
+            "event": {
+              "t": 327.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 17.0,
+              "from_aspect": 37.98449223361126,
+              "to_aspect": 118.65694523344303
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\004_offset66proxy_red\\red.jsonl",
+            "line": 155,
+            "time": 155.0,
+            "event": {
+              "t": 155.0,
+              "event": "reply_profile",
+              "target": "blue_2",
+              "range_m": 62959.7608797801,
+              "missile": "blue_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\004_offset66proxy_red\\red.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 17.0,
+              "from_aspect": 29.101596253038565,
+              "to_aspect": 110.18121495704074
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\004_offset66proxy_red\\red.jsonl",
+            "line": 273,
+            "time": 273.0,
+            "event": {
+              "t": 273.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 63710.35451409045,
+              "missile": "blue_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\004_offset66proxy_red\\red.jsonl",
+            "line": 324,
+            "time": 324.0,
+            "event": {
+              "t": 324.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 16.0,
+              "from_aspect": 53.074085683473356,
+              "to_aspect": 114.263224550926
+            }
+          }
+        ],
+        "first_action_difference": {
+          "time": 308.0,
+          "baseline_line": 308,
+          "candidate_line": 308,
+          "baseline_path": "experiments\\20261130_014025_reply321_baseline_screen\\004_offset66proxy_red\\red.jsonl",
+          "candidate_path": "experiments\\20261130_021348_commit322_delayed_screen\\004_offset66proxy_red\\red.jsonl",
+          "before": {
+            "red_1": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 0
+            },
+            "red_2": {
+              "maneuver": 5,
+              "direction": 0,
+              "target_select": 10,
+              "launch_select": 0
+            }
+          },
+          "after": {
+            "red_1": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 1
+            },
+            "red_2": {
+              "maneuver": 5,
+              "direction": 0,
+              "target_select": 10,
+              "launch_select": 0
+            }
+          },
+          "before_gates": {
+            "red_1": {
+              "time": 308.0,
+              "target": "blue_1",
+              "allowed": false,
+              "reason": "focus: close to aspect envelope",
+              "defending": false,
+              "range_m": 48627.20979328657
+            },
+            "red_2": {
+              "time": 308.0,
+              "target": "blue_1",
+              "allowed": false,
+              "reason": "defending against incoming missile",
+              "defending": true,
+              "range_m": 55569.265972270485
+            }
+          },
+          "after_gates": {
+            "red_1": {
+              "time": 308.0,
+              "target": "blue_1",
+              "allowed": true,
+              "reason": "focus: current radar firing opportunity",
+              "defending": false,
+              "range_m": 48627.20979328657
+            },
+            "red_2": {
+              "time": 308.0,
+              "target": "blue_1",
+              "allowed": false,
+              "reason": "defending against incoming missile",
+              "defending": true,
+              "range_m": 55569.265972270485
+            }
+          }
+        },
+        "trajectory_pair": [
+          "0060084bed702915e5b87fe7f0172ebdff000f9b16c53ecc192570be80230e05",
+          "3e58c21dd6fd152a24bdb35eaab227e450e2b1a9f24ee5d5aab5e2f2ddd922e7"
+        ]
+      },
+      {
+        "opponent": "experiments/cr83/offset66proxy/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 27.62,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014025_reply321_baseline_screen\\005_offset66proxy_blue\\replays\\2v2_replay_20261130_014233.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "experiments/cr83/offset66proxy/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 24.88,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021348_commit322_delayed_screen\\005_offset66proxy_blue\\replays\\2v2_replay_20261130_021543.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014025_reply321_baseline_screen\\005_offset66proxy_blue\\result.json",
+        "after_result": "experiments\\20261130_021348_commit322_delayed_screen\\005_offset66proxy_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014025_reply321_baseline_screen\\005_offset66proxy_blue\\blue.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 17.0,
+              "from_aspect": 28.964955013568556,
+              "to_aspect": 110.39759436375036
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014025_reply321_baseline_screen\\005_offset66proxy_blue\\blue.jsonl",
+            "line": 325,
+            "time": 325.0,
+            "event": {
+              "t": 325.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 16.0,
+              "from_aspect": 52.988283885412784,
+              "to_aspect": 114.24386857248805
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\005_offset66proxy_blue\\blue.jsonl",
+            "line": 155,
+            "time": 155.0,
+            "event": {
+              "t": 155.0,
+              "event": "reply_profile",
+              "target": "red_2",
+              "range_m": 62985.90946162321,
+              "missile": "red_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\005_offset66proxy_blue\\blue.jsonl",
+            "line": 207,
+            "time": 207.0,
+            "event": {
+              "t": 207.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 17.0,
+              "from_aspect": 28.964955013568556,
+              "to_aspect": 110.39759436375036
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\005_offset66proxy_blue\\blue.jsonl",
+            "line": 274,
+            "time": 274.0,
+            "event": {
+              "t": 274.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 63509.02002376704,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021348_commit322_delayed_screen\\005_offset66proxy_blue\\blue.jsonl",
+            "line": 325,
+            "time": 325.0,
+            "event": {
+              "t": 325.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 16.0,
+              "from_aspect": 52.988283885412784,
+              "to_aspect": 114.24386857248805
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "ce29d904b43b177a70e03ccbddf5d0ff6dcf6f4326c6ce2fc66ee052fd6a5a55",
+          "ce29d904b43b177a70e03ccbddf5d0ff6dcf6f4326c6ce2fc66ee052fd6a5a55"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_9_1/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.27,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014025_reply321_baseline_screen\\006_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261130_014300.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 17.69,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021348_commit322_delayed_screen\\006_SkateGuard_v3_9_1_red\\replays\\2v2_replay_20261130_021608.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014025_reply321_baseline_screen\\006_SkateGuard_v3_9_1_red\\result.json",
+        "after_result": "experiments\\20261130_021348_commit322_delayed_screen\\006_SkateGuard_v3_9_1_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "68db0770cf7b9bc3bf3d2e05128ddd0002afb1bc6e3baed59bd0cec728062ba1",
+          "68db0770cf7b9bc3bf3d2e05128ddd0002afb1bc6e3baed59bd0cec728062ba1"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_9_1/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.5,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014025_reply321_baseline_screen\\007_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261130_014320.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_9_1/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.14,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021348_commit322_delayed_screen\\007_SkateGuard_v3_9_1_blue\\replays\\2v2_replay_20261130_021626.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014025_reply321_baseline_screen\\007_SkateGuard_v3_9_1_blue\\result.json",
+        "after_result": "experiments\\20261130_021348_commit322_delayed_screen\\007_SkateGuard_v3_9_1_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "9a0c6f184aaba80dbe3012b5c013f06dde128adc81ae707a446d993520c1ceb1",
+          "9a0c6f184aaba80dbe3012b5c013f06dde128adc81ae707a446d993520c1ceb1"
+        ]
+      },
+      {
+        "opponent": "grind",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "grind",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 15.56,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 298,
+          "sim_time": 299.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\000_grind_red\\replays\\2v2_replay_20261130_014336.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "grind",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 13.23,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 298,
+          "sim_time": 299.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\000_grind_red\\replays\\2v2_replay_20261130_021412.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\000_grind_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\000_grind_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "7161013ddcc061fa2b884f8eaf3e9352de9f6a828606a21795358af84a25d99d",
+          "7161013ddcc061fa2b884f8eaf3e9352de9f6a828606a21795358af84a25d99d"
+        ]
+      },
+      {
+        "opponent": "grind",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "grind",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 12.25,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 298,
+          "sim_time": 299.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\001_grind_blue\\replays\\2v2_replay_20261130_014350.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "grind",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 14.22,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 298,
+          "sim_time": 299.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\001_grind_blue\\replays\\2v2_replay_20261130_021425.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\001_grind_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\001_grind_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "bac701e4eb238e004bc41a7ab4e7bb334a8f6457e5c6f0a76e810b27ee2bb733",
+          "bac701e4eb238e004bc41a7ab4e7bb334a8f6457e5c6f0a76e810b27ee2bb733"
+        ]
+      },
+      {
+        "opponent": "experiments/cr84/baitproxy84/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 14.95,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 364,
+          "sim_time": 365.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\002_baitproxy84_red\\replays\\2v2_replay_20261130_014404.acmi",
+          "result": "red_win"
+        },
+        "after": {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 15.94,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 364,
+          "sim_time": 365.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\002_baitproxy84_red\\replays\\2v2_replay_20261130_021440.acmi",
+          "result": "red_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\002_baitproxy84_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\002_baitproxy84_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\002_baitproxy84_red\\red.jsonl",
+            "line": 183,
+            "time": 183.0,
+            "event": {
+              "t": 183.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.3829069947911421,
+              "to_aspect": 119.26051359970029
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\002_baitproxy84_red\\red.jsonl",
+            "line": 183,
+            "time": 183.0,
+            "event": {
+              "t": 183.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.3829069947911421,
+              "to_aspect": 119.26051359970029
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "3d4927f4822c0d7193331bddb58c3e9b3f46ca4ebb164d542857789d81e0e30b",
+          "3d4927f4822c0d7193331bddb58c3e9b3f46ca4ebb164d542857789d81e0e30b"
+        ]
+      },
+      {
+        "opponent": "experiments/cr84/baitproxy84/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 17.19,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 469,
+          "sim_time": 470.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\003_baitproxy84_blue\\replays\\2v2_replay_20261130_014419.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/cr84/baitproxy84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 17.47,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 469,
+          "sim_time": 470.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\003_baitproxy84_blue\\replays\\2v2_replay_20261130_021456.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\003_baitproxy84_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\003_baitproxy84_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\003_baitproxy84_blue\\blue.jsonl",
+            "line": 321,
+            "time": 321.0,
+            "event": {
+              "t": 321.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 14.0,
+              "from_aspect": 58.03776828362024,
+              "to_aspect": 117.23584459037357
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\003_baitproxy84_blue\\blue.jsonl",
+            "line": 321,
+            "time": 321.0,
+            "event": {
+              "t": 321.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 14.0,
+              "from_aspect": 58.03776828362024,
+              "to_aspect": 117.23584459037357
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "f74b2f988c9ce9b302c591d3179df41c68ca2bdea0f9fba494b4d14ef7d7547a",
+          "f74b2f988c9ce9b302c591d3179df41c68ca2bdea0f9fba494b4d14ef7d7547a"
+        ]
+      },
+      {
+        "opponent": "benchmarks/cr77_entry54/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 24.58,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\004_cr77_entry54_red\\replays\\2v2_replay_20261130_014435.acmi",
+          "result": "red_win"
+        },
+        "after": {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 23.28,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\004_cr77_entry54_red\\replays\\2v2_replay_20261130_021513.acmi",
+          "result": "red_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\004_cr77_entry54_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\004_cr77_entry54_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\004_cr77_entry54_red\\red.jsonl",
+            "line": 239,
+            "time": 239.0,
+            "event": {
+              "t": 239.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 19.0,
+              "from_aspect": 57.88514552454609,
+              "to_aspect": 110.87342217995149
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\004_cr77_entry54_red\\red.jsonl",
+            "line": 199,
+            "time": 199.0,
+            "event": {
+              "t": 199.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 51548.18930309835,
+              "missile": "blue_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\004_cr77_entry54_red\\red.jsonl",
+            "line": 239,
+            "time": 239.0,
+            "event": {
+              "t": 239.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 19.0,
+              "from_aspect": 57.88514552454609,
+              "to_aspect": 110.87342217995149
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "996a62384225edad877d8a962ef2e6b494c06bdb0cd9e98d0179c4650fb1e2a1",
+          "996a62384225edad877d8a962ef2e6b494c06bdb0cd9e98d0179c4650fb1e2a1"
+        ]
+      },
+      {
+        "opponent": "benchmarks/cr77_entry54/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 22.92,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\005_cr77_entry54_blue\\replays\\2v2_replay_20261130_014500.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "benchmarks/cr77_entry54/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 22.61,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\005_cr77_entry54_blue\\replays\\2v2_replay_20261130_021536.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\005_cr77_entry54_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\005_cr77_entry54_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\005_cr77_entry54_blue\\blue.jsonl",
+            "line": 239,
+            "time": 239.0,
+            "event": {
+              "t": 239.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 19.0,
+              "from_aspect": 57.77880421984665,
+              "to_aspect": 111.23885070044895
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\005_cr77_entry54_blue\\blue.jsonl",
+            "line": 200,
+            "time": 200.0,
+            "event": {
+              "t": 200.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 51514.077915352405,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\005_cr77_entry54_blue\\blue.jsonl",
+            "line": 239,
+            "time": 239.0,
+            "event": {
+              "t": 239.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 19.0,
+              "from_aspect": 57.77880421984665,
+              "to_aspect": 111.23885070044895
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "fb969cc37cd46418415c62d82485efbd601cc2b191e7ffcf5f365ceff165878e",
+          "fb969cc37cd46418415c62d82485efbd601cc2b191e7ffcf5f365ceff165878e"
+        ]
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 24.8,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\006_long67support55_red\\replays\\2v2_replay_20261130_014523.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 25.91,
+          "red_remaining": 2,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\006_long67support55_red\\replays\\2v2_replay_20261130_021559.acmi",
+          "result": "red_win"
+        },
+        "change": "improved",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\006_long67support55_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\006_long67support55_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\006_long67support55_red\\red.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 16.0,
+              "from_aspect": 30.161865336117103,
+              "to_aspect": 114.95796533673666
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\006_long67support55_red\\red.jsonl",
+            "line": 326,
+            "time": 326.0,
+            "event": {
+              "t": 326.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 13.0,
+              "from_aspect": 54.71595568117709,
+              "to_aspect": 112.56736690534422
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\006_long67support55_red\\red.jsonl",
+            "line": 147,
+            "time": 147.0,
+            "event": {
+              "t": 147.0,
+              "event": "reply_profile",
+              "target": "blue_2",
+              "range_m": 65274.42149928587,
+              "missile": "blue_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\006_long67support55_red\\red.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 16.0,
+              "from_aspect": 30.161865336117103,
+              "to_aspect": 114.95796533673666
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\006_long67support55_red\\red.jsonl",
+            "line": 264,
+            "time": 264.0,
+            "event": {
+              "t": 264.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 65760.52179374668,
+              "missile": "blue_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\006_long67support55_red\\red.jsonl",
+            "line": 313,
+            "time": 313.0,
+            "event": {
+              "t": 313.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 13.0,
+              "from_aspect": 55.220474998885436,
+              "to_aspect": 112.44864408668087
+            }
+          }
+        ],
+        "first_action_difference": {
+          "time": 300.0,
+          "baseline_line": 300,
+          "candidate_line": 300,
+          "baseline_path": "experiments\\20261130_014329_reply321_baseline_hold\\006_long67support55_red\\red.jsonl",
+          "candidate_path": "experiments\\20261130_021405_commit322_delayed_extended\\006_long67support55_red\\red.jsonl",
+          "before": {
+            "red_1": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 0
+            },
+            "red_2": {
+              "maneuver": 5,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 0
+            }
+          },
+          "after": {
+            "red_1": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 1
+            },
+            "red_2": {
+              "maneuver": 5,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 0
+            }
+          },
+          "before_gates": {
+            "red_1": {
+              "time": 300.0,
+              "target": "blue_1",
+              "allowed": false,
+              "reason": "focus: close to aspect envelope",
+              "defending": false,
+              "range_m": 53986.66911460925
+            },
+            "red_2": {
+              "time": 300.0,
+              "target": "blue_1",
+              "allowed": false,
+              "reason": "defending against incoming missile",
+              "defending": true,
+              "range_m": 57087.12207069514
+            }
+          },
+          "after_gates": {
+            "red_1": {
+              "time": 300.0,
+              "target": "blue_1",
+              "allowed": true,
+              "reason": "focus: current radar firing opportunity",
+              "defending": false,
+              "range_m": 53986.66911460925
+            },
+            "red_2": {
+              "time": 300.0,
+              "target": "blue_1",
+              "allowed": false,
+              "reason": "defending against incoming missile",
+              "defending": true,
+              "range_m": 57087.12207069514
+            }
+          }
+        },
+        "trajectory_pair": [
+          "a74cd94b2af7a9ba2605c7e04d03d06d1a38a02669b342acf73f5ed3ff565cf6",
+          "40bb1eacef71107e33a6889e0e2406034a83b8f6a24a34887b46b6dfda2e2856"
+        ]
+      },
+      {
+        "opponent": "experiments/reply88/long67support55/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 25.58,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\007_long67support55_blue\\replays\\2v2_replay_20261130_014548.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/reply88/long67support55/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 26.09,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\007_long67support55_blue\\replays\\2v2_replay_20261130_021623.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\007_long67support55_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\007_long67support55_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\007_long67support55_blue\\blue.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 16.0,
+              "from_aspect": 29.959055654514486,
+              "to_aspect": 114.79761213301036
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\007_long67support55_blue\\blue.jsonl",
+            "line": 313,
+            "time": 313.0,
+            "event": {
+              "t": 313.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 13.0,
+              "from_aspect": 55.46224611770171,
+              "to_aspect": 113.38866821575834
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\007_long67support55_blue\\blue.jsonl",
+            "line": 147,
+            "time": 147.0,
+            "event": {
+              "t": 147.0,
+              "event": "reply_profile",
+              "target": "red_2",
+              "range_m": 65274.42149928587,
+              "missile": "red_2_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\007_long67support55_blue\\blue.jsonl",
+            "line": 204,
+            "time": 204.0,
+            "event": {
+              "t": 204.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 16.0,
+              "from_aspect": 29.959055654514486,
+              "to_aspect": 114.79761213301036
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\007_long67support55_blue\\blue.jsonl",
+            "line": 265,
+            "time": 265.0,
+            "event": {
+              "t": 265.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 65690.4048470482,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\007_long67support55_blue\\blue.jsonl",
+            "line": 313,
+            "time": 313.0,
+            "event": {
+              "t": 313.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 13.0,
+              "from_aspect": 55.46224611770171,
+              "to_aspect": 113.38866821575834
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "995a544a676ad727d25cc6c92cb85a404ca299b424112ad2afeac47212bbc521",
+          "995a544a676ad727d25cc6c92cb85a404ca299b424112ad2afeac47212bbc521"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_2_0/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 17.45,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 486,
+          "sim_time": 487.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\008_SkateGuard_v3_2_0_red\\replays\\2v2_replay_20261130_014613.acmi",
+          "result": "red_win"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 21.61,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 486,
+          "sim_time": 487.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\008_SkateGuard_v3_2_0_red\\replays\\2v2_replay_20261130_021651.acmi",
+          "result": "red_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\008_SkateGuard_v3_2_0_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\008_SkateGuard_v3_2_0_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\008_SkateGuard_v3_2_0_red\\red.jsonl",
+            "line": 240,
+            "time": 240.0,
+            "event": {
+              "t": 240.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 16.0,
+              "from_aspect": 38.04010728633483,
+              "to_aspect": 114.5734959510778
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\008_SkateGuard_v3_2_0_red\\red.jsonl",
+            "line": 240,
+            "time": 240.0,
+            "event": {
+              "t": 240.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 16.0,
+              "from_aspect": 38.04010728633483,
+              "to_aspect": 114.5734959510778
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "7ab8449564a2826c68811a60b95787decfab4d71ede03b3614e05dd57f096b3a",
+          "7ab8449564a2826c68811a60b95787decfab4d71ede03b3614e05dd57f096b3a"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_2_0/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 20.28,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 603,
+          "sim_time": 604.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\009_SkateGuard_v3_2_0_blue\\replays\\2v2_replay_20261130_014630.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_2_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 22.42,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 603,
+          "sim_time": 604.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\009_SkateGuard_v3_2_0_blue\\replays\\2v2_replay_20261130_021713.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\009_SkateGuard_v3_2_0_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\009_SkateGuard_v3_2_0_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\009_SkateGuard_v3_2_0_blue\\blue.jsonl",
+            "line": 241,
+            "time": 241.0,
+            "event": {
+              "t": 241.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 16.0,
+              "from_aspect": 38.54890289917506,
+              "to_aspect": 115.4529114157574
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\009_SkateGuard_v3_2_0_blue\\blue.jsonl",
+            "line": 379,
+            "time": 379.0,
+            "event": {
+              "t": 379.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_2",
+              "elapsed": 18.0,
+              "from_aspect": 16.540249312071467,
+              "to_aspect": 113.22983172613499
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\009_SkateGuard_v3_2_0_blue\\blue.jsonl",
+            "line": 241,
+            "time": 241.0,
+            "event": {
+              "t": 241.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_1",
+              "elapsed": 16.0,
+              "from_aspect": 38.54890289917506,
+              "to_aspect": 115.4529114157574
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\009_SkateGuard_v3_2_0_blue\\blue.jsonl",
+            "line": 379,
+            "time": 379.0,
+            "event": {
+              "t": 379.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_2",
+              "elapsed": 18.0,
+              "from_aspect": 16.540249312071467,
+              "to_aspect": 113.22983172613499
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "d01881a08db4c9fdf8b3c2202c95b079c6f38e588fb70469448943f76a95aa4f",
+          "d01881a08db4c9fdf8b3c2202c95b079c6f38e588fb70469448943f76a95aa4f"
+        ]
+      },
+      {
+        "opponent": "wall",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "wall",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 14.58,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 368,
+          "sim_time": 369.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\010_wall_bt_red\\replays\\2v2_replay_20261130_014650.acmi",
+          "result": "red_win"
+        },
+        "after": {
+          "opponent": "wall",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 16.59,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 368,
+          "sim_time": 369.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\010_wall_bt_red\\replays\\2v2_replay_20261130_021735.acmi",
+          "result": "red_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\010_wall_bt_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\010_wall_bt_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "382eae4e7669c8b9b1d6589a1724ab4c8cdfba4c05b383aa12cd877b012ba79d",
+          "382eae4e7669c8b9b1d6589a1724ab4c8cdfba4c05b383aa12cd877b012ba79d"
+        ]
+      },
+      {
+        "opponent": "wall",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "wall",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 15.84,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 364,
+          "sim_time": 365.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\011_wall_bt_blue\\replays\\2v2_replay_20261130_014706.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "wall",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 16.3,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 364,
+          "sim_time": 365.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\011_wall_bt_blue\\replays\\2v2_replay_20261130_021751.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\011_wall_bt_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\011_wall_bt_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "757b812772e516e300e17f1caad6bc2b4500cf33fe5bdffac3f9871c1aca53af",
+          "757b812772e516e300e17f1caad6bc2b4500cf33fe5bdffac3f9871c1aca53af"
+        ]
+      },
+      {
+        "opponent": "demo",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "demo",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 11.8,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 265,
+          "sim_time": 266.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\012_bt_demo_red\\replays\\2v2_replay_20261130_014721.acmi",
+          "result": "red_win"
+        },
+        "after": {
+          "opponent": "demo",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 13.94,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 265,
+          "sim_time": 266.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\012_bt_demo_red\\replays\\2v2_replay_20261130_021808.acmi",
+          "result": "red_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\012_bt_demo_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\012_bt_demo_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "929c25b76fd2557082f549dd41e4e8c210b09da7738995e471afca734ecafca4",
+          "929c25b76fd2557082f549dd41e4e8c210b09da7738995e471afca734ecafca4"
+        ]
+      },
+      {
+        "opponent": "demo",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "demo",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 13.86,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 239,
+          "sim_time": 240.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\013_bt_demo_blue\\replays\\2v2_replay_20261130_014734.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "demo",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 13.19,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 239,
+          "sim_time": 240.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\013_bt_demo_blue\\replays\\2v2_replay_20261130_021821.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\013_bt_demo_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\013_bt_demo_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "7558117805bacaee63d66e024d0097c3bcfdc2e83eb00f76f89b5a0192aeaa9f",
+          "7558117805bacaee63d66e024d0097c3bcfdc2e83eb00f76f89b5a0192aeaa9f"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_6_0/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.58,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\014_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261130_014747.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 25.14,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\014_SkateGuard_v3_6_0_red\\replays\\2v2_replay_20261130_021835.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\014_SkateGuard_v3_6_0_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\014_SkateGuard_v3_6_0_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\014_SkateGuard_v3_6_0_red\\red.jsonl",
+            "line": 203,
+            "time": 203.0,
+            "event": {
+              "t": 203.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 16.0,
+              "from_aspect": 30.082625456077267,
+              "to_aspect": 117.505800193086
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\014_SkateGuard_v3_6_0_red\\red.jsonl",
+            "line": 295,
+            "time": 295.0,
+            "event": {
+              "t": 295.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_1",
+              "elapsed": 17.0,
+              "from_aspect": 26.157037814045452,
+              "to_aspect": 115.47904458859097
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\014_SkateGuard_v3_6_0_red\\red.jsonl",
+            "line": 203,
+            "time": 203.0,
+            "event": {
+              "t": 203.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_2",
+              "elapsed": 16.0,
+              "from_aspect": 30.082625456077267,
+              "to_aspect": 117.505800193086
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\014_SkateGuard_v3_6_0_red\\red.jsonl",
+            "line": 295,
+            "time": 295.0,
+            "event": {
+              "t": 295.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_1",
+              "elapsed": 17.0,
+              "from_aspect": 26.157037814045452,
+              "to_aspect": 115.47904458859097
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\014_SkateGuard_v3_6_0_red\\red.jsonl",
+            "line": 355,
+            "time": 355.0,
+            "event": {
+              "t": 355.0,
+              "event": "reply_profile",
+              "target": "blue_2",
+              "range_m": 50879.47145833062,
+              "missile": "blue_2_fox3_2"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\014_SkateGuard_v3_6_0_red\\red.jsonl",
+            "line": 412,
+            "time": 412.0,
+            "event": {
+              "t": 412.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 51266.47800314604,
+              "missile": "blue_1_fox3_2"
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "b68c3cb27039bb29f3197a3d64dcab68d619deee7c13f17093b7cba7df5d6c9c",
+          "b68c3cb27039bb29f3197a3d64dcab68d619deee7c13f17093b7cba7df5d6c9c"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_6_0/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 23.89,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\015_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261130_014809.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_6_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 28.02,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\015_SkateGuard_v3_6_0_blue\\replays\\2v2_replay_20261130_021901.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\015_SkateGuard_v3_6_0_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\015_SkateGuard_v3_6_0_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\015_SkateGuard_v3_6_0_blue\\blue.jsonl",
+            "line": 202,
+            "time": 202.0,
+            "event": {
+              "t": 202.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 16.0,
+              "from_aspect": 29.889548948162115,
+              "to_aspect": 116.64948666033014
+            }
+          },
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\015_SkateGuard_v3_6_0_blue\\blue.jsonl",
+            "line": 297,
+            "time": 297.0,
+            "event": {
+              "t": 297.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_1",
+              "elapsed": 17.0,
+              "from_aspect": 26.771230835032327,
+              "to_aspect": 116.13479346903301
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\015_SkateGuard_v3_6_0_blue\\blue.jsonl",
+            "line": 202,
+            "time": 202.0,
+            "event": {
+              "t": 202.0,
+              "event": "response_learned",
+              "jet": "blue_1",
+              "target": "red_2",
+              "elapsed": 16.0,
+              "from_aspect": 29.889548948162115,
+              "to_aspect": 116.64948666033014
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\015_SkateGuard_v3_6_0_blue\\blue.jsonl",
+            "line": 297,
+            "time": 297.0,
+            "event": {
+              "t": 297.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_1",
+              "elapsed": 17.0,
+              "from_aspect": 26.771230835032327,
+              "to_aspect": 116.13479346903301
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\015_SkateGuard_v3_6_0_blue\\blue.jsonl",
+            "line": 357,
+            "time": 357.0,
+            "event": {
+              "t": 357.0,
+              "event": "reply_profile",
+              "target": "red_2",
+              "range_m": 50836.65178749392,
+              "missile": "red_2_fox3_2"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\015_SkateGuard_v3_6_0_blue\\blue.jsonl",
+            "line": 412,
+            "time": 412.0,
+            "event": {
+              "t": 412.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 51228.72232427151,
+              "missile": "red_1_fox3_2"
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "d4b7be53937fb27a4b49a93d4c565fb3910b033889c134d1939dc6bf63510727",
+          "d4b7be53937fb27a4b49a93d4c565fb3910b033889c134d1939dc6bf63510727"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_11_0/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 22.11,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\016_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261130_014835.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.12,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\016_SkateGuard_v3_11_0_red\\replays\\2v2_replay_20261130_021929.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\016_SkateGuard_v3_11_0_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\016_SkateGuard_v3_11_0_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "793dc68bbee78b9eb40d0d2bd5c42ca26eae9d5b0413aa3c7fdda38febac9ad3",
+          "793dc68bbee78b9eb40d0d2bd5c42ca26eae9d5b0413aa3c7fdda38febac9ad3"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_11_0/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.2,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\017_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261130_014856.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_11_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 20.22,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\017_SkateGuard_v3_11_0_blue\\replays\\2v2_replay_20261130_021949.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\017_SkateGuard_v3_11_0_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\017_SkateGuard_v3_11_0_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "8ce5c419556807ecd5f35552a39ebc132bf588badffe282cd064508fadeb5925",
+          "8ce5c419556807ecd5f35552a39ebc132bf588badffe282cd064508fadeb5925"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_13_0/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 25.3,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\018_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261130_014915.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 30.47,
+          "red_remaining": 1,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\018_SkateGuard_v3_13_0_red\\replays\\2v2_replay_20261130_022009.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\018_SkateGuard_v3_13_0_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\018_SkateGuard_v3_13_0_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\018_SkateGuard_v3_13_0_red\\red.jsonl",
+            "line": 342,
+            "time": 342.0,
+            "event": {
+              "t": 342.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 18.0,
+              "from_aspect": 16.58969817732202,
+              "to_aspect": 119.25098751815543
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\018_SkateGuard_v3_13_0_red\\red.jsonl",
+            "line": 262,
+            "time": 262.0,
+            "event": {
+              "t": 262.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 51182.81458116335,
+              "missile": "blue_1_fox3_2"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\018_SkateGuard_v3_13_0_red\\red.jsonl",
+            "line": 342,
+            "time": 342.0,
+            "event": {
+              "t": 342.0,
+              "event": "response_learned",
+              "jet": "red_1",
+              "target": "blue_1",
+              "elapsed": 18.0,
+              "from_aspect": 16.58969817732202,
+              "to_aspect": 119.25098751815543
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "42ebdb9ea465ec416f3e00e8bcb9f2caa54282656f61d32b8fc676a3dbc55f4c",
+          "42ebdb9ea465ec416f3e00e8bcb9f2caa54282656f61d32b8fc676a3dbc55f4c"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_13_0/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 25.66,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\019_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261130_014940.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_13_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 25.91,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\019_SkateGuard_v3_13_0_blue\\replays\\2v2_replay_20261130_022039.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\019_SkateGuard_v3_13_0_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\019_SkateGuard_v3_13_0_blue\\result.json",
+        "evidence": [
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\019_SkateGuard_v3_13_0_blue\\blue.jsonl",
+            "line": 263,
+            "time": 263.0,
+            "event": {
+              "t": 263.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 50784.576716887794,
+              "missile": "red_1_fox3_2"
+            }
+          }
+        ],
+        "first_action_difference": {
+          "time": 441.0,
+          "baseline_line": 441,
+          "candidate_line": 441,
+          "baseline_path": "experiments\\20261130_014329_reply321_baseline_hold\\019_SkateGuard_v3_13_0_blue\\blue.jsonl",
+          "candidate_path": "experiments\\20261130_021405_commit322_delayed_extended\\019_SkateGuard_v3_13_0_blue\\blue.jsonl",
+          "before": {
+            "blue_1": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 1,
+              "launch_select": 0
+            },
+            "blue_2": {
+              "maneuver": 5,
+              "direction": 0,
+              "target_select": 10,
+              "launch_select": 0
+            }
+          },
+          "after": {
+            "blue_1": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 1,
+              "launch_select": 1
+            },
+            "blue_2": {
+              "maneuver": 5,
+              "direction": 0,
+              "target_select": 10,
+              "launch_select": 0
+            }
+          },
+          "before_gates": {
+            "blue_1": {
+              "time": 441.0,
+              "target": "red_1",
+              "allowed": false,
+              "reason": "focus: close to aspect envelope",
+              "defending": false,
+              "range_m": 53657.788297308114
+            },
+            "blue_2": {
+              "time": 441.0,
+              "target": "red_1",
+              "allowed": false,
+              "reason": "defending against incoming missile",
+              "defending": true,
+              "range_m": 54076.583507320625
+            }
+          },
+          "after_gates": {
+            "blue_1": {
+              "time": 441.0,
+              "target": "red_1",
+              "allowed": true,
+              "reason": "focus: current radar firing opportunity",
+              "defending": false,
+              "range_m": 53657.788297308114
+            },
+            "blue_2": {
+              "time": 441.0,
+              "target": "red_1",
+              "allowed": false,
+              "reason": "defending against incoming missile",
+              "defending": true,
+              "range_m": 54076.583507320625
+            }
+          }
+        },
+        "trajectory_pair": [
+          "1db36421fe77635019a043795cd3264160325432921cb0946e75bc1b14ae1861",
+          "c5eb75b696191805c7b233e821e0aee9dab791e411c9c196d87c5f41141f6e6e"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_15_0/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_15_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 27.83,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\020_SkateGuard_v3_15_0_red\\replays\\2v2_replay_20261130_015006.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_15_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 27.33,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\020_SkateGuard_v3_15_0_red\\replays\\2v2_replay_20261130_022105.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\020_SkateGuard_v3_15_0_red\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\020_SkateGuard_v3_15_0_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\020_SkateGuard_v3_15_0_red\\red.jsonl",
+            "line": 292,
+            "time": 292.0,
+            "event": {
+              "t": 292.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_1",
+              "elapsed": 17.0,
+              "from_aspect": 35.74633702899342,
+              "to_aspect": 118.84234958993702
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\020_SkateGuard_v3_15_0_red\\red.jsonl",
+            "line": 292,
+            "time": 292.0,
+            "event": {
+              "t": 292.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_1",
+              "elapsed": 17.0,
+              "from_aspect": 35.74633702899342,
+              "to_aspect": 118.84234958993702
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\020_SkateGuard_v3_15_0_red\\red.jsonl",
+            "line": 345,
+            "time": 345.0,
+            "event": {
+              "t": 345.0,
+              "event": "reply_profile",
+              "target": "blue_2",
+              "range_m": 51107.313509219064,
+              "missile": "blue_2_fox3_2"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\020_SkateGuard_v3_15_0_red\\red.jsonl",
+            "line": 416,
+            "time": 416.0,
+            "event": {
+              "t": 416.0,
+              "event": "reply_profile",
+              "target": "blue_1",
+              "range_m": 50688.560237300604,
+              "missile": "blue_1_fox3_2"
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "474d430bd1a2bccf8cc6a050e075dd16ab5467d599a71e53fd9f6e3e7ce5c34b",
+          "474d430bd1a2bccf8cc6a050e075dd16ab5467d599a71e53fd9f6e3e7ce5c34b"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_15_0/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_15_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 29.02,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_014329_reply321_baseline_hold\\021_SkateGuard_v3_15_0_blue\\replays\\2v2_replay_20261130_015035.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_15_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 27.83,
+          "red_remaining": 2,
+          "blue_remaining": 2,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021405_commit322_delayed_extended\\021_SkateGuard_v3_15_0_blue\\replays\\2v2_replay_20261130_022133.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_014329_reply321_baseline_hold\\021_SkateGuard_v3_15_0_blue\\result.json",
+        "after_result": "experiments\\20261130_021405_commit322_delayed_extended\\021_SkateGuard_v3_15_0_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_014329_reply321_baseline_hold\\021_SkateGuard_v3_15_0_blue\\blue.jsonl",
+            "line": 293,
+            "time": 293.0,
+            "event": {
+              "t": 293.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_1",
+              "elapsed": 17.0,
+              "from_aspect": 32.19814442220641,
+              "to_aspect": 115.68285575729526
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\021_SkateGuard_v3_15_0_blue\\blue.jsonl",
+            "line": 218,
+            "time": 218.0,
+            "event": {
+              "t": 218.0,
+              "event": "reply_profile",
+              "target": "red_1",
+              "range_m": 60055.9110681284,
+              "missile": "red_1_fox3_1"
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\021_SkateGuard_v3_15_0_blue\\blue.jsonl",
+            "line": 293,
+            "time": 293.0,
+            "event": {
+              "t": 293.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_1",
+              "elapsed": 17.0,
+              "from_aspect": 32.19814442220641,
+              "to_aspect": 115.68285575729526
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021405_commit322_delayed_extended\\021_SkateGuard_v3_15_0_blue\\blue.jsonl",
+            "line": 345,
+            "time": 345.0,
+            "event": {
+              "t": 345.0,
+              "event": "reply_profile",
+              "target": "red_2",
+              "range_m": 50972.09650331377,
+              "missile": "red_2_fox3_2"
+            }
+          }
+        ],
+        "first_action_difference": {
+          "time": 566.0,
+          "baseline_line": 566,
+          "candidate_line": 566,
+          "baseline_path": "experiments\\20261130_014329_reply321_baseline_hold\\021_SkateGuard_v3_15_0_blue\\blue.jsonl",
+          "candidate_path": "experiments\\20261130_021405_commit322_delayed_extended\\021_SkateGuard_v3_15_0_blue\\blue.jsonl",
+          "before": {
+            "blue_1": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 0
+            },
+            "blue_2": {
+              "maneuver": 9,
+              "direction": 1,
+              "target_select": 10,
+              "launch_select": 0
+            }
+          },
+          "after": {
+            "blue_1": {
+              "maneuver": 1,
+              "direction": 0,
+              "target_select": 0,
+              "launch_select": 1
+            },
+            "blue_2": {
+              "maneuver": 9,
+              "direction": 1,
+              "target_select": 10,
+              "launch_select": 0
+            }
+          },
+          "before_gates": {
+            "blue_1": {
+              "time": 566.0,
+              "target": "red_2",
+              "allowed": false,
+              "reason": "focus: close to aspect envelope",
+              "defending": false,
+              "range_m": 53566.05919093069
+            },
+            "blue_2": {
+              "time": 566.0,
+              "target": "red_2",
+              "allowed": false,
+              "reason": "target not on own radar",
+              "defending": false,
+              "range_m": 51389.7664404445
+            }
+          },
+          "after_gates": {
+            "blue_1": {
+              "time": 566.0,
+              "target": "red_2",
+              "allowed": true,
+              "reason": "focus: current radar firing opportunity",
+              "defending": false,
+              "range_m": 53566.05919093069
+            },
+            "blue_2": {
+              "time": 566.0,
+              "target": "red_2",
+              "allowed": false,
+              "reason": "target not on own radar",
+              "defending": false,
+              "range_m": 51389.7664404445
+            }
+          }
+        },
+        "trajectory_pair": [
+          "67ec629be205e25619ff6dbc227cb486a90af352f5fe06f62bf7eb596d2b566b",
+          "b11116b26053110a9ddbed2a89c28a2a9f537e78157232a67ea48300ab3dead9"
+        ]
+      },
+      {
+        "opponent": "experiments/cr83/high83/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr83/high83/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 16.91,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\000_high83_red\\replays\\2v2_replay_20261130_021554.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/cr83/high83/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 18.64,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\000_high83_red\\replays\\2v2_replay_20261130_021704.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\000_high83_red\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\000_high83_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "68db0770cf7b9bc3bf3d2e05128ddd0002afb1bc6e3baed59bd0cec728062ba1",
+          "68db0770cf7b9bc3bf3d2e05128ddd0002afb1bc6e3baed59bd0cec728062ba1"
+        ]
+      },
+      {
+        "opponent": "experiments/cr83/high83/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr83/high83/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 17.41,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\001_high83_blue\\replays\\2v2_replay_20261130_021611.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/cr83/high83/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 17.62,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\001_high83_blue\\replays\\2v2_replay_20261130_021723.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\001_high83_blue\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\001_high83_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "9a0c6f184aaba80dbe3012b5c013f06dde128adc81ae707a446d993520c1ceb1",
+          "9a0c6f184aaba80dbe3012b5c013f06dde128adc81ae707a446d993520c1ceb1"
+        ]
+      },
+      {
+        "opponent": "experiments/cr83/low83/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr83/low83/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 18.84,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 420,
+          "sim_time": 421.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\002_low83_red\\replays\\2v2_replay_20261130_021629.acmi",
+          "result": "red_win"
+        },
+        "after": {
+          "opponent": "experiments/cr83/low83/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 19.95,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 420,
+          "sim_time": 421.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\002_low83_red\\replays\\2v2_replay_20261130_021740.acmi",
+          "result": "red_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\002_low83_red\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\002_low83_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "b054c3fee417f44c83d08a375a03407dbebb112518c7c2808bf8b290af52af45",
+          "b054c3fee417f44c83d08a375a03407dbebb112518c7c2808bf8b290af52af45"
+        ]
+      },
+      {
+        "opponent": "experiments/cr83/low83/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr83/low83/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 18.83,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 421,
+          "sim_time": 422.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\003_low83_blue\\replays\\2v2_replay_20261130_021648.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/cr83/low83/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 17.72,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 421,
+          "sim_time": 422.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\003_low83_blue\\replays\\2v2_replay_20261130_021800.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\003_low83_blue\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\003_low83_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "093ba0ad17e0fc8ea3fcadfc6337956a79b5a9fd350dd07071a798f90abc01ec",
+          "093ba0ad17e0fc8ea3fcadfc6337956a79b5a9fd350dd07071a798f90abc01ec"
+        ]
+      },
+      {
+        "opponent": "experiments/cr84/closeescape84/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr84/closeescape84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.61,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 576,
+          "sim_time": 577.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\004_closeescape84_red\\replays\\2v2_replay_20261130_021707.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "experiments/cr84/closeescape84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 23.11,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 576,
+          "sim_time": 577.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\004_closeescape84_red\\replays\\2v2_replay_20261130_021818.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\004_closeescape84_red\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\004_closeescape84_red\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021548_commit322_baseline_extra\\004_closeescape84_red\\red.jsonl",
+            "line": 183,
+            "time": 183.0,
+            "event": {
+              "t": 183.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.3829069947911421,
+              "to_aspect": 119.26051359970029
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021657_commit322_delayed_extra\\004_closeescape84_red\\red.jsonl",
+            "line": 183,
+            "time": 183.0,
+            "event": {
+              "t": 183.0,
+              "event": "response_learned",
+              "jet": "red_2",
+              "target": "blue_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.3829069947911421,
+              "to_aspect": 119.26051359970029
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "a28cc939b98f864ad67f6840a85c478344fa8104551dc3402ff0f2b436603009",
+          "a28cc939b98f864ad67f6840a85c478344fa8104551dc3402ff0f2b436603009"
+        ]
+      },
+      {
+        "opponent": "experiments/cr84/closeescape84/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr84/closeescape84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 26.97,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\005_closeescape84_blue\\replays\\2v2_replay_20261130_021729.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "experiments/cr84/closeescape84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 27.67,
+          "red_remaining": 1,
+          "blue_remaining": 1,
+          "steps": 720,
+          "sim_time": 721.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\005_closeescape84_blue\\replays\\2v2_replay_20261130_021840.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\005_closeescape84_blue\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\005_closeescape84_blue\\result.json",
+        "evidence": [
+          {
+            "role": "before",
+            "path": "experiments\\20261130_021548_commit322_baseline_extra\\005_closeescape84_blue\\blue.jsonl",
+            "line": 183,
+            "time": 183.0,
+            "event": {
+              "t": 183.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.3783795604581144,
+              "to_aspect": 118.37113396728296
+            }
+          },
+          {
+            "role": "after",
+            "path": "experiments\\20261130_021657_commit322_delayed_extra\\005_closeescape84_blue\\blue.jsonl",
+            "line": 183,
+            "time": 183.0,
+            "event": {
+              "t": 183.0,
+              "event": "response_learned",
+              "jet": "blue_2",
+              "target": "red_2",
+              "elapsed": 20.0,
+              "from_aspect": 0.3783795604581144,
+              "to_aspect": 118.37113396728296
+            }
+          }
+        ],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "c96df9824c530e6ec5be31020b602506a012add8ddcc6136fa868ca27e07d045",
+          "c96df9824c530e6ec5be31020b602506a012add8ddcc6136fa868ca27e07d045"
+        ]
+      },
+      {
+        "opponent": "experiments/cr84/shootskate84/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr84/shootskate84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 21.56,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 545,
+          "sim_time": 546.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\006_shootskate84_red\\replays\\2v2_replay_20261130_021755.acmi",
+          "result": "blue_win"
+        },
+        "after": {
+          "opponent": "experiments/cr84/shootskate84/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 25.56,
+          "red_remaining": 0,
+          "blue_remaining": 2,
+          "steps": 545,
+          "sim_time": 546.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\006_shootskate84_red\\replays\\2v2_replay_20261130_021909.acmi",
+          "result": "blue_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\006_shootskate84_red\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\006_shootskate84_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "def891924e6091ea5e746533c6ab489af11d93a5be17ef6793ef0425b53f39e4",
+          "def891924e6091ea5e746533c6ab489af11d93a5be17ef6793ef0425b53f39e4"
+        ]
+      },
+      {
+        "opponent": "experiments/cr84/shootskate84/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "experiments/cr84/shootskate84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 24.06,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 545,
+          "sim_time": 546.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\007_shootskate84_blue\\replays\\2v2_replay_20261130_021817.acmi",
+          "result": "red_win"
+        },
+        "after": {
+          "opponent": "experiments/cr84/shootskate84/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "loss",
+          "wall_seconds": 24.83,
+          "red_remaining": 2,
+          "blue_remaining": 0,
+          "steps": 545,
+          "sim_time": 546.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\007_shootskate84_blue\\replays\\2v2_replay_20261130_021935.acmi",
+          "result": "red_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\007_shootskate84_blue\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\007_shootskate84_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "c5e2627d7aadb72df34ba6c851b0394ccbd656fba3cc49a683661f03b74d8a3d",
+          "c5e2627d7aadb72df34ba6c851b0394ccbd656fba3cc49a683661f03b74d8a3d"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_18_0/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_18_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.25,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\008_SkateGuard_v3_18_0_red\\replays\\2v2_replay_20261130_021841.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_18_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.75,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\008_SkateGuard_v3_18_0_red\\replays\\2v2_replay_20261130_021959.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\008_SkateGuard_v3_18_0_red\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\008_SkateGuard_v3_18_0_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "ccd4b2073720405b430ead822008ee2888c7cb621d09288093697eb134bb1d13",
+          "ccd4b2073720405b430ead822008ee2888c7cb621d09288093697eb134bb1d13"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_18_0/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_18_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 21.19,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\009_SkateGuard_v3_18_0_blue\\replays\\2v2_replay_20261130_021901.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_18_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 19.78,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 415,
+          "sim_time": 416.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\009_SkateGuard_v3_18_0_blue\\replays\\2v2_replay_20261130_022022.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\009_SkateGuard_v3_18_0_blue\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\009_SkateGuard_v3_18_0_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "ccd4b2073720405b430ead822008ee2888c7cb621d09288093697eb134bb1d13",
+          "ccd4b2073720405b430ead822008ee2888c7cb621d09288093697eb134bb1d13"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_20_0/player.py",
+        "side": "red",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_20_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 23.09,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 491,
+          "sim_time": 492.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\010_SkateGuard_v3_20_0_red\\replays\\2v2_replay_20261130_021922.acmi",
+          "result": "red_win"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_20_0/player.py",
+          "side": "red",
+          "repeat": 0,
+          "outcome": "win",
+          "wall_seconds": 18.44,
+          "red_remaining": 1,
+          "blue_remaining": 0,
+          "steps": 491,
+          "sim_time": 492.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\010_SkateGuard_v3_20_0_red\\replays\\2v2_replay_20261130_022039.acmi",
+          "result": "red_win"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\010_SkateGuard_v3_20_0_red\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\010_SkateGuard_v3_20_0_red\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "d0614f3b3577b6e001f6e6295c5ac5ae9ea7c4a1f6cbddc50636812c7440b99d",
+          "d0614f3b3577b6e001f6e6295c5ac5ae9ea7c4a1f6cbddc50636812c7440b99d"
+        ]
+      },
+      {
+        "opponent": "releases/SkateGuard_v3_20_0/player.py",
+        "side": "blue",
+        "repeat": 0,
+        "before": {
+          "opponent": "releases/SkateGuard_v3_20_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 24.72,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 626,
+          "sim_time": 627.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021548_commit322_baseline_extra\\011_SkateGuard_v3_20_0_blue\\replays\\2v2_replay_20261130_021945.acmi",
+          "result": "draw"
+        },
+        "after": {
+          "opponent": "releases/SkateGuard_v3_20_0/player.py",
+          "side": "blue",
+          "repeat": 0,
+          "outcome": "draw",
+          "wall_seconds": 23.58,
+          "red_remaining": 0,
+          "blue_remaining": 0,
+          "steps": 626,
+          "sim_time": 627.0,
+          "replay": "D:\\bvrprogram\\experiments\\20261130_021657_commit322_delayed_extra\\011_SkateGuard_v3_20_0_blue\\replays\\2v2_replay_20261130_022059.acmi",
+          "result": "draw"
+        },
+        "change": "unchanged",
+        "before_result": "experiments\\20261130_021548_commit322_baseline_extra\\011_SkateGuard_v3_20_0_blue\\result.json",
+        "after_result": "experiments\\20261130_021657_commit322_delayed_extra\\011_SkateGuard_v3_20_0_blue\\result.json",
+        "evidence": [],
+        "first_action_difference": null,
+        "trajectory_pair": [
+          "b5653221106f3c0c373e7b242306da665975e3e397dd86a0c19bbafcc61b7ce9",
+          "b5653221106f3c0c373e7b242306da665975e3e397dd86a0c19bbafcc61b7ce9"
+        ]
+      }
+    ]
+  },
+  "local_gate_passed": true,
+  "platform_strength_verified": false,
+  "platform_holdout_opened": false,
+  "seeds_controlled": false
+}

@@ -1,0 +1,414 @@
+{
+  "local_match_id": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red",
+  "side": "red",
+  "launches": [
+    {
+      "missile": "red_2_fox3_1",
+      "shooter": "red_2",
+      "target": "blue_2",
+      "time": 161.0,
+      "altitude_m": 8999.914590309374,
+      "speed_mps": 339.16670199596933,
+      "radar_range_m": 58932.91814223898,
+      "launch_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\frames.jsonl",
+        "line": 160
+      },
+      "decision_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\red.jsonl",
+        "line": 161
+      },
+      "authoritative_terminal": {
+        "first_seen": 161.0,
+        "last_seen": 223.0,
+        "last_speed": 416.8349954648783,
+        "age": 63.0,
+        "outcome": "missed",
+        "event": {
+          "commander_name": "red_2",
+          "end_velocity": 415.64054390203796,
+          "f_pole_distance": 80473.99386212513,
+          "firing_platform": "red_2",
+          "message_type": "missed",
+          "miss_distance": 19146.987858148797,
+          "self_id": 4,
+          "self_name": "red_2",
+          "self_side": "red",
+          "self_type": "RED_FIGHTER_PM6",
+          "target_id": 2,
+          "target_name": "blue_2",
+          "target_platform_name": "blue_2",
+          "target_side": "blue",
+          "target_type": "BLUE_FIGHTER_PM6",
+          "time": 223.10000000001423,
+          "weapon_id": 5,
+          "weapon_name": "red_2_fox3_1",
+          "weapon_side": "red",
+          "weapon_type": "MEDIUM_RANGE_RADAR_MISSILE"
+        }
+      },
+      "terminal_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\missile_outcomes.json",
+        "json_key": "red_2_fox3_1"
+      },
+      "diagnosis": "unconfirmed: miss event alone does not distinguish energy, guidance or target evasion"
+    },
+    {
+      "missile": "red_1_fox3_1",
+      "shooter": "red_1",
+      "target": "blue_1",
+      "time": 214.0,
+      "altitude_m": 8999.556118914858,
+      "speed_mps": 339.1422850975334,
+      "radar_range_m": 58821.78673912285,
+      "launch_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\frames.jsonl",
+        "line": 213
+      },
+      "decision_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\red.jsonl",
+        "line": 214
+      },
+      "authoritative_terminal": {
+        "first_seen": 214.0,
+        "last_seen": 275.0,
+        "last_speed": 420.16876792047464,
+        "age": 62.0,
+        "outcome": "missed",
+        "event": {
+          "commander_name": "red_1",
+          "end_velocity": 414.8585198534961,
+          "f_pole_distance": 80641.87808719733,
+          "firing_platform": "red_1",
+          "message_type": "missed",
+          "miss_distance": 19816.060773237106,
+          "self_id": 3,
+          "self_name": "red_1",
+          "self_side": "red",
+          "self_type": "RED_FIGHTER_PM6",
+          "target_id": 1,
+          "target_name": "blue_1",
+          "target_platform_name": "blue_1",
+          "target_side": "blue",
+          "target_type": "BLUE_FIGHTER_PM6",
+          "time": 275.4500000000141,
+          "weapon_id": 7,
+          "weapon_name": "red_1_fox3_1",
+          "weapon_side": "red",
+          "weapon_type": "MEDIUM_RANGE_RADAR_MISSILE"
+        }
+      },
+      "terminal_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\missile_outcomes.json",
+        "json_key": "red_1_fox3_1"
+      },
+      "diagnosis": "unconfirmed: miss event alone does not distinguish energy, guidance or target evasion"
+    },
+    {
+      "missile": "red_2_fox3_2",
+      "shooter": "red_2",
+      "target": "blue_2",
+      "time": 291.0,
+      "altitude_m": 4629.245600862429,
+      "speed_mps": 345.18112836652705,
+      "radar_range_m": 58779.649660435505,
+      "launch_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\frames.jsonl",
+        "line": 290
+      },
+      "decision_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\red.jsonl",
+        "line": 291
+      },
+      "authoritative_terminal": {
+        "first_seen": 291.0,
+        "last_seen": 358.0,
+        "last_speed": 398.62849811247605,
+        "age": 68.0,
+        "outcome": "missed",
+        "event": {
+          "commander_name": "red_2",
+          "end_velocity": 396.8414713428436,
+          "f_pole_distance": 53140.40036938477,
+          "firing_platform": "red_2",
+          "message_type": "missed",
+          "miss_distance": 12516.22851207555,
+          "self_id": 4,
+          "self_name": "red_2",
+          "self_side": "red",
+          "self_type": "RED_FIGHTER_PM6",
+          "target_id": 2,
+          "target_name": "blue_2",
+          "target_platform_name": "blue_2",
+          "target_side": "blue",
+          "target_type": "BLUE_FIGHTER_PM6",
+          "time": 358.2000000000154,
+          "weapon_id": 9,
+          "weapon_name": "red_2_fox3_2",
+          "weapon_side": "red",
+          "weapon_type": "MEDIUM_RANGE_RADAR_MISSILE"
+        }
+      },
+      "terminal_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\missile_outcomes.json",
+        "json_key": "red_2_fox3_2"
+      },
+      "diagnosis": "unconfirmed: miss event alone does not distinguish energy, guidance or target evasion"
+    },
+    {
+      "missile": "red_2_fox3_3",
+      "shooter": "red_2",
+      "target": "blue_1",
+      "time": 329.0,
+      "altitude_m": 7503.572894766927,
+      "speed_mps": 300.70476430358804,
+      "radar_range_m": 53594.06501539372,
+      "launch_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\frames.jsonl",
+        "line": 328
+      },
+      "decision_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\red.jsonl",
+        "line": 329
+      },
+      "authoritative_terminal": {
+        "first_seen": 329.0,
+        "last_seen": 408.0,
+        "last_speed": 404.60891219952725,
+        "age": 80.0,
+        "outcome": "missed",
+        "event": {
+          "commander_name": "red_2",
+          "end_velocity": 399.3357303858093,
+          "f_pole_distance": 48970.4143312148,
+          "firing_platform": "red_2",
+          "message_type": "missed",
+          "miss_distance": 4738.439590983523,
+          "self_id": 4,
+          "self_name": "red_2",
+          "self_side": "red",
+          "self_type": "RED_FIGHTER_PM6",
+          "target_id": 1,
+          "target_name": "blue_1",
+          "target_platform_name": "blue_1",
+          "target_side": "blue",
+          "target_type": "BLUE_FIGHTER_PM6",
+          "time": 408.5500000000182,
+          "weapon_id": 10,
+          "weapon_name": "red_2_fox3_3",
+          "weapon_side": "red",
+          "weapon_type": "MEDIUM_RANGE_RADAR_MISSILE"
+        }
+      },
+      "terminal_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\missile_outcomes.json",
+        "json_key": "red_2_fox3_3"
+      },
+      "diagnosis": "unconfirmed: miss event alone does not distinguish energy, guidance or target evasion"
+    },
+    {
+      "missile": "red_2_fox3_4",
+      "shooter": "red_2",
+      "target": "blue_2",
+      "time": 394.0,
+      "altitude_m": 9001.22319066897,
+      "speed_mps": 339.10995302482735,
+      "radar_range_m": 49061.12706269622,
+      "launch_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\frames.jsonl",
+        "line": 393
+      },
+      "decision_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\red.jsonl",
+        "line": 394
+      },
+      "authoritative_terminal": {
+        "first_seen": 394.0,
+        "last_seen": 444.0,
+        "last_speed": 422.5079772933119,
+        "age": 51.0,
+        "outcome": "missed",
+        "event": {
+          "commander_name": "red_2",
+          "end_velocity": 422.5079772933119,
+          "f_pole_distance": 64204.30848757723,
+          "firing_platform": "red_2",
+          "message_type": "missed",
+          "miss_distance": 18306.907983277186,
+          "self_id": 4,
+          "self_name": "red_2",
+          "self_side": "red",
+          "self_type": "RED_FIGHTER_PM6",
+          "target_id": 2,
+          "target_name": "blue_2",
+          "target_platform_name": "blue_2",
+          "target_side": "blue",
+          "target_type": "BLUE_FIGHTER_PM6",
+          "time": 444.0000000000115,
+          "weapon_id": 11,
+          "weapon_name": "red_2_fox3_4",
+          "weapon_side": "red",
+          "weapon_type": "MEDIUM_RANGE_RADAR_MISSILE"
+        }
+      },
+      "terminal_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\missile_outcomes.json",
+        "json_key": "red_2_fox3_4"
+      },
+      "diagnosis": "unconfirmed: miss event alone does not distinguish energy, guidance or target evasion"
+    },
+    {
+      "missile": "red_1_fox3_2",
+      "shooter": "red_1",
+      "target": "blue_2",
+      "time": 397.0,
+      "altitude_m": 8935.588191885501,
+      "speed_mps": 338.0488031037407,
+      "radar_range_m": 56168.34284603827,
+      "launch_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\frames.jsonl",
+        "line": 396
+      },
+      "decision_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\red.jsonl",
+        "line": 397
+      },
+      "authoritative_terminal": {
+        "first_seen": 397.0,
+        "last_seen": 471.0,
+        "last_speed": 397.3689082886848,
+        "age": 75.0,
+        "outcome": "missed",
+        "event": {
+          "commander_name": "red_1",
+          "end_velocity": 396.06697273828075,
+          "f_pole_distance": 58003.41874719073,
+          "firing_platform": "red_1",
+          "message_type": "missed",
+          "miss_distance": 15707.65086329555,
+          "self_id": 3,
+          "self_name": "red_1",
+          "self_side": "red",
+          "self_type": "RED_FIGHTER_PM6",
+          "target_id": 2,
+          "target_name": "blue_2",
+          "target_platform_name": "blue_2",
+          "target_side": "blue",
+          "target_type": "BLUE_FIGHTER_PM6",
+          "time": 471.150000000017,
+          "weapon_id": 12,
+          "weapon_name": "red_1_fox3_2",
+          "weapon_side": "red",
+          "weapon_type": "MEDIUM_RANGE_RADAR_MISSILE"
+        }
+      },
+      "terminal_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\missile_outcomes.json",
+        "json_key": "red_1_fox3_2"
+      },
+      "diagnosis": "unconfirmed: miss event alone does not distinguish energy, guidance or target evasion"
+    },
+    {
+      "missile": "red_1_fox3_3",
+      "shooter": "red_1",
+      "target": "blue_1",
+      "time": 443.0,
+      "altitude_m": 9008.161784876138,
+      "speed_mps": 325.54959395865575,
+      "radar_range_m": 57519.928137965086,
+      "launch_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\frames.jsonl",
+        "line": 442
+      },
+      "decision_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\red.jsonl",
+        "line": 443
+      },
+      "authoritative_terminal": {
+        "first_seen": 443.0,
+        "last_seen": 513.0,
+        "last_speed": 398.32975921561297,
+        "age": 71.0,
+        "outcome": "missed",
+        "event": {
+          "commander_name": "red_1",
+          "end_velocity": 398.32975921561297,
+          "f_pole_distance": 55397.78460619787,
+          "firing_platform": "red_1",
+          "message_type": "missed",
+          "miss_distance": 16810.12736644043,
+          "self_id": 3,
+          "self_name": "red_1",
+          "self_side": "red",
+          "self_type": "RED_FIGHTER_PM6",
+          "target_id": 1,
+          "target_name": "blue_1",
+          "target_platform_name": "blue_1",
+          "target_side": "blue",
+          "target_type": "BLUE_FIGHTER_PM6",
+          "time": 513.0000000000149,
+          "weapon_id": 14,
+          "weapon_name": "red_1_fox3_3",
+          "weapon_side": "red",
+          "weapon_type": "MEDIUM_RANGE_RADAR_MISSILE"
+        }
+      },
+      "terminal_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\missile_outcomes.json",
+        "json_key": "red_1_fox3_3"
+      },
+      "diagnosis": "unconfirmed: miss event alone does not distinguish energy, guidance or target evasion"
+    },
+    {
+      "missile": "red_1_fox3_4",
+      "shooter": "red_1",
+      "target": "blue_2",
+      "time": 510.0,
+      "altitude_m": 9000.362855882384,
+      "speed_mps": 339.01442286644067,
+      "radar_range_m": 52153.57240029314,
+      "launch_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\frames.jsonl",
+        "line": 509
+      },
+      "decision_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\red.jsonl",
+        "line": 510
+      },
+      "authoritative_terminal": {
+        "first_seen": 510.0,
+        "last_seen": 567.0,
+        "last_speed": 413.7621455039776,
+        "age": 58.0,
+        "outcome": "missed",
+        "event": {
+          "commander_name": "red_1",
+          "end_velocity": 408.4531325309598,
+          "f_pole_distance": 66871.17063625035,
+          "firing_platform": "red_1",
+          "message_type": "missed",
+          "miss_distance": 8521.273252884055,
+          "self_id": 3,
+          "self_name": "red_1",
+          "self_side": "red",
+          "self_type": "RED_FIGHTER_PM6",
+          "target_id": 2,
+          "target_name": "blue_2",
+          "target_platform_name": "blue_2",
+          "target_side": "blue",
+          "target_type": "BLUE_FIGHTER_PM6",
+          "time": 567.4499999999501,
+          "weapon_id": 15,
+          "weapon_name": "red_1_fox3_4",
+          "weapon_side": "red",
+          "weapon_type": "MEDIUM_RANGE_RADAR_MISSILE"
+        }
+      },
+      "terminal_evidence": {
+        "file": "experiments\\20261129_202442_cr88_follow62_screen\\002_SkateGuard_v3_6_0_red\\missile_outcomes.json",
+        "json_key": "red_1_fox3_4"
+      },
+      "diagnosis": "unconfirmed: miss event alone does not distinguish energy, guidance or target evasion"
+    }
+  ]
+}

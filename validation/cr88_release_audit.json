@@ -1,0 +1,47 @@
+{
+  "tests": [
+    {
+      "command": "python scripts/test_cr88_follow.py ",
+      "exit_code": 0,
+      "output": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 0.021s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_cr83.py ",
+      "exit_code": 0,
+      "output": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 0.019s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_agent.py ",
+      "exit_code": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.005s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_maneuver_contract.py ",
+      "exit_code": 0,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/test_terminal_rules.py ",
+      "exit_code": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nOK\n"
+    }
+  ],
+  "executed_checks": 69,
+  "baseline_strategy_difference_detected": {
+    "command": "python scripts/test_cr88_follow.py FollowChecks.test_hot_followup_60km_legal_without_pending_or_coverage",
+    "exit_code": 1,
+    "output": "F\n======================================================================\nFAIL: test_hot_followup_60km_legal_without_pending_or_coverage (__main__.FollowChecks.test_hot_followup_60km_legal_without_pending_or_coverage)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\bvrprogram\\scripts\\test_cr88_follow.py\", line 18, in test_hot_followup_60km_legal_without_pending_or_coverage\n    self.assertTrue(f.shot_window('red_1')[0])\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  "only_behavioral_diff": "focus.FOLLOW 54000 ->62000",
+  "source_snapshots_verified": [
+    "experiments\\20261129_202442_cr88_follow62_screen",
+    "experiments\\20261129_202530_cr88_follow62_holdout"
+  ],
+  "historical_archive_hashes_unchanged": true,
+  "package": {
+    "path": "dist\\CR8.8_candidate.zip",
+    "bytes": 41341,
+    "sha256": "f74a923d3de7920569f68a92aef5800e119e05bd2f4ac0d8b21ce958563ff59e",
+    "crc_ok": true
+  }
+}

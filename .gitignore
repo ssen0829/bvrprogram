@@ -27,3 +27,4 @@ scripts/platform_sync/state/
 
 # Curated, credential-checked evidence shards for teammate presentation analysis.
 !handoff/presentation_materials/evidence/*.zip
+!archive/final_evidence/*.zip
