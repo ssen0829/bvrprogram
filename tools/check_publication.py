@@ -39,6 +39,16 @@ def main():
     row=next(r for r in records if r['player_id']==225)
     assert row['simulation_rank']==5 and row['simulation_elo']==1703.46
     assert len(list((ROOT/'agent').rglob('player.py')))==1
+    history=json.loads((ROOT/'data/elo_history.json').read_text(encoding='utf-8'))
+    finals={r['player_id']:r for r in records}
+    for series in history['series']:
+        matches=series['matches'];final=finals[series['player_id']]
+        assert len(matches)==series['record_count']==final['online_matches']
+        assert matches[0]['elo_before']==1500
+        assert matches[-1]['elo_after']==final['online_elo']==series['final_elo']
+        assert [m['game']for m in matches]==list(range(1,len(matches)+1))
+        assert len({m['match_id']for m in matches})==len(matches)
+        assert all(abs(b['elo_after']-a['elo_before'])<.03 for b,a in zip(matches,matches[1:]))
     print(json.dumps(dict(public_files=len(paths),frozen_source_verified=True,local_markdown_links_valid=True,
                          common_secret_patterns_found=False,scope='Current working tree only; Git history not rewritten.')))
 

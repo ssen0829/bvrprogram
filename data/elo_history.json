@@ -1,0 +1,3799 @@
+{
+  "source": "https://race.we-taos.com/api/matches/",
+  "source_snapshot_queried_at_utc": "2026-11-29T18:15:32.860412+00:00",
+  "source_snapshot_sha256": "880e9315021df03dfd644ee27dab5f4c02b184198f29490d9cb2f1e8276925d4",
+  "order": "Ascending platform match ID; X axis is each Player own scored match index.",
+  "exclusions": "Self-play and unfinished/missing-score rows excluded. Recorded platform faults retained and flagged; curve describes ratings, not fault-free performance.",
+  "series": [
+    {
+      "version": "CR8.1",
+      "player_id": 162,
+      "initial_elo": 1500.0,
+      "final_elo": 1862.26,
+      "record_count": 154,
+      "continuous": true,
+      "matches": [
+        {
+          "game": 1,
+          "match_id": 7882,
+          "created_at_utc": "2026-11-28T15:40:27.636194",
+          "side": "blue",
+          "elo_before": 1500.0,
+          "elo_after": 1519.32,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 2,
+          "match_id": 7887,
+          "created_at_utc": "2026-11-28T15:41:08.815577",
+          "side": "red",
+          "elo_before": 1519.32,
+          "elo_after": 1551.27,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 3,
+          "match_id": 7888,
+          "created_at_utc": "2026-11-28T15:41:11.284207",
+          "side": "red",
+          "elo_before": 1551.27,
+          "elo_after": 1566.1,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 4,
+          "match_id": 7889,
+          "created_at_utc": "2026-11-28T15:41:12.723157",
+          "side": "blue",
+          "elo_before": 1566.1,
+          "elo_after": 1592.91,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 5,
+          "match_id": 7893,
+          "created_at_utc": "2026-11-28T15:42:01.044298",
+          "side": "blue",
+          "elo_before": 1592.91,
+          "elo_after": 1593.59,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 6,
+          "match_id": 7894,
+          "created_at_utc": "2026-11-28T15:42:01.149829",
+          "side": "red",
+          "elo_before": 1593.59,
+          "elo_after": 1619.54,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 7,
+          "match_id": 7895,
+          "created_at_utc": "2026-11-28T15:42:01.230062",
+          "side": "red",
+          "elo_before": 1619.54,
+          "elo_after": 1600.77,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 8,
+          "match_id": 7899,
+          "created_at_utc": "2026-11-28T15:42:37.601356",
+          "side": "red",
+          "elo_before": 1600.77,
+          "elo_after": 1626.17,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 9,
+          "match_id": 7900,
+          "created_at_utc": "2026-11-28T15:42:39.630885",
+          "side": "red",
+          "elo_before": 1626.17,
+          "elo_after": 1651.51,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 10,
+          "match_id": 7901,
+          "created_at_utc": "2026-11-28T15:42:44.649241",
+          "side": "red",
+          "elo_before": 1651.51,
+          "elo_after": 1649.57,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 11,
+          "match_id": 7905,
+          "created_at_utc": "2026-11-28T15:43:13.002382",
+          "side": "blue",
+          "elo_before": 1649.57,
+          "elo_after": 1645.07,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 12,
+          "match_id": 7906,
+          "created_at_utc": "2026-11-28T15:43:19.657454",
+          "side": "red",
+          "elo_before": 1645.07,
+          "elo_after": 1653.42,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 13,
+          "match_id": 7907,
+          "created_at_utc": "2026-11-28T15:43:25.741700",
+          "side": "blue",
+          "elo_before": 1653.42,
+          "elo_after": 1660.2,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 14,
+          "match_id": 7914,
+          "created_at_utc": "2026-11-28T15:44:21.543529",
+          "side": "blue",
+          "elo_before": 1660.2,
+          "elo_after": 1671.83,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 15,
+          "match_id": 7915,
+          "created_at_utc": "2026-11-28T15:44:25.269001",
+          "side": "blue",
+          "elo_before": 1671.83,
+          "elo_after": 1678.91,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 16,
+          "match_id": 7916,
+          "created_at_utc": "2026-11-28T15:44:33.138390",
+          "side": "red",
+          "elo_before": 1678.91,
+          "elo_after": 1682.31,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 17,
+          "match_id": 7923,
+          "created_at_utc": "2026-11-28T15:45:25.470414",
+          "side": "blue",
+          "elo_before": 1682.31,
+          "elo_after": 1690.08,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 18,
+          "match_id": 7924,
+          "created_at_utc": "2026-11-28T15:45:34.170545",
+          "side": "red",
+          "elo_before": 1690.08,
+          "elo_after": 1685.74,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 19,
+          "match_id": 7925,
+          "created_at_utc": "2026-11-28T15:45:40.807154",
+          "side": "red",
+          "elo_before": 1685.74,
+          "elo_after": 1694.88,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 20,
+          "match_id": 7932,
+          "created_at_utc": "2026-11-28T15:46:21.963348",
+          "side": "blue",
+          "elo_before": 1694.88,
+          "elo_after": 1688.82,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 21,
+          "match_id": 7933,
+          "created_at_utc": "2026-11-28T15:46:42.011668",
+          "side": "red",
+          "elo_before": 1688.82,
+          "elo_after": 1644.16,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 22,
+          "match_id": 7934,
+          "created_at_utc": "2026-11-28T15:46:43.811090",
+          "side": "red",
+          "elo_before": 1644.16,
+          "elo_after": 1638.72,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 23,
+          "match_id": 7941,
+          "created_at_utc": "2026-11-28T15:47:37.557232",
+          "side": "red",
+          "elo_before": 1638.72,
+          "elo_after": 1618.78,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 24,
+          "match_id": 7942,
+          "created_at_utc": "2026-11-28T15:47:47.663634",
+          "side": "blue",
+          "elo_before": 1618.78,
+          "elo_after": 1642.88,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 25,
+          "match_id": 7943,
+          "created_at_utc": "2026-11-28T15:47:57.338096",
+          "side": "blue",
+          "elo_before": 1642.88,
+          "elo_after": 1623.9,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 26,
+          "match_id": 7944,
+          "created_at_utc": "2026-11-28T15:47:58.295896",
+          "side": "blue",
+          "elo_before": 1623.9,
+          "elo_after": 1631.45,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 27,
+          "match_id": 7949,
+          "created_at_utc": "2026-11-28T15:48:45.036634",
+          "side": "blue",
+          "elo_before": 1631.45,
+          "elo_after": 1640.2,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 28,
+          "match_id": 7951,
+          "created_at_utc": "2026-11-28T15:48:50.468824",
+          "side": "blue",
+          "elo_before": 1640.2,
+          "elo_after": 1654.06,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 29,
+          "match_id": 7953,
+          "created_at_utc": "2026-11-28T15:49:06.232901",
+          "side": "red",
+          "elo_before": 1654.06,
+          "elo_after": 1661.71,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 30,
+          "match_id": 7958,
+          "created_at_utc": "2026-11-28T15:49:38.510587",
+          "side": "blue",
+          "elo_before": 1661.71,
+          "elo_after": 1681.44,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 31,
+          "match_id": 7960,
+          "created_at_utc": "2026-11-28T15:49:51.430836",
+          "side": "red",
+          "elo_before": 1681.44,
+          "elo_after": 1691.85,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 32,
+          "match_id": 7962,
+          "created_at_utc": "2026-11-28T15:50:13.916838",
+          "side": "red",
+          "elo_before": 1691.85,
+          "elo_after": 1697.84,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 33,
+          "match_id": 7967,
+          "created_at_utc": "2026-11-28T15:50:40.488078",
+          "side": "red",
+          "elo_before": 1697.84,
+          "elo_after": 1692.7,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 34,
+          "match_id": 7968,
+          "created_at_utc": "2026-11-28T15:51:03.053203",
+          "side": "red",
+          "elo_before": 1692.7,
+          "elo_after": 1688.85,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 35,
+          "match_id": 7971,
+          "created_at_utc": "2026-11-28T15:51:23.529337",
+          "side": "blue",
+          "elo_before": 1688.85,
+          "elo_after": 1691.78,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 36,
+          "match_id": 7976,
+          "created_at_utc": "2026-11-28T15:51:54.060759",
+          "side": "blue",
+          "elo_before": 1691.78,
+          "elo_after": 1647.95,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 37,
+          "match_id": 7977,
+          "created_at_utc": "2026-11-28T15:52:00.614312",
+          "side": "blue",
+          "elo_before": 1647.95,
+          "elo_after": 1657.7,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 38,
+          "match_id": 7980,
+          "created_at_utc": "2026-11-28T15:52:22.918071",
+          "side": "blue",
+          "elo_before": 1657.7,
+          "elo_after": 1655.91,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 39,
+          "match_id": 7981,
+          "created_at_utc": "2026-11-28T15:52:33.880281",
+          "side": "red",
+          "elo_before": 1655.91,
+          "elo_after": 1660.47,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 40,
+          "match_id": 7985,
+          "created_at_utc": "2026-11-28T15:52:59.769007",
+          "side": "blue",
+          "elo_before": 1660.47,
+          "elo_after": 1671.38,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 41,
+          "match_id": 7986,
+          "created_at_utc": "2026-11-28T15:53:00.079000",
+          "side": "red",
+          "elo_before": 1671.38,
+          "elo_after": 1669.35,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 42,
+          "match_id": 7989,
+          "created_at_utc": "2026-11-28T15:53:25.170104",
+          "side": "blue",
+          "elo_before": 1669.35,
+          "elo_after": 1666.0,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 43,
+          "match_id": 8077,
+          "created_at_utc": "2026-11-28T16:03:59.895208",
+          "side": "blue",
+          "elo_before": 1666.0,
+          "elo_after": 1669.59,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 44,
+          "match_id": 8104,
+          "created_at_utc": "2026-11-28T16:07:01.899171",
+          "side": "blue",
+          "elo_before": 1669.59,
+          "elo_after": 1674.22,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 45,
+          "match_id": 8115,
+          "created_at_utc": "2026-11-28T16:08:05.228319",
+          "side": "red",
+          "elo_before": 1674.22,
+          "elo_after": 1689.28,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 46,
+          "match_id": 8126,
+          "created_at_utc": "2026-11-28T16:09:16.947576",
+          "side": "blue",
+          "elo_before": 1689.28,
+          "elo_after": 1695.58,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 47,
+          "match_id": 8133,
+          "created_at_utc": "2026-11-28T16:10:05.795006",
+          "side": "red",
+          "elo_before": 1695.58,
+          "elo_after": 1698.62,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 48,
+          "match_id": 8150,
+          "created_at_utc": "2026-11-28T16:11:57.727507",
+          "side": "red",
+          "elo_before": 1698.62,
+          "elo_after": 1700.46,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 49,
+          "match_id": 8159,
+          "created_at_utc": "2026-11-28T16:12:54.721880",
+          "side": "blue",
+          "elo_before": 1700.46,
+          "elo_after": 1715.46,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 50,
+          "match_id": 8203,
+          "created_at_utc": "2026-11-28T16:17:34.239633",
+          "side": "red",
+          "elo_before": 1715.46,
+          "elo_after": 1718.72,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 51,
+          "match_id": 8216,
+          "created_at_utc": "2026-11-28T16:18:53.504339",
+          "side": "red",
+          "elo_before": 1718.72,
+          "elo_after": 1729.33,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 52,
+          "match_id": 8244,
+          "created_at_utc": "2026-11-28T16:22:06.952244",
+          "side": "blue",
+          "elo_before": 1729.33,
+          "elo_after": 1738.75,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 53,
+          "match_id": 8438,
+          "created_at_utc": "2026-11-28T17:10:31.279595",
+          "side": "blue",
+          "elo_before": 1738.75,
+          "elo_after": 1749.65,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 54,
+          "match_id": 8463,
+          "created_at_utc": "2026-11-28T17:13:18.061897",
+          "side": "red",
+          "elo_before": 1749.65,
+          "elo_after": 1760.82,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 55,
+          "match_id": 8475,
+          "created_at_utc": "2026-11-28T17:14:40.360177",
+          "side": "blue",
+          "elo_before": 1760.82,
+          "elo_after": 1754.92,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 56,
+          "match_id": 8482,
+          "created_at_utc": "2026-11-28T17:15:25.628910",
+          "side": "red",
+          "elo_before": 1754.92,
+          "elo_after": 1760.13,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 57,
+          "match_id": 8490,
+          "created_at_utc": "2026-11-28T17:16:16.791381",
+          "side": "blue",
+          "elo_before": 1760.13,
+          "elo_after": 1754.26,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 58,
+          "match_id": 8497,
+          "created_at_utc": "2026-11-28T17:17:07.403946",
+          "side": "blue",
+          "elo_before": 1754.26,
+          "elo_after": 1793.63,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 59,
+          "match_id": 8505,
+          "created_at_utc": "2026-11-28T17:17:56.172781",
+          "side": "red",
+          "elo_before": 1793.63,
+          "elo_after": 1798.3,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 60,
+          "match_id": 8508,
+          "created_at_utc": "2026-11-28T17:18:15.302266",
+          "side": "blue",
+          "elo_before": 1798.3,
+          "elo_after": 1791.35,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 61,
+          "match_id": 8509,
+          "created_at_utc": "2026-11-28T17:18:30.431331",
+          "side": "red",
+          "elo_before": 1791.35,
+          "elo_after": 1796.09,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 62,
+          "match_id": 8510,
+          "created_at_utc": "2026-11-28T17:18:45.242288",
+          "side": "blue",
+          "elo_before": 1796.09,
+          "elo_after": 1789.27,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 63,
+          "match_id": 8511,
+          "created_at_utc": "2026-11-28T17:18:59.360131",
+          "side": "red",
+          "elo_before": 1789.27,
+          "elo_after": 1794.07,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 64,
+          "match_id": 8512,
+          "created_at_utc": "2026-11-28T17:19:14.341883",
+          "side": "blue",
+          "elo_before": 1794.07,
+          "elo_after": 1787.38,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 65,
+          "match_id": 8513,
+          "created_at_utc": "2026-11-28T17:19:28.613325",
+          "side": "red",
+          "elo_before": 1787.38,
+          "elo_after": 1792.23,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 66,
+          "match_id": 8514,
+          "created_at_utc": "2026-11-28T17:19:43.905244",
+          "side": "blue",
+          "elo_before": 1792.23,
+          "elo_after": 1810.17,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 67,
+          "match_id": 8515,
+          "created_at_utc": "2026-11-28T17:19:57.879275",
+          "side": "red",
+          "elo_before": 1810.17,
+          "elo_after": 1810.32,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 68,
+          "match_id": 8516,
+          "created_at_utc": "2026-11-28T17:20:13.188929",
+          "side": "blue",
+          "elo_before": 1810.32,
+          "elo_after": 1826.61,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 69,
+          "match_id": 8517,
+          "created_at_utc": "2026-11-28T17:20:27.595234",
+          "side": "blue",
+          "elo_before": 1826.61,
+          "elo_after": 1827.12,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 70,
+          "match_id": 8518,
+          "created_at_utc": "2026-11-28T17:20:42.517800",
+          "side": "red",
+          "elo_before": 1827.12,
+          "elo_after": 1826.5,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 71,
+          "match_id": 8519,
+          "created_at_utc": "2026-11-28T17:20:58.009835",
+          "side": "red",
+          "elo_before": 1826.5,
+          "elo_after": 1811.5,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 72,
+          "match_id": 8520,
+          "created_at_utc": "2026-11-28T17:21:12.182684",
+          "side": "blue",
+          "elo_before": 1811.5,
+          "elo_after": 1829.33,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 73,
+          "match_id": 8521,
+          "created_at_utc": "2026-11-28T17:21:27.600829",
+          "side": "blue",
+          "elo_before": 1829.33,
+          "elo_after": 1844.02,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 74,
+          "match_id": 8522,
+          "created_at_utc": "2026-11-28T17:21:42.047772",
+          "side": "blue",
+          "elo_before": 1844.02,
+          "elo_after": 1844.46,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 75,
+          "match_id": 8523,
+          "created_at_utc": "2026-11-28T17:21:56.699860",
+          "side": "red",
+          "elo_before": 1844.46,
+          "elo_after": 1844.21,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 76,
+          "match_id": 8524,
+          "created_at_utc": "2026-11-28T17:22:12.165495",
+          "side": "red",
+          "elo_before": 1844.21,
+          "elo_after": 1829.06,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 77,
+          "match_id": 8525,
+          "created_at_utc": "2026-11-28T17:22:26.281741",
+          "side": "blue",
+          "elo_before": 1829.06,
+          "elo_after": 1845.28,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 78,
+          "match_id": 8526,
+          "created_at_utc": "2026-11-28T17:22:41.724798",
+          "side": "blue",
+          "elo_before": 1845.28,
+          "elo_after": 1846.03,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 79,
+          "match_id": 8527,
+          "created_at_utc": "2026-11-28T17:22:55.391312",
+          "side": "red",
+          "elo_before": 1846.03,
+          "elo_after": 1845.38,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 80,
+          "match_id": 8528,
+          "created_at_utc": "2026-11-28T17:23:09.743787",
+          "side": "red",
+          "elo_before": 1845.38,
+          "elo_after": 1830.84,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 81,
+          "match_id": 8529,
+          "created_at_utc": "2026-11-28T17:23:24.100596",
+          "side": "blue",
+          "elo_before": 1830.84,
+          "elo_after": 1817.15,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 82,
+          "match_id": 8530,
+          "created_at_utc": "2026-11-28T17:23:38.246445",
+          "side": "blue",
+          "elo_before": 1817.15,
+          "elo_after": 1833.2,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 83,
+          "match_id": 8531,
+          "created_at_utc": "2026-11-28T17:23:53.470921",
+          "side": "blue",
+          "elo_before": 1833.2,
+          "elo_after": 1819.41,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 84,
+          "match_id": 8532,
+          "created_at_utc": "2026-11-28T17:24:07.900426",
+          "side": "blue",
+          "elo_before": 1819.41,
+          "elo_after": 1821.05,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 85,
+          "match_id": 8533,
+          "created_at_utc": "2026-11-28T17:24:22.566000",
+          "side": "red",
+          "elo_before": 1821.05,
+          "elo_after": 1820.62,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 86,
+          "match_id": 8534,
+          "created_at_utc": "2026-11-28T17:24:36.987162",
+          "side": "red",
+          "elo_before": 1820.62,
+          "elo_after": 1807.77,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 87,
+          "match_id": 8535,
+          "created_at_utc": "2026-11-28T17:24:52.043252",
+          "side": "red",
+          "elo_before": 1807.77,
+          "elo_after": 1809.74,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 88,
+          "match_id": 8536,
+          "created_at_utc": "2026-11-28T17:25:07.163850",
+          "side": "blue",
+          "elo_before": 1809.74,
+          "elo_after": 1825.41,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 89,
+          "match_id": 8537,
+          "created_at_utc": "2026-11-28T17:25:21.586616",
+          "side": "blue",
+          "elo_before": 1825.41,
+          "elo_after": 1812.49,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 90,
+          "match_id": 8538,
+          "created_at_utc": "2026-11-28T17:25:34.094118",
+          "side": "red",
+          "elo_before": 1812.49,
+          "elo_after": 1842.1,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 91,
+          "match_id": 8539,
+          "created_at_utc": "2026-11-28T17:25:48.325945",
+          "side": "blue",
+          "elo_before": 1842.1,
+          "elo_after": 1827.18,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 92,
+          "match_id": 8540,
+          "created_at_utc": "2026-11-28T17:26:01.863979",
+          "side": "red",
+          "elo_before": 1827.18,
+          "elo_after": 1854.84,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 93,
+          "match_id": 8541,
+          "created_at_utc": "2026-11-28T17:26:16.333681",
+          "side": "blue",
+          "elo_before": 1854.84,
+          "elo_after": 1855.94,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 94,
+          "match_id": 8542,
+          "created_at_utc": "2026-11-28T17:26:31.550254",
+          "side": "blue",
+          "elo_before": 1855.94,
+          "elo_after": 1839.8,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 95,
+          "match_id": 8543,
+          "created_at_utc": "2026-11-28T17:26:45.099492",
+          "side": "red",
+          "elo_before": 1839.8,
+          "elo_after": 1865.82,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 96,
+          "match_id": 8544,
+          "created_at_utc": "2026-11-28T17:26:59.521094",
+          "side": "red",
+          "elo_before": 1865.82,
+          "elo_after": 1851.47,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 97,
+          "match_id": 8545,
+          "created_at_utc": "2026-11-28T17:27:14.539917",
+          "side": "red",
+          "elo_before": 1851.47,
+          "elo_after": 1852.71,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 98,
+          "match_id": 8546,
+          "created_at_utc": "2026-11-28T17:27:28.748592",
+          "side": "blue",
+          "elo_before": 1852.71,
+          "elo_after": 1836.26,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 99,
+          "match_id": 8547,
+          "created_at_utc": "2026-11-28T17:27:42.207561",
+          "side": "red",
+          "elo_before": 1836.26,
+          "elo_after": 1861.86,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 100,
+          "match_id": 8548,
+          "created_at_utc": "2026-11-28T17:27:57.456621",
+          "side": "blue",
+          "elo_before": 1861.86,
+          "elo_after": 1847.82,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 101,
+          "match_id": 8549,
+          "created_at_utc": "2026-11-28T17:28:11.637033",
+          "side": "blue",
+          "elo_before": 1847.82,
+          "elo_after": 1831.18,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 102,
+          "match_id": 8550,
+          "created_at_utc": "2026-11-28T17:28:25.099180",
+          "side": "red",
+          "elo_before": 1831.18,
+          "elo_after": 1856.52,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 103,
+          "match_id": 8551,
+          "created_at_utc": "2026-11-28T17:28:37.770218",
+          "side": "blue",
+          "elo_before": 1856.52,
+          "elo_after": 1888.43,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 104,
+          "match_id": 8552,
+          "created_at_utc": "2026-11-28T17:28:52.660193",
+          "side": "red",
+          "elo_before": 1888.43,
+          "elo_after": 1890.46,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 105,
+          "match_id": 8553,
+          "created_at_utc": "2026-11-28T17:29:07.715999",
+          "side": "red",
+          "elo_before": 1890.46,
+          "elo_after": 1888.13,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 106,
+          "match_id": 8554,
+          "created_at_utc": "2026-11-28T17:29:22.409612",
+          "side": "red",
+          "elo_before": 1888.13,
+          "elo_after": 1885.86,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 107,
+          "match_id": 8555,
+          "created_at_utc": "2026-11-28T17:29:37.394772",
+          "side": "red",
+          "elo_before": 1885.86,
+          "elo_after": 1886.62,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 108,
+          "match_id": 8556,
+          "created_at_utc": "2026-11-28T17:29:51.359020",
+          "side": "red",
+          "elo_before": 1886.62,
+          "elo_after": 1887.92,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 109,
+          "match_id": 8557,
+          "created_at_utc": "2026-11-28T17:30:05.027318",
+          "side": "blue",
+          "elo_before": 1887.92,
+          "elo_after": 1917.91,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 110,
+          "match_id": 8558,
+          "created_at_utc": "2026-11-28T17:30:19.582700",
+          "side": "blue",
+          "elo_before": 1917.91,
+          "elo_after": 1901.91,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 111,
+          "match_id": 8559,
+          "created_at_utc": "2026-11-28T17:30:34.904359",
+          "side": "blue",
+          "elo_before": 1901.91,
+          "elo_after": 1912.87,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 112,
+          "match_id": 8560,
+          "created_at_utc": "2026-11-28T17:30:49.005167",
+          "side": "blue",
+          "elo_before": 1912.87,
+          "elo_after": 1923.4,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 113,
+          "match_id": 8561,
+          "created_at_utc": "2026-11-28T17:31:02.782001",
+          "side": "red",
+          "elo_before": 1923.4,
+          "elo_after": 1923.64,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 114,
+          "match_id": 8562,
+          "created_at_utc": "2026-11-28T17:31:16.992845",
+          "side": "blue",
+          "elo_before": 1923.64,
+          "elo_after": 1908.11,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 115,
+          "match_id": 8563,
+          "created_at_utc": "2026-11-28T17:31:30.436852",
+          "side": "blue",
+          "elo_before": 1908.11,
+          "elo_after": 1934.46,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 116,
+          "match_id": 8564,
+          "created_at_utc": "2026-11-28T17:31:44.071990",
+          "side": "red",
+          "elo_before": 1934.46,
+          "elo_after": 1934.74,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 117,
+          "match_id": 8565,
+          "created_at_utc": "2026-11-28T17:31:57.519738",
+          "side": "blue",
+          "elo_before": 1934.74,
+          "elo_after": 1959.53,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 118,
+          "match_id": 8566,
+          "created_at_utc": "2026-11-28T17:32:12.347469",
+          "side": "red",
+          "elo_before": 1959.53,
+          "elo_after": 1959.29,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 119,
+          "match_id": 8567,
+          "created_at_utc": "2026-11-28T17:32:26.119232",
+          "side": "red",
+          "elo_before": 1959.29,
+          "elo_after": 1955.45,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 120,
+          "match_id": 8568,
+          "created_at_utc": "2026-11-28T17:32:39.623456",
+          "side": "red",
+          "elo_before": 1955.45,
+          "elo_after": 1951.7,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 121,
+          "match_id": 8569,
+          "created_at_utc": "2026-11-28T17:32:53.179393",
+          "side": "red",
+          "elo_before": 1951.7,
+          "elo_after": 1950.88,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 122,
+          "match_id": 8570,
+          "created_at_utc": "2026-11-28T17:33:06.891292",
+          "side": "red",
+          "elo_before": 1950.88,
+          "elo_after": 1950.2,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 123,
+          "match_id": 8571,
+          "created_at_utc": "2026-11-28T17:33:22.099698",
+          "side": "blue",
+          "elo_before": 1950.2,
+          "elo_after": 1958.99,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 124,
+          "match_id": 8572,
+          "created_at_utc": "2026-11-28T17:33:35.635803",
+          "side": "blue",
+          "elo_before": 1958.99,
+          "elo_after": 1980.08,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 125,
+          "match_id": 8573,
+          "created_at_utc": "2026-11-28T17:33:49.031923",
+          "side": "blue",
+          "elo_before": 1980.08,
+          "elo_after": 2000.11,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 126,
+          "match_id": 8574,
+          "created_at_utc": "2026-11-28T17:34:03.895699",
+          "side": "red",
+          "elo_before": 2000.11,
+          "elo_after": 1995.51,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 127,
+          "match_id": 8575,
+          "created_at_utc": "2026-11-28T17:34:18.620580",
+          "side": "red",
+          "elo_before": 1995.51,
+          "elo_after": 1993.27,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 128,
+          "match_id": 8576,
+          "created_at_utc": "2026-11-28T17:34:32.259658",
+          "side": "red",
+          "elo_before": 1993.27,
+          "elo_after": 1991.22,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 129,
+          "match_id": 8577,
+          "created_at_utc": "2026-11-28T17:34:44.785372",
+          "side": "blue",
+          "elo_before": 1991.22,
+          "elo_after": 2008.92,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 130,
+          "match_id": 8578,
+          "created_at_utc": "2026-11-28T17:34:58.284727",
+          "side": "blue",
+          "elo_before": 2008.92,
+          "elo_after": 2025.89,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 131,
+          "match_id": 8579,
+          "created_at_utc": "2026-11-28T17:35:13.015964",
+          "side": "red",
+          "elo_before": 2025.89,
+          "elo_after": 2022.72,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 132,
+          "match_id": 8580,
+          "created_at_utc": "2026-11-28T17:35:26.728106",
+          "side": "red",
+          "elo_before": 2022.72,
+          "elo_after": 2019.75,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 133,
+          "match_id": 8581,
+          "created_at_utc": "2026-11-28T17:35:39.239328",
+          "side": "blue",
+          "elo_before": 2019.75,
+          "elo_after": 2034.78,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 134,
+          "match_id": 8582,
+          "created_at_utc": "2026-11-28T17:35:52.902915",
+          "side": "red",
+          "elo_before": 2034.78,
+          "elo_after": 2031.21,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 135,
+          "match_id": 11209,
+          "created_at_utc": "2026-11-29T14:30:15.594114",
+          "side": "red",
+          "elo_before": 2031.21,
+          "elo_after": 1992.96,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 136,
+          "match_id": 11320,
+          "created_at_utc": "2026-11-29T14:44:24.444626",
+          "side": "red",
+          "elo_before": 1992.96,
+          "elo_after": 2003.67,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 137,
+          "match_id": 11325,
+          "created_at_utc": "2026-11-29T14:45:05.583438",
+          "side": "blue",
+          "elo_before": 2003.67,
+          "elo_after": 2013.76,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 138,
+          "match_id": 11328,
+          "created_at_utc": "2026-11-29T14:45:22.820014",
+          "side": "red",
+          "elo_before": 2013.76,
+          "elo_after": 2023.07,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 139,
+          "match_id": 11329,
+          "created_at_utc": "2026-11-29T14:45:37.688934",
+          "side": "blue",
+          "elo_before": 2023.07,
+          "elo_after": 2031.69,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 140,
+          "match_id": 11330,
+          "created_at_utc": "2026-11-29T14:45:52.548244",
+          "side": "red",
+          "elo_before": 2031.69,
+          "elo_after": 2039.69,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 141,
+          "match_id": 11331,
+          "created_at_utc": "2026-11-29T14:46:06.406348",
+          "side": "blue",
+          "elo_before": 2039.69,
+          "elo_after": 2047.15,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 142,
+          "match_id": 11332,
+          "created_at_utc": "2026-11-29T14:46:20.245079",
+          "side": "red",
+          "elo_before": 2047.15,
+          "elo_after": 2054.13,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 143,
+          "match_id": 11333,
+          "created_at_utc": "2026-11-29T14:46:34.176901",
+          "side": "blue",
+          "elo_before": 2054.13,
+          "elo_after": 2060.69,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 144,
+          "match_id": 11337,
+          "created_at_utc": "2026-11-29T14:47:20.063447",
+          "side": "red",
+          "elo_before": 2060.69,
+          "elo_after": 2066.86,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 145,
+          "match_id": 11341,
+          "created_at_utc": "2026-11-29T14:47:43.793870",
+          "side": "blue",
+          "elo_before": 2066.86,
+          "elo_after": 2072.68,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 146,
+          "match_id": 11350,
+          "created_at_utc": "2026-11-29T14:48:39.959180",
+          "side": "blue",
+          "elo_before": 2072.68,
+          "elo_after": 2045.21,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 147,
+          "match_id": 11363,
+          "created_at_utc": "2026-11-29T14:50:09.604615",
+          "side": "red",
+          "elo_before": 2045.21,
+          "elo_after": 2007.16,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 148,
+          "match_id": 11367,
+          "created_at_utc": "2026-11-29T14:50:39.787137",
+          "side": "blue",
+          "elo_before": 2007.16,
+          "elo_after": 1984.39,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 149,
+          "match_id": 11371,
+          "created_at_utc": "2026-11-29T14:51:03.172873",
+          "side": "red",
+          "elo_before": 1984.39,
+          "elo_after": 1952.95,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 150,
+          "match_id": 11379,
+          "created_at_utc": "2026-11-29T14:51:54.299183",
+          "side": "blue",
+          "elo_before": 1952.95,
+          "elo_after": 1935.51,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 151,
+          "match_id": 11391,
+          "created_at_utc": "2026-11-29T14:53:28.198032",
+          "side": "red",
+          "elo_before": 1935.51,
+          "elo_after": 1911.44,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 152,
+          "match_id": 11420,
+          "created_at_utc": "2026-11-29T14:57:47.483972",
+          "side": "blue",
+          "elo_before": 1911.44,
+          "elo_after": 1896.16,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 153,
+          "match_id": 11527,
+          "created_at_utc": "2026-11-29T15:10:50.039376",
+          "side": "red",
+          "elo_before": 1896.16,
+          "elo_after": 1874.75,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 154,
+          "match_id": 11555,
+          "created_at_utc": "2026-11-29T15:14:17.819976",
+          "side": "blue",
+          "elo_before": 1874.75,
+          "elo_after": 1862.26,
+          "result": "loss",
+          "platform_fault_flagged": false
+        }
+      ]
+    },
+    {
+      "version": "CR8.4",
+      "player_id": 172,
+      "initial_elo": 1500.0,
+      "final_elo": 1889.12,
+      "record_count": 142,
+      "continuous": true,
+      "matches": [
+        {
+          "game": 1,
+          "match_id": 8424,
+          "created_at_utc": "2026-11-28T17:09:01.226360",
+          "side": "blue",
+          "elo_before": 1500.0,
+          "elo_after": 1498.74,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 2,
+          "match_id": 8428,
+          "created_at_utc": "2026-11-28T17:09:28.001830",
+          "side": "red",
+          "elo_before": 1498.74,
+          "elo_after": 1480.34,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 3,
+          "match_id": 8429,
+          "created_at_utc": "2026-11-28T17:09:31.209529",
+          "side": "blue",
+          "elo_before": 1480.34,
+          "elo_after": 1494.01,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 4,
+          "match_id": 8430,
+          "created_at_utc": "2026-11-28T17:09:37.650069",
+          "side": "red",
+          "elo_before": 1494.01,
+          "elo_after": 1522.73,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 5,
+          "match_id": 8434,
+          "created_at_utc": "2026-11-28T17:09:58.434061",
+          "side": "blue",
+          "elo_before": 1522.73,
+          "elo_after": 1539.5,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 6,
+          "match_id": 8435,
+          "created_at_utc": "2026-11-28T17:10:18.939618",
+          "side": "red",
+          "elo_before": 1539.5,
+          "elo_after": 1545.67,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 7,
+          "match_id": 8436,
+          "created_at_utc": "2026-11-28T17:10:21.386109",
+          "side": "red",
+          "elo_before": 1545.67,
+          "elo_after": 1551.22,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 8,
+          "match_id": 8439,
+          "created_at_utc": "2026-11-28T17:10:38.589003",
+          "side": "red",
+          "elo_before": 1551.22,
+          "elo_after": 1513.8,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 9,
+          "match_id": 8441,
+          "created_at_utc": "2026-11-28T17:10:52.556932",
+          "side": "blue",
+          "elo_before": 1513.8,
+          "elo_after": 1514.2,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 10,
+          "match_id": 8442,
+          "created_at_utc": "2026-11-28T17:10:55.358040",
+          "side": "blue",
+          "elo_before": 1514.2,
+          "elo_after": 1526.32,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 11,
+          "match_id": 8445,
+          "created_at_utc": "2026-11-28T17:11:18.900279",
+          "side": "blue",
+          "elo_before": 1526.32,
+          "elo_after": 1532.3,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 12,
+          "match_id": 8447,
+          "created_at_utc": "2026-11-28T17:11:35.038625",
+          "side": "red",
+          "elo_before": 1532.3,
+          "elo_after": 1555.78,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 13,
+          "match_id": 8448,
+          "created_at_utc": "2026-11-28T17:11:37.117578",
+          "side": "red",
+          "elo_before": 1555.78,
+          "elo_after": 1569.92,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 14,
+          "match_id": 8451,
+          "created_at_utc": "2026-11-28T17:11:57.890015",
+          "side": "blue",
+          "elo_before": 1569.92,
+          "elo_after": 1584.3,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 15,
+          "match_id": 8453,
+          "created_at_utc": "2026-11-28T17:12:16.471686",
+          "side": "red",
+          "elo_before": 1584.3,
+          "elo_after": 1610.3,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 16,
+          "match_id": 8454,
+          "created_at_utc": "2026-11-28T17:12:18.116653",
+          "side": "blue",
+          "elo_before": 1610.3,
+          "elo_after": 1623.54,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 17,
+          "match_id": 8456,
+          "created_at_utc": "2026-11-28T17:12:32.436520",
+          "side": "red",
+          "elo_before": 1623.54,
+          "elo_after": 1627.78,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 18,
+          "match_id": 8459,
+          "created_at_utc": "2026-11-28T17:12:55.391967",
+          "side": "blue",
+          "elo_before": 1627.78,
+          "elo_after": 1622.6,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 19,
+          "match_id": 8460,
+          "created_at_utc": "2026-11-28T17:13:00.945137",
+          "side": "red",
+          "elo_before": 1622.6,
+          "elo_after": 1626.12,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 20,
+          "match_id": 8462,
+          "created_at_utc": "2026-11-28T17:13:13.273537",
+          "side": "blue",
+          "elo_before": 1626.12,
+          "elo_after": 1641.91,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 21,
+          "match_id": 8465,
+          "created_at_utc": "2026-11-28T17:13:35.201866",
+          "side": "red",
+          "elo_before": 1641.91,
+          "elo_after": 1652.31,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 22,
+          "match_id": 8466,
+          "created_at_utc": "2026-11-28T17:13:35.594311",
+          "side": "red",
+          "elo_before": 1652.31,
+          "elo_after": 1658.78,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 23,
+          "match_id": 8468,
+          "created_at_utc": "2026-11-28T17:13:58.123331",
+          "side": "blue",
+          "elo_before": 1658.78,
+          "elo_after": 1670.31,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 24,
+          "match_id": 8471,
+          "created_at_utc": "2026-11-28T17:14:17.230930",
+          "side": "red",
+          "elo_before": 1670.31,
+          "elo_after": 1686.17,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 25,
+          "match_id": 8473,
+          "created_at_utc": "2026-11-28T17:14:20.914437",
+          "side": "red",
+          "elo_before": 1686.17,
+          "elo_after": 1683.22,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 26,
+          "match_id": 8474,
+          "created_at_utc": "2026-11-28T17:14:37.938863",
+          "side": "blue",
+          "elo_before": 1683.22,
+          "elo_after": 1698.97,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 27,
+          "match_id": 8477,
+          "created_at_utc": "2026-11-28T17:14:57.355433",
+          "side": "red",
+          "elo_before": 1698.97,
+          "elo_after": 1704.22,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 28,
+          "match_id": 8480,
+          "created_at_utc": "2026-11-28T17:15:09.365118",
+          "side": "blue",
+          "elo_before": 1704.22,
+          "elo_after": 1706.91,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 29,
+          "match_id": 8481,
+          "created_at_utc": "2026-11-28T17:15:20.849573",
+          "side": "blue",
+          "elo_before": 1706.91,
+          "elo_after": 1717.61,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 30,
+          "match_id": 8484,
+          "created_at_utc": "2026-11-28T17:15:36.829461",
+          "side": "red",
+          "elo_before": 1717.61,
+          "elo_after": 1731.75,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 31,
+          "match_id": 8487,
+          "created_at_utc": "2026-11-28T17:16:02.605308",
+          "side": "blue",
+          "elo_before": 1731.75,
+          "elo_after": 1733.81,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 32,
+          "match_id": 8488,
+          "created_at_utc": "2026-11-28T17:16:09.453948",
+          "side": "blue",
+          "elo_before": 1733.81,
+          "elo_after": 1735.75,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 33,
+          "match_id": 8491,
+          "created_at_utc": "2026-11-28T17:16:32.076630",
+          "side": "blue",
+          "elo_before": 1735.75,
+          "elo_after": 1731.92,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 34,
+          "match_id": 8494,
+          "created_at_utc": "2026-11-28T17:16:48.959582",
+          "side": "blue",
+          "elo_before": 1731.92,
+          "elo_after": 1743.32,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 35,
+          "match_id": 8495,
+          "created_at_utc": "2026-11-28T17:16:55.284662",
+          "side": "blue",
+          "elo_before": 1743.32,
+          "elo_after": 1747.24,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 36,
+          "match_id": 8498,
+          "created_at_utc": "2026-11-28T17:17:14.545612",
+          "side": "red",
+          "elo_before": 1747.24,
+          "elo_after": 1756.82,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 37,
+          "match_id": 8501,
+          "created_at_utc": "2026-11-28T17:17:33.590782",
+          "side": "blue",
+          "elo_before": 1756.82,
+          "elo_after": 1768.1,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 38,
+          "match_id": 8502,
+          "created_at_utc": "2026-11-28T17:17:34.628978",
+          "side": "red",
+          "elo_before": 1768.1,
+          "elo_after": 1777.3,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 39,
+          "match_id": 8504,
+          "created_at_utc": "2026-11-28T17:17:50.724415",
+          "side": "red",
+          "elo_before": 1777.3,
+          "elo_after": 1772.34,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 40,
+          "match_id": 8507,
+          "created_at_utc": "2026-11-28T17:18:11.461528",
+          "side": "red",
+          "elo_before": 1772.34,
+          "elo_after": 1767.66,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 41,
+          "match_id": 8641,
+          "created_at_utc": "2026-11-28T19:46:55.288036",
+          "side": "blue",
+          "elo_before": 1767.66,
+          "elo_after": 1779.5,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 42,
+          "match_id": 8645,
+          "created_at_utc": "2026-11-28T19:47:19.739416",
+          "side": "blue",
+          "elo_before": 1779.5,
+          "elo_after": 1763.63,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 43,
+          "match_id": 8649,
+          "created_at_utc": "2026-11-28T19:47:42.831923",
+          "side": "blue",
+          "elo_before": 1763.63,
+          "elo_after": 1789.87,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 44,
+          "match_id": 8654,
+          "created_at_utc": "2026-11-28T19:48:07.627577",
+          "side": "blue",
+          "elo_before": 1789.87,
+          "elo_after": 1793.31,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 45,
+          "match_id": 8659,
+          "created_at_utc": "2026-11-28T19:48:45.357923",
+          "side": "red",
+          "elo_before": 1793.31,
+          "elo_after": 1793.42,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 46,
+          "match_id": 8665,
+          "created_at_utc": "2026-11-28T19:49:14.327669",
+          "side": "blue",
+          "elo_before": 1793.42,
+          "elo_after": 1777.64,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 47,
+          "match_id": 8669,
+          "created_at_utc": "2026-11-28T19:49:38.727500",
+          "side": "blue",
+          "elo_before": 1777.64,
+          "elo_after": 1810.73,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 48,
+          "match_id": 8672,
+          "created_at_utc": "2026-11-28T19:49:57.590878",
+          "side": "red",
+          "elo_before": 1810.73,
+          "elo_after": 1810.8,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 49,
+          "match_id": 8673,
+          "created_at_utc": "2026-11-28T19:50:03.335893",
+          "side": "red",
+          "elo_before": 1810.8,
+          "elo_after": 1824.54,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 50,
+          "match_id": 8674,
+          "created_at_utc": "2026-11-28T19:50:10.122572",
+          "side": "blue",
+          "elo_before": 1824.54,
+          "elo_after": 1808.05,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 51,
+          "match_id": 8675,
+          "created_at_utc": "2026-11-28T19:50:22.496341",
+          "side": "blue",
+          "elo_before": 1808.05,
+          "elo_after": 1792.84,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 52,
+          "match_id": 8676,
+          "created_at_utc": "2026-11-28T19:50:36.297286",
+          "side": "red",
+          "elo_before": 1792.84,
+          "elo_after": 1793.7,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 53,
+          "match_id": 8677,
+          "created_at_utc": "2026-11-28T19:50:49.556938",
+          "side": "blue",
+          "elo_before": 1793.7,
+          "elo_after": 1779.34,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 54,
+          "match_id": 8678,
+          "created_at_utc": "2026-11-28T19:51:04.364048",
+          "side": "blue",
+          "elo_before": 1779.34,
+          "elo_after": 1800.27,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 55,
+          "match_id": 8679,
+          "created_at_utc": "2026-11-28T19:51:18.392351",
+          "side": "red",
+          "elo_before": 1800.27,
+          "elo_after": 1818.11,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 56,
+          "match_id": 8680,
+          "created_at_utc": "2026-11-28T19:51:30.759410",
+          "side": "blue",
+          "elo_before": 1818.11,
+          "elo_after": 1802.31,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 57,
+          "match_id": 8681,
+          "created_at_utc": "2026-11-28T19:51:44.775486",
+          "side": "red",
+          "elo_before": 1802.31,
+          "elo_after": 1819.96,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 58,
+          "match_id": 8682,
+          "created_at_utc": "2026-11-28T19:51:58.074125",
+          "side": "blue",
+          "elo_before": 1819.96,
+          "elo_after": 1803.99,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 59,
+          "match_id": 8683,
+          "created_at_utc": "2026-11-28T19:52:13.129361",
+          "side": "red",
+          "elo_before": 1803.99,
+          "elo_after": 1821.49,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 60,
+          "match_id": 8684,
+          "created_at_utc": "2026-11-28T19:52:26.972670",
+          "side": "red",
+          "elo_before": 1821.49,
+          "elo_after": 1822.01,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 61,
+          "match_id": 8685,
+          "created_at_utc": "2026-11-28T19:52:40.345872",
+          "side": "blue",
+          "elo_before": 1822.01,
+          "elo_after": 1805.88,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 62,
+          "match_id": 8686,
+          "created_at_utc": "2026-11-28T19:52:55.360282",
+          "side": "red",
+          "elo_before": 1805.88,
+          "elo_after": 1823.23,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 63,
+          "match_id": 8687,
+          "created_at_utc": "2026-11-28T19:53:08.637363",
+          "side": "blue",
+          "elo_before": 1823.23,
+          "elo_after": 1808.16,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 64,
+          "match_id": 8688,
+          "created_at_utc": "2026-11-28T19:53:20.936944",
+          "side": "blue",
+          "elo_before": 1808.16,
+          "elo_after": 1792.61,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 65,
+          "match_id": 8689,
+          "created_at_utc": "2026-11-28T19:53:35.011227",
+          "side": "red",
+          "elo_before": 1792.61,
+          "elo_after": 1810.48,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 66,
+          "match_id": 8690,
+          "created_at_utc": "2026-11-28T19:53:49.840230",
+          "side": "blue",
+          "elo_before": 1810.48,
+          "elo_after": 1829.28,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 67,
+          "match_id": 8691,
+          "created_at_utc": "2026-11-28T19:54:04.419486",
+          "side": "red",
+          "elo_before": 1829.28,
+          "elo_after": 1829.83,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 68,
+          "match_id": 8692,
+          "created_at_utc": "2026-11-28T19:54:18.324314",
+          "side": "blue",
+          "elo_before": 1829.83,
+          "elo_after": 1846.87,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 69,
+          "match_id": 8693,
+          "created_at_utc": "2026-11-28T19:54:33.050604",
+          "side": "red",
+          "elo_before": 1846.87,
+          "elo_after": 1847.14,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 70,
+          "match_id": 8694,
+          "created_at_utc": "2026-11-28T19:54:47.583756",
+          "side": "red",
+          "elo_before": 1847.14,
+          "elo_after": 1846.87,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 71,
+          "match_id": 8695,
+          "created_at_utc": "2026-11-28T19:55:02.487925",
+          "side": "blue",
+          "elo_before": 1846.87,
+          "elo_after": 1862.36,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 72,
+          "match_id": 8696,
+          "created_at_utc": "2026-11-28T19:55:15.997967",
+          "side": "red",
+          "elo_before": 1862.36,
+          "elo_after": 1862.52,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 73,
+          "match_id": 8697,
+          "created_at_utc": "2026-11-28T19:55:30.891529",
+          "side": "blue",
+          "elo_before": 1862.52,
+          "elo_after": 1878.82,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 74,
+          "match_id": 8698,
+          "created_at_utc": "2026-11-28T19:55:42.759688",
+          "side": "red",
+          "elo_before": 1878.82,
+          "elo_after": 1895.01,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 75,
+          "match_id": 8699,
+          "created_at_utc": "2026-11-28T19:55:57.803148",
+          "side": "red",
+          "elo_before": 1895.01,
+          "elo_after": 1881.35,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 76,
+          "match_id": 8700,
+          "created_at_utc": "2026-11-28T19:56:10.491828",
+          "side": "blue",
+          "elo_before": 1881.35,
+          "elo_after": 1904.35,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 77,
+          "match_id": 8701,
+          "created_at_utc": "2026-11-28T19:56:24.768740",
+          "side": "blue",
+          "elo_before": 1904.35,
+          "elo_after": 1905.61,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 78,
+          "match_id": 8702,
+          "created_at_utc": "2026-11-28T19:56:39.730226",
+          "side": "red",
+          "elo_before": 1905.61,
+          "elo_after": 1892.03,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 79,
+          "match_id": 8703,
+          "created_at_utc": "2026-11-28T19:56:54.028216",
+          "side": "blue",
+          "elo_before": 1892.03,
+          "elo_after": 1893.84,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 80,
+          "match_id": 8704,
+          "created_at_utc": "2026-11-28T19:57:09.051819",
+          "side": "red",
+          "elo_before": 1893.84,
+          "elo_after": 1881.3,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 81,
+          "match_id": 8705,
+          "created_at_utc": "2026-11-28T19:57:23.346361",
+          "side": "blue",
+          "elo_before": 1881.3,
+          "elo_after": 1883.57,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 82,
+          "match_id": 8706,
+          "created_at_utc": "2026-11-28T19:57:38.272077",
+          "side": "red",
+          "elo_before": 1883.57,
+          "elo_after": 1871.92,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 83,
+          "match_id": 8707,
+          "created_at_utc": "2026-11-28T19:57:52.656822",
+          "side": "blue",
+          "elo_before": 1871.92,
+          "elo_after": 1874.58,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 84,
+          "match_id": 8708,
+          "created_at_utc": "2026-11-28T19:58:06.646583",
+          "side": "red",
+          "elo_before": 1874.58,
+          "elo_after": 1863.69,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 85,
+          "match_id": 8709,
+          "created_at_utc": "2026-11-28T19:58:22.541219",
+          "side": "red",
+          "elo_before": 1863.69,
+          "elo_after": 1866.69,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 86,
+          "match_id": 8713,
+          "created_at_utc": "2026-11-28T19:58:47.360766",
+          "side": "blue",
+          "elo_before": 1866.69,
+          "elo_after": 1888.45,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 87,
+          "match_id": 8718,
+          "created_at_utc": "2026-11-28T19:59:08.360143",
+          "side": "red",
+          "elo_before": 1888.45,
+          "elo_after": 1890.42,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 88,
+          "match_id": 8722,
+          "created_at_utc": "2026-11-28T19:59:37.492567",
+          "side": "blue",
+          "elo_before": 1890.42,
+          "elo_after": 1910.2,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 89,
+          "match_id": 8726,
+          "created_at_utc": "2026-11-28T19:59:54.300159",
+          "side": "red",
+          "elo_before": 1910.2,
+          "elo_after": 1911.21,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 90,
+          "match_id": 8731,
+          "created_at_utc": "2026-11-28T20:00:29.259492",
+          "side": "blue",
+          "elo_before": 1911.21,
+          "elo_after": 1929.14,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 91,
+          "match_id": 8734,
+          "created_at_utc": "2026-11-28T20:00:48.806551",
+          "side": "red",
+          "elo_before": 1929.14,
+          "elo_after": 1929.28,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 92,
+          "match_id": 8739,
+          "created_at_utc": "2026-11-28T20:01:11.058572",
+          "side": "blue",
+          "elo_before": 1929.28,
+          "elo_after": 1945.55,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 93,
+          "match_id": 8742,
+          "created_at_utc": "2026-11-28T20:01:31.728862",
+          "side": "red",
+          "elo_before": 1945.55,
+          "elo_after": 1944.94,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 94,
+          "match_id": 8748,
+          "created_at_utc": "2026-11-28T20:02:08.644804",
+          "side": "red",
+          "elo_before": 1944.94,
+          "elo_after": 1942.19,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 95,
+          "match_id": 8754,
+          "created_at_utc": "2026-11-28T20:02:45.967294",
+          "side": "red",
+          "elo_before": 1942.19,
+          "elo_after": 1940.17,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 96,
+          "match_id": 8758,
+          "created_at_utc": "2026-11-28T20:03:05.736560",
+          "side": "red",
+          "elo_before": 1940.17,
+          "elo_after": 1951.84,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 97,
+          "match_id": 8762,
+          "created_at_utc": "2026-11-28T20:03:25.464948",
+          "side": "blue",
+          "elo_before": 1951.84,
+          "elo_after": 1962.16,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 98,
+          "match_id": 8764,
+          "created_at_utc": "2026-11-28T20:03:41.891783",
+          "side": "blue",
+          "elo_before": 1962.16,
+          "elo_after": 1973.36,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 99,
+          "match_id": 8765,
+          "created_at_utc": "2026-11-28T20:03:54.596653",
+          "side": "blue",
+          "elo_before": 1973.36,
+          "elo_after": 1988.11,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 100,
+          "match_id": 8766,
+          "created_at_utc": "2026-11-28T20:04:08.149518",
+          "side": "red",
+          "elo_before": 1988.11,
+          "elo_after": 1984.38,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 101,
+          "match_id": 8767,
+          "created_at_utc": "2026-11-28T20:04:21.663954",
+          "side": "red",
+          "elo_before": 1984.38,
+          "elo_after": 1981.3,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 102,
+          "match_id": 8768,
+          "created_at_utc": "2026-11-28T20:04:33.612564",
+          "side": "red",
+          "elo_before": 1981.3,
+          "elo_after": 1990.27,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 103,
+          "match_id": 8769,
+          "created_at_utc": "2026-11-28T20:04:47.420165",
+          "side": "blue",
+          "elo_before": 1990.27,
+          "elo_after": 1998.87,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 104,
+          "match_id": 8770,
+          "created_at_utc": "2026-11-28T20:05:02.286629",
+          "side": "blue",
+          "elo_before": 1998.87,
+          "elo_after": 2008.27,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 105,
+          "match_id": 8771,
+          "created_at_utc": "2026-11-28T20:05:14.980218",
+          "side": "blue",
+          "elo_before": 2008.27,
+          "elo_after": 2019.81,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 106,
+          "match_id": 8772,
+          "created_at_utc": "2026-11-28T20:05:28.535813",
+          "side": "red",
+          "elo_before": 2019.81,
+          "elo_after": 2015.46,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 107,
+          "match_id": 8773,
+          "created_at_utc": "2026-11-28T20:05:43.095759",
+          "side": "red",
+          "elo_before": 2015.46,
+          "elo_after": 2011.68,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 108,
+          "match_id": 8774,
+          "created_at_utc": "2026-11-28T20:05:54.997235",
+          "side": "red",
+          "elo_before": 2011.68,
+          "elo_after": 2018.88,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 109,
+          "match_id": 8775,
+          "created_at_utc": "2026-11-28T20:06:08.876365",
+          "side": "blue",
+          "elo_before": 2018.88,
+          "elo_after": 2027.33,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 110,
+          "match_id": 8776,
+          "created_at_utc": "2026-11-28T20:06:22.644396",
+          "side": "blue",
+          "elo_before": 2027.33,
+          "elo_after": 2037.07,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 111,
+          "match_id": 8777,
+          "created_at_utc": "2026-11-28T20:06:37.238040",
+          "side": "red",
+          "elo_before": 2037.07,
+          "elo_after": 2032.84,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 112,
+          "match_id": 8778,
+          "created_at_utc": "2026-11-28T20:06:50.149993",
+          "side": "red",
+          "elo_before": 2032.84,
+          "elo_after": 2038.89,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 113,
+          "match_id": 8779,
+          "created_at_utc": "2026-11-28T20:07:05.501736",
+          "side": "blue",
+          "elo_before": 2038.89,
+          "elo_after": 2033.79,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 114,
+          "match_id": 8780,
+          "created_at_utc": "2026-11-28T20:07:20.881588",
+          "side": "red",
+          "elo_before": 2033.79,
+          "elo_after": 2028.84,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 115,
+          "match_id": 8781,
+          "created_at_utc": "2026-11-28T20:07:36.194745",
+          "side": "blue",
+          "elo_before": 2028.84,
+          "elo_after": 2024.03,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 116,
+          "match_id": 8782,
+          "created_at_utc": "2026-11-28T20:07:50.485474",
+          "side": "red",
+          "elo_before": 2024.03,
+          "elo_after": 2019.36,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 117,
+          "match_id": 8783,
+          "created_at_utc": "2026-11-28T20:08:04.741687",
+          "side": "blue",
+          "elo_before": 2019.36,
+          "elo_after": 2014.84,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 118,
+          "match_id": 8784,
+          "created_at_utc": "2026-11-28T20:08:20.029693",
+          "side": "red",
+          "elo_before": 2014.84,
+          "elo_after": 2010.46,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 119,
+          "match_id": 8785,
+          "created_at_utc": "2026-11-28T20:08:34.327867",
+          "side": "blue",
+          "elo_before": 2010.46,
+          "elo_after": 2006.22,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 120,
+          "match_id": 8786,
+          "created_at_utc": "2026-11-28T20:08:48.596178",
+          "side": "red",
+          "elo_before": 2006.22,
+          "elo_after": 2002.13,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 121,
+          "match_id": 8787,
+          "created_at_utc": "2026-11-28T20:09:02.990737",
+          "side": "blue",
+          "elo_before": 2002.13,
+          "elo_after": 1998.18,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 122,
+          "match_id": 8788,
+          "created_at_utc": "2026-11-28T20:09:18.366179",
+          "side": "red",
+          "elo_before": 1998.18,
+          "elo_after": 1994.37,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 123,
+          "match_id": 11290,
+          "created_at_utc": "2026-11-29T14:40:59.170387",
+          "side": "red",
+          "elo_before": 1994.37,
+          "elo_after": 2006.63,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 124,
+          "match_id": 11303,
+          "created_at_utc": "2026-11-29T14:42:29.376978",
+          "side": "red",
+          "elo_before": 2006.63,
+          "elo_after": 2002.73,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 125,
+          "match_id": 11310,
+          "created_at_utc": "2026-11-29T14:43:18.659845",
+          "side": "blue",
+          "elo_before": 2002.73,
+          "elo_after": 1979.3,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 126,
+          "match_id": 11359,
+          "created_at_utc": "2026-11-29T14:49:40.615079",
+          "side": "blue",
+          "elo_before": 1979.3,
+          "elo_after": 1955.29,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 127,
+          "match_id": 11384,
+          "created_at_utc": "2026-11-29T14:52:28.770807",
+          "side": "red",
+          "elo_before": 1955.29,
+          "elo_after": 1978.17,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 128,
+          "match_id": 11387,
+          "created_at_utc": "2026-11-29T14:52:45.127169",
+          "side": "blue",
+          "elo_before": 1978.17,
+          "elo_after": 1959.35,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 129,
+          "match_id": 11392,
+          "created_at_utc": "2026-11-29T14:53:40.961211",
+          "side": "red",
+          "elo_before": 1959.35,
+          "elo_after": 1983.29,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 130,
+          "match_id": 11393,
+          "created_at_utc": "2026-11-29T14:53:54.512873",
+          "side": "blue",
+          "elo_before": 1983.29,
+          "elo_after": 1965.06,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 131,
+          "match_id": 11395,
+          "created_at_utc": "2026-11-29T14:54:22.601953",
+          "side": "red",
+          "elo_before": 1965.06,
+          "elo_after": 1986.99,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 132,
+          "match_id": 11396,
+          "created_at_utc": "2026-11-29T14:54:47.969111",
+          "side": "blue",
+          "elo_before": 1986.99,
+          "elo_after": 1967.63,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 133,
+          "match_id": 11405,
+          "created_at_utc": "2026-11-29T14:55:54.094881",
+          "side": "red",
+          "elo_before": 1967.63,
+          "elo_after": 1990.29,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 134,
+          "match_id": 11410,
+          "created_at_utc": "2026-11-29T14:56:26.441851",
+          "side": "blue",
+          "elo_before": 1990.29,
+          "elo_after": 1971.35,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 135,
+          "match_id": 11463,
+          "created_at_utc": "2026-11-29T15:03:01.532732",
+          "side": "red",
+          "elo_before": 1971.35,
+          "elo_after": 1967.68,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 136,
+          "match_id": 11477,
+          "created_at_utc": "2026-11-29T15:04:59.288848",
+          "side": "blue",
+          "elo_before": 1967.68,
+          "elo_after": 1945.49,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 137,
+          "match_id": 11489,
+          "created_at_utc": "2026-11-29T15:06:27.659778",
+          "side": "red",
+          "elo_before": 1945.49,
+          "elo_after": 1943.75,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 138,
+          "match_id": 11494,
+          "created_at_utc": "2026-11-29T15:07:15.077341",
+          "side": "blue",
+          "elo_before": 1943.75,
+          "elo_after": 1924.42,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 139,
+          "match_id": 11554,
+          "created_at_utc": "2026-11-29T15:14:03.990828",
+          "side": "red",
+          "elo_before": 1924.42,
+          "elo_after": 1922.45,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 140,
+          "match_id": 11560,
+          "created_at_utc": "2026-11-29T15:15:25.467068",
+          "side": "blue",
+          "elo_before": 1922.45,
+          "elo_after": 1904.95,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 141,
+          "match_id": 11561,
+          "created_at_utc": "2026-11-29T15:15:38.056383",
+          "side": "red",
+          "elo_before": 1904.95,
+          "elo_after": 1905.01,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 142,
+          "match_id": 11562,
+          "created_at_utc": "2026-11-29T15:15:52.293615",
+          "side": "blue",
+          "elo_before": 1905.01,
+          "elo_after": 1889.12,
+          "result": "loss",
+          "platform_fault_flagged": false
+        }
+      ]
+    },
+    {
+      "version": "CR8.7",
+      "player_id": 225,
+      "initial_elo": 1500.0,
+      "final_elo": 1574.76,
+      "record_count": 80,
+      "continuous": true,
+      "matches": [
+        {
+          "game": 1,
+          "match_id": 10847,
+          "created_at_utc": "2026-11-29T11:21:33.722074",
+          "side": "blue",
+          "elo_before": 1500.0,
+          "elo_after": 1500.49,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 2,
+          "match_id": 10850,
+          "created_at_utc": "2026-11-29T11:21:59.615960",
+          "side": "red",
+          "elo_before": 1500.49,
+          "elo_after": 1494.72,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 3,
+          "match_id": 10851,
+          "created_at_utc": "2026-11-29T11:21:59.967601",
+          "side": "red",
+          "elo_before": 1494.72,
+          "elo_after": 1495.32,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 4,
+          "match_id": 10852,
+          "created_at_utc": "2026-11-29T11:22:04.477936",
+          "side": "blue",
+          "elo_before": 1495.32,
+          "elo_after": 1514.14,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 5,
+          "match_id": 10853,
+          "created_at_utc": "2026-11-29T11:22:23.103206",
+          "side": "red",
+          "elo_before": 1514.14,
+          "elo_after": 1505.55,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 6,
+          "match_id": 10854,
+          "created_at_utc": "2026-11-29T11:22:24.021392",
+          "side": "red",
+          "elo_before": 1505.55,
+          "elo_after": 1510.05,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 7,
+          "match_id": 10855,
+          "created_at_utc": "2026-11-29T11:22:26.723726",
+          "side": "blue",
+          "elo_before": 1510.05,
+          "elo_after": 1515.11,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 8,
+          "match_id": 10856,
+          "created_at_utc": "2026-11-29T11:22:44.948955",
+          "side": "blue",
+          "elo_before": 1515.11,
+          "elo_after": 1493.74,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 9,
+          "match_id": 10857,
+          "created_at_utc": "2026-11-29T11:22:45.609255",
+          "side": "red",
+          "elo_before": 1493.74,
+          "elo_after": 1501.87,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 10,
+          "match_id": 10858,
+          "created_at_utc": "2026-11-29T11:22:48.552172",
+          "side": "red",
+          "elo_before": 1501.87,
+          "elo_after": 1517.92,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 11,
+          "match_id": 10859,
+          "created_at_utc": "2026-11-29T11:23:10.988848",
+          "side": "red",
+          "elo_before": 1517.92,
+          "elo_after": 1517.18,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 12,
+          "match_id": 10860,
+          "created_at_utc": "2026-11-29T11:23:12.520163",
+          "side": "red",
+          "elo_before": 1517.18,
+          "elo_after": 1538.23,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 13,
+          "match_id": 10861,
+          "created_at_utc": "2026-11-29T11:23:15.598251",
+          "side": "red",
+          "elo_before": 1538.23,
+          "elo_after": 1554.24,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 14,
+          "match_id": 10862,
+          "created_at_utc": "2026-11-29T11:23:29.860942",
+          "side": "blue",
+          "elo_before": 1554.24,
+          "elo_after": 1563.19,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 15,
+          "match_id": 10863,
+          "created_at_utc": "2026-11-29T11:23:33.608666",
+          "side": "red",
+          "elo_before": 1563.19,
+          "elo_after": 1572.76,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 16,
+          "match_id": 10864,
+          "created_at_utc": "2026-11-29T11:23:38.322900",
+          "side": "blue",
+          "elo_before": 1572.76,
+          "elo_after": 1583.31,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 17,
+          "match_id": 10865,
+          "created_at_utc": "2026-11-29T11:23:51.349237",
+          "side": "red",
+          "elo_before": 1583.31,
+          "elo_after": 1597.87,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 18,
+          "match_id": 10866,
+          "created_at_utc": "2026-11-29T11:23:53.310313",
+          "side": "red",
+          "elo_before": 1597.87,
+          "elo_after": 1600.04,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 19,
+          "match_id": 10867,
+          "created_at_utc": "2026-11-29T11:23:58.399839",
+          "side": "blue",
+          "elo_before": 1600.04,
+          "elo_after": 1601.6,
+          "result": "win",
+          "platform_fault_flagged": true
+        },
+        {
+          "game": 20,
+          "match_id": 10868,
+          "created_at_utc": "2026-11-29T11:24:12.372183",
+          "side": "red",
+          "elo_before": 1601.6,
+          "elo_after": 1605.27,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 21,
+          "match_id": 10869,
+          "created_at_utc": "2026-11-29T11:24:16.036426",
+          "side": "blue",
+          "elo_before": 1605.27,
+          "elo_after": 1603.69,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 22,
+          "match_id": 10870,
+          "created_at_utc": "2026-11-29T11:24:20.910229",
+          "side": "blue",
+          "elo_before": 1603.69,
+          "elo_after": 1614.53,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 23,
+          "match_id": 10871,
+          "created_at_utc": "2026-11-29T11:24:35.799912",
+          "side": "red",
+          "elo_before": 1614.53,
+          "elo_after": 1610.46,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 24,
+          "match_id": 10872,
+          "created_at_utc": "2026-11-29T11:24:39.846588",
+          "side": "blue",
+          "elo_before": 1610.46,
+          "elo_after": 1608.35,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 25,
+          "match_id": 10873,
+          "created_at_utc": "2026-11-29T11:24:41.680890",
+          "side": "red",
+          "elo_before": 1608.35,
+          "elo_after": 1609.83,
+          "result": "win",
+          "platform_fault_flagged": true
+        },
+        {
+          "game": 26,
+          "match_id": 10874,
+          "created_at_utc": "2026-11-29T11:24:58.721030",
+          "side": "blue",
+          "elo_before": 1609.83,
+          "elo_after": 1612.33,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 27,
+          "match_id": 10875,
+          "created_at_utc": "2026-11-29T11:25:04.317564",
+          "side": "red",
+          "elo_before": 1612.33,
+          "elo_after": 1607.84,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 28,
+          "match_id": 10876,
+          "created_at_utc": "2026-11-29T11:25:04.575428",
+          "side": "blue",
+          "elo_before": 1607.84,
+          "elo_after": 1595.85,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 29,
+          "match_id": 10877,
+          "created_at_utc": "2026-11-29T11:25:20.612627",
+          "side": "blue",
+          "elo_before": 1595.85,
+          "elo_after": 1606.97,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 30,
+          "match_id": 10878,
+          "created_at_utc": "2026-11-29T11:25:26.681756",
+          "side": "blue",
+          "elo_before": 1606.97,
+          "elo_after": 1582.3,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 31,
+          "match_id": 10879,
+          "created_at_utc": "2026-11-29T11:25:27.029595",
+          "side": "blue",
+          "elo_before": 1582.3,
+          "elo_after": 1593.49,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 32,
+          "match_id": 10880,
+          "created_at_utc": "2026-11-29T11:25:42.185392",
+          "side": "red",
+          "elo_before": 1593.49,
+          "elo_after": 1592.21,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 33,
+          "match_id": 10881,
+          "created_at_utc": "2026-11-29T11:25:48.401619",
+          "side": "blue",
+          "elo_before": 1592.21,
+          "elo_after": 1588.61,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 34,
+          "match_id": 10882,
+          "created_at_utc": "2026-11-29T11:25:49.549445",
+          "side": "red",
+          "elo_before": 1588.61,
+          "elo_after": 1587.02,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 35,
+          "match_id": 10883,
+          "created_at_utc": "2026-11-29T11:26:00.069059",
+          "side": "blue",
+          "elo_before": 1587.02,
+          "elo_after": 1590.91,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 36,
+          "match_id": 10884,
+          "created_at_utc": "2026-11-29T11:26:01.557858",
+          "side": "red",
+          "elo_before": 1590.91,
+          "elo_after": 1607.3,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 37,
+          "match_id": 10885,
+          "created_at_utc": "2026-11-29T11:26:09.708562",
+          "side": "red",
+          "elo_before": 1607.3,
+          "elo_after": 1604.16,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 38,
+          "match_id": 10886,
+          "created_at_utc": "2026-11-29T11:26:22.242410",
+          "side": "blue",
+          "elo_before": 1604.16,
+          "elo_after": 1601.56,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 39,
+          "match_id": 10887,
+          "created_at_utc": "2026-11-29T11:26:24.174760",
+          "side": "blue",
+          "elo_before": 1601.56,
+          "elo_after": 1601.74,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 40,
+          "match_id": 10888,
+          "created_at_utc": "2026-11-29T11:26:29.063668",
+          "side": "blue",
+          "elo_before": 1601.74,
+          "elo_after": 1583.86,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 41,
+          "match_id": 10905,
+          "created_at_utc": "2026-11-29T13:00:08.437196",
+          "side": "red",
+          "elo_before": 1583.86,
+          "elo_after": 1568.86,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 42,
+          "match_id": 10907,
+          "created_at_utc": "2026-11-29T13:00:20.239696",
+          "side": "blue",
+          "elo_before": 1568.86,
+          "elo_after": 1548.92,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 43,
+          "match_id": 10948,
+          "created_at_utc": "2026-11-29T13:20:48.265776",
+          "side": "red",
+          "elo_before": 1548.92,
+          "elo_after": 1546.89,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 44,
+          "match_id": 10954,
+          "created_at_utc": "2026-11-29T13:21:33.545876",
+          "side": "blue",
+          "elo_before": 1546.89,
+          "elo_after": 1558.75,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 45,
+          "match_id": 11000,
+          "created_at_utc": "2026-11-29T13:44:48.550328",
+          "side": "red",
+          "elo_before": 1558.75,
+          "elo_after": 1556.3,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 46,
+          "match_id": 11013,
+          "created_at_utc": "2026-11-29T13:46:13.229698",
+          "side": "blue",
+          "elo_before": 1556.3,
+          "elo_after": 1553.25,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 47,
+          "match_id": 11029,
+          "created_at_utc": "2026-11-29T13:51:35.079246",
+          "side": "red",
+          "elo_before": 1553.25,
+          "elo_after": 1552.72,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 48,
+          "match_id": 11046,
+          "created_at_utc": "2026-11-29T13:54:20.608926",
+          "side": "blue",
+          "elo_before": 1552.72,
+          "elo_after": 1551.07,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 49,
+          "match_id": 11080,
+          "created_at_utc": "2026-11-29T14:04:51.194053",
+          "side": "red",
+          "elo_before": 1551.07,
+          "elo_after": 1548.6,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 50,
+          "match_id": 11084,
+          "created_at_utc": "2026-11-29T14:05:27.052521",
+          "side": "blue",
+          "elo_before": 1548.6,
+          "elo_after": 1545.83,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 51,
+          "match_id": 11119,
+          "created_at_utc": "2026-11-29T14:11:35.457800",
+          "side": "blue",
+          "elo_before": 1545.83,
+          "elo_after": 1546.58,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 52,
+          "match_id": 11120,
+          "created_at_utc": "2026-11-29T14:11:40.760567",
+          "side": "red",
+          "elo_before": 1546.58,
+          "elo_after": 1532.01,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 53,
+          "match_id": 11175,
+          "created_at_utc": "2026-11-29T14:25:48.802340",
+          "side": "red",
+          "elo_before": 1532.01,
+          "elo_after": 1513.84,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 54,
+          "match_id": 11183,
+          "created_at_utc": "2026-11-29T14:26:47.813750",
+          "side": "red",
+          "elo_before": 1513.84,
+          "elo_after": 1539.39,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 55,
+          "match_id": 11187,
+          "created_at_utc": "2026-11-29T14:27:17.720332",
+          "side": "blue",
+          "elo_before": 1539.39,
+          "elo_after": 1554.17,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 56,
+          "match_id": 11194,
+          "created_at_utc": "2026-11-29T14:28:15.996954",
+          "side": "blue",
+          "elo_before": 1554.17,
+          "elo_after": 1565.8,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 57,
+          "match_id": 11245,
+          "created_at_utc": "2026-11-29T14:35:25.582052",
+          "side": "red",
+          "elo_before": 1565.8,
+          "elo_after": 1581.3,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 58,
+          "match_id": 11288,
+          "created_at_utc": "2026-11-29T14:40:45.587946",
+          "side": "blue",
+          "elo_before": 1581.3,
+          "elo_after": 1559.75,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 59,
+          "match_id": 11381,
+          "created_at_utc": "2026-11-29T14:52:08.620745",
+          "side": "red",
+          "elo_before": 1559.75,
+          "elo_after": 1568.26,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 60,
+          "match_id": 11388,
+          "created_at_utc": "2026-11-29T14:52:57.148987",
+          "side": "blue",
+          "elo_before": 1568.26,
+          "elo_after": 1576.58,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 61,
+          "match_id": 11424,
+          "created_at_utc": "2026-11-29T14:58:19.571598",
+          "side": "red",
+          "elo_before": 1576.58,
+          "elo_after": 1574.65,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 62,
+          "match_id": 11487,
+          "created_at_utc": "2026-11-29T15:06:08.052383",
+          "side": "blue",
+          "elo_before": 1574.65,
+          "elo_after": 1573.56,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 63,
+          "match_id": 11525,
+          "created_at_utc": "2026-11-29T15:10:45.431379",
+          "side": "red",
+          "elo_before": 1573.56,
+          "elo_after": 1579.5,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 64,
+          "match_id": 11545,
+          "created_at_utc": "2026-11-29T15:12:49.926483",
+          "side": "blue",
+          "elo_before": 1579.5,
+          "elo_after": 1583.64,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 65,
+          "match_id": 11638,
+          "created_at_utc": "2026-11-29T15:49:11.823591",
+          "side": "red",
+          "elo_before": 1583.64,
+          "elo_after": 1581.45,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 66,
+          "match_id": 11647,
+          "created_at_utc": "2026-11-29T15:50:36.530983",
+          "side": "blue",
+          "elo_before": 1581.45,
+          "elo_after": 1593.2,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 67,
+          "match_id": 11666,
+          "created_at_utc": "2026-11-29T15:53:15.733628",
+          "side": "blue",
+          "elo_before": 1593.2,
+          "elo_after": 1609.43,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 68,
+          "match_id": 11702,
+          "created_at_utc": "2026-11-29T15:56:41.816665",
+          "side": "red",
+          "elo_before": 1609.43,
+          "elo_after": 1616.58,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 69,
+          "match_id": 11766,
+          "created_at_utc": "2026-11-29T16:04:00.125768",
+          "side": "red",
+          "elo_before": 1616.58,
+          "elo_after": 1614.42,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 70,
+          "match_id": 11776,
+          "created_at_utc": "2026-11-29T16:05:08.139141",
+          "side": "blue",
+          "elo_before": 1614.42,
+          "elo_after": 1593.33,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 71,
+          "match_id": 11785,
+          "created_at_utc": "2026-11-29T16:06:04.993514",
+          "side": "blue",
+          "elo_before": 1593.33,
+          "elo_after": 1591.28,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 72,
+          "match_id": 11828,
+          "created_at_utc": "2026-11-29T16:10:58.888291",
+          "side": "blue",
+          "elo_before": 1591.28,
+          "elo_after": 1601.2,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 73,
+          "match_id": 11844,
+          "created_at_utc": "2026-11-29T16:12:42.959969",
+          "side": "red",
+          "elo_before": 1601.2,
+          "elo_after": 1589.15,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 74,
+          "match_id": 11868,
+          "created_at_utc": "2026-11-29T16:15:39.630385",
+          "side": "blue",
+          "elo_before": 1589.15,
+          "elo_after": 1573.06,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 75,
+          "match_id": 11882,
+          "created_at_utc": "2026-11-29T16:17:30.369999",
+          "side": "red",
+          "elo_before": 1573.06,
+          "elo_after": 1572.62,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 76,
+          "match_id": 11887,
+          "created_at_utc": "2026-11-29T16:17:57.803516",
+          "side": "red",
+          "elo_before": 1572.62,
+          "elo_after": 1582.46,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 77,
+          "match_id": 11923,
+          "created_at_utc": "2026-11-29T16:21:47.574365",
+          "side": "red",
+          "elo_before": 1582.46,
+          "elo_after": 1583.53,
+          "result": "draw",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 78,
+          "match_id": 11944,
+          "created_at_utc": "2026-11-29T16:24:11.163070",
+          "side": "red",
+          "elo_before": 1583.53,
+          "elo_after": 1593.33,
+          "result": "win",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 79,
+          "match_id": 11994,
+          "created_at_utc": "2026-11-29T16:29:48.742477",
+          "side": "blue",
+          "elo_before": 1593.33,
+          "elo_after": 1579.52,
+          "result": "loss",
+          "platform_fault_flagged": false
+        },
+        {
+          "game": 80,
+          "match_id": 12033,
+          "created_at_utc": "2026-11-29T16:34:22.370598",
+          "side": "blue",
+          "elo_before": 1579.52,
+          "elo_after": 1574.76,
+          "result": "draw",
+          "platform_fault_flagged": false
+        }
+      ]
+    }
+  ]
+}

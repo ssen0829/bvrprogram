@@ -1,10 +1,11 @@
-"""Render final-snapshot comparisons; these are not time-series curves."""
+"""Render final-snapshot comparisons, a cover and recorded per-match Elo."""
 import json
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.patches import FancyBboxPatch
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -36,4 +37,46 @@ def main():
     fig.savefig(out/'results.png',dpi=160,facecolor=fig.get_facecolor());plt.close(fig)
 
 
-if __name__=='__main__':main()
+COLORS={'CR8.1':'#287ca5','CR8.4':'#7064b4','CR8.7':'#d69a29'}
+
+
+def render_cover():
+    rows={r['version']:r for r in json.loads((ROOT/'data/results.json').read_text(encoding='utf-8'))['records']}
+    fig=plt.figure(figsize=(14,4.6),facecolor='#101c2d')
+    ax=fig.add_axes([0,0,1,1]);ax.set_xlim(0,1);ax.set_ylim(0,1);ax.axis('off')
+    ax.text(.045,.88,'BVR AIR COMBAT AGENT',color='white',size=25,weight='bold')
+    ax.text(.047,.78,'CR8.7  /  CR8.4  /  CR8.1',color='#a9bdd4',size=14)
+    cards=[('CR8.7','UNIFIED SIMULATION BEST'),('CR8.4','ONLINE LEADERBOARD BEST'),('CR8.1','BALANCED REFERENCE')]
+    for i,(name,label) in enumerate(cards):
+        r=rows[name];x=.045+i*.32;c=COLORS[name]
+        ax.add_patch(FancyBboxPatch((x,.14),.278,.53,boxstyle='round,pad=0.012,rounding_size=0.018',facecolor='#1c2c42',edgecolor='#30445f'))
+        label_color={'CR8.7':'#e5b353','CR8.4':'#b6aceb','CR8.1':'#68bbdf'}[name]
+        ax.text(x+.016,.585,label,color=label_color,size=9,weight='bold')
+        ax.text(x+.016,.475,name,color='white',size=26,weight='bold')
+        ax.text(x+.016,.35,f"Online  #{r['online_rank']}   |   Elo {r['online_elo']:.2f}",color='#c4d2e4',size=11)
+        ax.text(x+.016,.245,f"Simulation  #{r['simulation_rank']}   |   Elo {r['simulation_elo']:.2f}",color='#c4d2e4',size=11)
+    ax.text(.047,.055,'UESTC BVR CHALLENGE 2026  |  TEAM 2  |  Two scoring contexts, one documented project',color='#839bb8',size=9)
+    fig.savefig(ROOT/'docs/assets/cover.png',dpi=160,facecolor=fig.get_facecolor());plt.close(fig)
+
+
+def render_history():
+    data=json.loads((ROOT/'data/elo_history.json').read_text(encoding='utf-8'))
+    fig,ax=plt.subplots(figsize=(13,5.6),layout='constrained');fig.patch.set_facecolor('#f7f9fc')
+    ax.set_facecolor('#f7f9fc')
+    ax.set_title('Recorded online Elo | CR8.1, CR8.4 and CR8.7',loc='left',fontsize=19,weight='bold',pad=18)
+    for s in data['series']:
+        x=[0]+[r['game']for r in s['matches']];y=[s['initial_elo']]+[r['elo_after']for r in s['matches']]
+        c=COLORS[s['version']]
+        ax.plot(x,y,color=c,linewidth=2.4,label=f"{s['version']}  ({s['record_count']} games)")
+        ax.scatter(x[-1],y[-1],s=40,color=c,zorder=5)
+        offset=20 if s['version']=='CR8.4'else -26 if s['version']=='CR8.1'else 12
+        ax.annotate(f"{s['version']}  {y[-1]:.2f}",(x[-1],y[-1]),xytext=(10,offset),textcoords='offset points',color=c,weight='bold',fontsize=11)
+    ax.axhline(1500,color='#9aabba',linestyle='--',linewidth=.8)
+    ax.set_xlim(-3,180);ax.set_xlabel('Scored external match index for each Player (different schedules)',labelpad=10)
+    ax.set_ylabel('Platform-recorded Elo');ax.grid(alpha=.15);ax.legend(loc='upper left',frameon=False)
+    fig.supxlabel('No smoothing or interpolated games. Self-play excluded; platform fault flags retained in the data.',fontsize=9,color='#59677a')
+    fig.savefig(ROOT/'docs/assets/elo_history.png',dpi=160,facecolor=fig.get_facecolor());plt.close(fig)
+
+
+if __name__=='__main__':
+    main();render_cover();render_history()
